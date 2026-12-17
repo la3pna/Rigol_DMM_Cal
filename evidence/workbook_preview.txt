@@ -1,0 +1,365 @@
+FILE /mnt/data/rigol_decoded/DM3068校准校验5560_EN.xls
+SHEET 说明 101
+1 {0: 'DM3000(32B)校准校验用例(09.05.06)'}
+2 {0: '修订时间', 1: '备注', 2: '修订人'}
+3 {0: '08.11.18', 1: '修改校准步数和ACV，ACI的部分校准点', 2: '柴亚丽'}
+4 {0: '08.12.15', 1: '删除4WR 100Mohm 的零点校准,如果4WR 100Mohm校验失败，必须重新先校准2WR的100Mohm', 2: '柴亚丽'}
+5 {0: '08.12.16', 1: '在4WR100Mohm校验的前面增加了连接线的提示信息，以便单独校准4WR的100Mohm', 2: '柴亚丽'}
+6 {0: '08.12.16', 1: '2WR 100Mohm零点校准要断开输入\n4WR 100Mohm校验增加切换档位的命令', 2: '冯明亮'}
+7 {0: '09.02.11', 1: '(针对32B)修改ACV和ACI的校准，具体包括：\n1）ACV，删除频率校准部分的20KHZ，100KHZ，200KHZ，300KHZ校准。现在ACV只需要做：噪声，1/20满量程，满量程和1K参数计算，以及50KHZ校准。步骤和方法与之前完全相同（750V采用320V校准）。\n2）ACI，删除全部频率校准部分，即，ACI按以前方法做：噪声，1/20满量程，满量程和1K参数计算，即可。', 2: '柴亚丽'}
+8 {0: '09.02.11', 1: 'ACV/ACI的增益校准滤波为慢；频率校准滤波为快', 2: '柴亚丽'}
+9 {0: '09.02.11', 1: 'ProgramTable2在ProgramTable1基础上ACV修改校验为满量程，1KHz，50KHz；ACI修改校验为满量程，1KHz', 2: '柴亚丽'}
+10 {0: '09.02.13', 1: '参考FML的文档修改ProgramTable2中的ACV，ACI校准', 2: '柴亚丽'}
+11 {0: '09.02.16', 1: '修改ProgramTable2中的ACV200V档和750V档的稳定时间及ACV所有档位的频率校准时间', 2: '柴亚丽'}
+12 {0: '09.02.17', 1: '修改ProgramTable2中的4WR200ohm的满程校准为189.98752而不是189.89752', 2: '柴亚丽'}
+13 {1: '用于32B的校准与校验', 2: '柴亚丽'}
+14 {0: '09.02.19', 1: '修改ProgramTable2中ACV校准的OPER后的等待时间6s和校准后的延迟时间10s', 2: '柴亚丽'}
+15 {0: '09.04.16', 1: '参考(09.04.13)ACVACI校验修改参考(冯)文档修改ProgramTable2中ACV和ACI的校验', 2: '柴亚丽'}
+16 {0: '09.04.16', 1: '增加ProgramTable2中ACV和ACI的校验VAL_VAL_ISPASS参数，且为具体的频率值', 2: '柴亚丽'}
+18 {0: '09.04.18', 1: '修改为ProgramTable2为CVCDM，修改表格内部格式，与软件匹配。', 2: '郑晓伟'}
+19 {0: '09.04.18', 1: '修改多处ACV校验读取测量值之后的等待时间改“sleep 0”为“sleep 1000”。', 2: '冯明亮'}
+20 {0: '09.04.18', 1: '修改多处ACV 20V档位的300KHZ校验点为3V 300KHZ。', 2: '冯明亮'}
+21 {0: '09.04.18', 1: '增加ACI 10A校验的切换到小电流的提示。', 2: '冯明亮'}
+22 {0: '09.04.18', 1: '修改ACI 10A校验顺序，先校验大电流后校验小电流，减少插拔次数。', 2: '冯明亮'}
+23 {0: '09.04.18', 1: '修改ACI 10A校验时Fluke输出后等待其稳定的等待时间', 2: '冯明亮'}
+24 {0: '09.04.20', 1: '除ACV，ACI外，所有的功能和量程校验，增加频率参数,避免校准软件崩溃。', 2: '冯明亮，郑晓伟'}
+25 {0: '09.04.29', 1: '修改Freq校准为1V，450KHz，校验点的幅值为2V', 2: '柴亚丽'}
+26 {0: '09.05.06', 1: '2WR和CAP校验时，打开NULL功能；这是因为校准软件的校验指标没有添加附加误差，必须这样处理', 2: '柴亚丽'}
+SHEET CVCDM 3934
+1 {0: 'Index', 1: '校准项目', 2: '发送对象', 3: '命令', 4: '注释'}
+2 {0: 1.0, 1: '直流电压200mV零点校准', 2: '', 3: '', 4: '每个档位的首量程需校准两次'}
+3 {0: 2.0, 1: '', 2: 'SYSTEM', 3: 'MessageBox "请安装短路器!" ', 4: '请安装短路器!'}
+4 {0: 3.0, 1: '', 2: 'DMM', 3: ':MEASURE:VOLTAGE:DC 0', 4: '设置DCV量程'}
+5 {0: 4.0, 1: '', 2: 'SYSTEM', 3: 'Sleep 2000', 4: ''}
+6 {0: 5.0, 1: '', 2: 'SYSTEM', 3: 'VAL_CMD_SEND 1;100', 4: '判断指令是否发送成功,如果发送成功,则返回跟发送指令相同的值；第一个参数是:calbration:step 0中的参数0，第二个参数是Sleep的秒数'}
+7 {0: 6.0, 1: '', 2: 'SYSTEM', 3: 'VAL_DMCAL_STATE 0;1000', 4: '判断校准是否完成 校准结束返回0；第一个参数是循环的次数，如果是0，就是无限循环，直到满足条件为0；第二个参数是Sleep的秒数'}
+8 {0: 7.0, 1: '', 2: 'SYSTEM', 3: 'VAL_CMD_SEND 1000;100', 4: '保存校准结果（相当于Sleep 100    :calibra:step 416这两条命令的循环）'}
+9 {0: 8.0, 1: '直流电压200mV1/4点校准', 2: '', 3: '', 4: 'added 08.12'}
+10 {0: 9.0, 1: '', 2: 'SYSTEM', 3: 'MessageBox "请以电压形式连接Fluke校准仪5520A!" ', 4: '请拔去短路器,并以电压形式连接Fluke校准仪'}
+11 {0: 10.0, 1: '', 2: 'DMM', 3: ':MEASURE:VOLTAGE:DC 0', 4: '设置DCV量程'}
+12 {0: 11.0, 1: '', 2: 'FLUKE', 3: 'OUT 0.05V,0HZ', 4: 'Fluke输出0.1V的直流电压'}
+13 {0: 12.0, 1: '', 2: 'SYSTEM', 3: 'Sleep 100', 4: ''}
+14 {0: 13.0, 1: '', 2: 'FLUKE', 3: 'OPER', 4: ''}
+15 {0: 14.0, 1: '', 2: 'SYSTEM', 3: 'Sleep 2500', 4: ''}
+16 {0: 15.0, 1: '', 2: 'SYSTEM', 3: 'VAL_CMD_SEND 6;100', 4: ''}
+17 {0: 16.0, 1: '', 2: 'SYSTEM', 3: 'VAL_DMCAL_STATE 0;1000', 4: ''}
+18 {0: 17.0, 1: '', 2: 'SYSTEM', 3: 'VAL_CMD_SEND 1000;100', 4: '保存校准结果'}
+19 {0: 18.0, 1: '', 2: 'FLUKE', 3: 'OUT 100mV,0HZ', 4: '设置Fluke输出值为安全值'}
+20 {0: 19.0, 1: '', 2: 'FLUKE', 3: 'STBY', 4: ''}
+21 {0: 20.0, 1: '直流电压200mV中点校准', 2: '', 3: '', 4: ''}
+22 {0: 21.0, 1: '', 2: 'SYSTEM', 3: 'MessageBox "请以电压形式连接Fluke校准仪5520A!" ', 4: '请拔去短路器,并以电压形式连接Fluke校准仪'}
+23 {0: 22.0, 1: '', 2: 'DMM', 3: ':MEASURE:VOLTAGE:DC 0', 4: '设置DCV量程'}
+24 {0: 23.0, 1: '', 2: 'FLUKE', 3: 'OUT 0.1V,0HZ', 4: 'Fluke输出0.1V的直流电压'}
+25 {0: 24.0, 1: '', 2: 'SYSTEM', 3: 'Sleep 100', 4: ''}
+SHEET CVCOLDDM 5041
+1 {0: 'Index', 1: '校准项目', 2: '发送对象', 3: '命令', 4: '注释'}
+2 {0: 1.0, 1: '直流电压200mV零点校准', 2: '', 3: '', 4: '每个档位的首量程需校准两次'}
+3 {0: 2.0, 1: '', 2: 'SYSTEM', 3: 'MessageBox "请安装短路器!" ', 4: ''}
+4 {0: 3.0, 1: '', 2: 'DMM', 3: ':FUNCTION:VOLTAGE:DC', 4: ''}
+5 {0: 4.0, 1: '', 2: 'DMM', 3: ':MEASURE:VOLTAGE:DC 0', 4: '设置DCV量程'}
+6 {0: 5.0, 1: '', 2: 'SYSTEM', 3: 'Sleep 2000', 4: ''}
+7 {0: 6.0, 1: '', 2: 'SYSTEM', 3: 'VAL_CMD_SEND 0;100', 4: '判断指令是否发送成功,如果发送成功,则返回跟发送指令相同的值；第一个参数是:calbration:step 0中的参数0，第二个参数是Sleep的秒数'}
+8 {0: 7.0, 1: '', 2: 'SYSTEM', 3: 'VAL_DMCAL_STATE 0;1000', 4: '判断校准是否完成 校准结束返回0；第一个参数是循环的次数，如果是0，就是无限循环，直到满足条件为0；第二个参数是Sleep的秒数'}
+9 {0: 8.0, 1: '', 2: 'SYSTEM', 3: 'VAL_CMD_SEND 416;100', 4: '保存校准结果（相当于Sleep 100    :calibra:step 416这两条命令的循环）'}
+10 {0: 9.0, 1: '直流电压200mV1/4点校准', 2: '', 3: '', 4: 'added 08.12'}
+11 {0: 10.0, 1: '', 2: 'SYSTEM', 3: 'MessageBox "请以电压形式连接Fluke校准仪5520A!" ', 4: ''}
+12 {0: 11.0, 1: '', 2: 'FLUKE', 3: 'STBY', 4: ''}
+13 {0: 12.0, 1: '', 2: 'SYSTEM', 3: 'Sleep 100', 4: ''}
+14 {0: 13.0, 1: '', 2: 'FLUKE', 3: 'OUT 0.05V,0HZ', 4: 'Fluke输出0.1V的直流电压'}
+15 {0: 14.0, 1: '', 2: 'SYSTEM', 3: 'Sleep 100', 4: ''}
+16 {0: 15.0, 1: '', 2: 'FLUKE', 3: 'OPER', 4: ''}
+17 {0: 16.0, 1: '', 2: 'SYSTEM', 3: 'Sleep 2500', 4: ''}
+18 {0: 17.0, 1: '', 2: 'SYSTEM', 3: 'VAL_CMD_SEND 382;100', 4: ''}
+19 {0: 18.0, 1: '', 2: 'SYSTEM', 3: 'VAL_DMCAL_STATE 0;1000', 4: ''}
+20 {0: 19.0, 1: '', 2: 'FLUKE', 3: 'OUT 100mV,0HZ', 4: '设置Fluke输出值为安全值'}
+21 {0: 20.0, 1: '', 2: 'FLUKE', 3: 'STBY', 4: ''}
+22 {0: 21.0, 1: '', 2: 'SYSTEM', 3: 'VAL_CMD_SEND 416;100', 4: '保存校准结果'}
+23 {0: 22.0, 1: '直流电压200mV中点校准', 2: '', 3: '', 4: ''}
+24 {0: 23.0, 1: '', 2: 'FLUKE', 3: 'OUT 0.1V,0HZ', 4: 'Fluke输出0.1V的直流电压'}
+25 {0: 24.0, 1: '', 2: 'SYSTEM', 3: 'Sleep 100', 4: ''}
+SHEET CVCGHDM 3932
+1 {0: 'Index', 1: '校准项目', 2: '发送对象', 3: '命令', 4: '注释'}
+2 {0: 1.0, 1: '直流电压200mV零点校准', 4: '每个档位的首量程需校准两次'}
+3 {0: 2.0, 2: 'SYSTEM', 3: 'MessageBox "请安装短路器!"'}
+4 {0: 3.0, 2: 'DMM', 3: ':FUNCTION:VOLTAGE:DC'}
+5 {0: 4.0, 2: 'DMM', 3: ':MEASURE:VOLTAGE:DC 0', 4: '设置DCV量程'}
+6 {0: 5.0, 2: 'SYSTEM', 3: 'Sleep 2000'}
+7 {0: 6.0, 2: 'SYSTEM', 3: 'VAL_CMD_SEND 1;100', 4: '判断指令是否发送成功,如果发送成功,则返回跟发送指令相同的值；第一个参数是:calbration:step 0中的参数0，第二个参数是Sleep的秒数'}
+8 {0: 7.0, 2: 'SYSTEM', 3: 'VAL_DMCAL_STATE 0;1000', 4: '判断校准是否完成 校准结束返回0；第一个参数是循环的次数，如果是0，就是无限循环，直到满足条件为0；第二个参数是Sleep的秒数'}
+9 {0: 8.0, 2: 'SYSTEM', 3: 'VAL_CMD_SEND 1000;100', 4: '保存校准结果（相当于Sleep 100    :calibra:step 416这两条命令的循环）'}
+10 {0: 9.0, 1: '直流电压200mV1/4点校准', 4: 'added 08.12'}
+11 {0: 10.0, 2: 'SYSTEM', 3: 'MessageBox "请以电压形式连接Fluke校准仪5520A!" '}
+12 {0: 11.0, 2: 'FLUKE', 3: 'STBY'}
+13 {0: 12.0, 2: 'SYSTEM', 3: 'Sleep 100'}
+14 {0: 13.0, 2: 'FLUKE', 3: 'OUT 0.05V,0HZ', 4: 'Fluke输出0.1V的直流电压'}
+15 {0: 14.0, 2: 'SYSTEM', 3: 'Sleep 100'}
+16 {0: 15.0, 2: 'FLUKE', 3: 'OPER'}
+17 {0: 16.0, 2: 'SYSTEM', 3: 'Sleep 2500'}
+18 {0: 17.0, 2: 'SYSTEM', 3: 'VAL_CMD_SEND 6;100'}
+19 {0: 18.0, 2: 'SYSTEM', 3: 'VAL_DMCAL_STATE 0;1000'}
+20 {0: 19.0, 2: 'FLUKE', 3: 'OUT 100mV,0HZ', 4: '设置Fluke输出值为安全值'}
+21 {0: 20.0, 2: 'FLUKE', 3: 'STBY'}
+22 {0: 21.0, 2: 'SYSTEM', 3: 'VAL_CMD_SEND 1000;100', 4: '保存校准结果'}
+23 {0: 22.0, 1: '直流电压200mV中点校准'}
+24 {0: 23.0, 2: 'FLUKE', 3: 'OUT 0.1V,0HZ', 4: 'Fluke输出0.1V的直流电压'}
+25 {0: 24.0, 2: 'SYSTEM', 3: 'Sleep 100'}
+SHEET CVCSNIPE 2825
+1 {0: 'Index', 1: '校准项目', 2: '发送对象', 3: '命令', 4: '注释'}
+2 {0: 1.0, 1: '直流电压200mV零点校准'}
+3 {0: 2.0, 2: 'SYSTEM', 3: 'MessageBox "请安装短路器,并预热1分钟!" ', 4: '请安装短路器,并预热6分钟!'}
+4 {0: 3.0, 2: 'SYSTEM', 3: 'Sleep 60000', 4: '6m'}
+5 {0: 4.0, 2: 'DMM', 3: ':FUNCTION:VOLTAGE:DC', 4: '设置DCV量程'}
+6 {0: 5.0, 2: 'DMM', 3: ':MEASURE:VOLTAGE:DC 0', 4: '设置DCV量程'}
+7 {0: 6.0, 2: 'SYSTEM', 3: 'Sleep 2000'}
+8 {0: 7.0, 2: 'SYSTEM', 3: 'VAL_CMD_SEND 0;100', 4: '判断指令是否发送成功,如果发送成功,则返回跟发送指令相同的值；第一个参数是:calbration:step 0中的参数0,第二个参数是Sleep的秒数'}
+9 {0: 8.0, 2: 'SYSTEM', 3: 'VAL_DMCAL_STATE 0;1000', 4: '判断校准是否完成 校准结束返回0；第一个参数是循环的次数,如果是0,就是无限循环,直到满足条件为0；第二个参数是Sleep的秒数'}
+10 {0: 9.0, 2: 'SYSTEM', 3: 'VAL_CMD_SEND 487;100', 4: '保存校准结果（相当于Sleep 100    :calibra:step 416这两条命令的循环）'}
+11 {0: 10.0, 1: '直流电压2V零点校准'}
+12 {0: 11.0, 2: 'SYSTEM', 3: 'MessageBox "请安装短路器!" ', 4: '请安装短路器!'}
+13 {0: 12.0, 2: 'DMM', 3: ':FUNCTION:VOLTAGE:DC', 4: '设置DCV量程'}
+14 {0: 13.0, 2: 'DMM', 3: ':MEASURE:VOLTAGE:DC 1'}
+15 {0: 14.0, 2: 'SYSTEM', 3: 'Sleep 2000'}
+16 {0: 15.0, 2: 'SYSTEM', 3: 'VAL_CMD_SEND 1;100'}
+17 {0: 16.0, 2: 'SYSTEM', 3: 'VAL_DMCAL_STATE 0;1000'}
+18 {0: 17.0, 2: 'SYSTEM', 3: 'VAL_CMD_SEND 487;100', 4: '保存校准结果'}
+19 {0: 18.0, 1: '直流电压20V零点校准'}
+20 {0: 19.0, 2: 'SYSTEM', 3: 'MessageBox "请安装短路器!" ', 4: '请安装短路器!'}
+21 {0: 20.0, 2: 'DMM', 3: ':FUNCTION:VOLTAGE:DC', 4: '设置DCV量程'}
+22 {0: 21.0, 2: 'DMM', 3: ':MEASURE:VOLTAGE:DC 2'}
+23 {0: 22.0, 2: 'SYSTEM', 3: 'Sleep 2000'}
+24 {0: 23.0, 2: 'SYSTEM', 3: 'VAL_CMD_SEND 2;100'}
+25 {0: 24.0, 2: 'SYSTEM', 3: 'VAL_DMCAL_STATE 0;1000'}
+SHEET CVCSWALLOW 2860
+1 {1: '校准项目', 2: '发送对象', 3: '命令', 4: '注释'}
+2 {1: '四线电阻线性度校准'}
+3 {2: 'DMM', 3: 'CMDSET AGILENT'}
+4 {2: 'DMM', 3: 'CONF:FRES 20000', 4: '设置FRES功能'}
+5 {2: 'DMM', 3: 'ZERO:AUTO OFF', 4: '设置AUTOZEROO 为OFF'}
+6 {2: 'DMM', 3: 'FRES:OCOM OFF', 4: '设置OC (OFF/ON)'}
+7 {2: 'DMM', 3: 'FRES:NPLC 100', 4: '设置PLC为100'}
+8 {2: 'DMM', 3: 'TRIG:DEL 0.5', 4: 'trig delay 500ms'}
+9 {2: 'DMM', 3: 'CMDSET RIGOL'}
+10 {2: 'SYSTEM', 3: 'MessageBox "Please connect DM and Calibrator in 4WR Mode!" ', 4: '请以四线电阻的方式连接Fluke,并预热40s！'}
+11 {2: 'FLUKE', 3: 'OUT 0OHM'}
+12 {2: 'FLUKE', 3: 'RANGELCK OFF', 4: '量程设为非锁定状态后面需要设置(参数ON/OFF)'}
+13 {2: 'FLUKE', 3: 'ZCOMP WIRE4', 4: '打开 4wire comp'}
+14 {2: 'FLUKE', 3: 'EARTH OPEN', 4: '参数为OPEN/TIED'}
+15 {2: 'FLUKE', 3: 'EXTGUARD ON', 4: 'N参数为ON/OFF'}
+16 {2: 'FLUKE', 3: 'OPER'}
+17 {2: 'SYSTEM', 3: 'IS_STABLILIZED ', 4: '询问校准仪输出是否已经稳定'}
+18 {2: 'SYSTEM', 3: 'Sleep 6000'}
+19 {2: 'SYSTEM', 3: 'VAL_CMD_SEND 21;8000'}
+20 {2: 'SYSTEM', 3: 'VAL_DMCAL_STATE 0;1000'}
+21 {2: 'FLUKE', 3: 'OUT 2000OHM'}
+22 {2: 'SYSTEM', 3: 'IS_STABLILIZED ', 4: '询问校准仪输出是否已经稳定'}
+23 {2: 'SYSTEM', 3: 'Sleep 6000'}
+24 {2: 'SYSTEM', 3: 'VAL_CMD_SEND 22;8000'}
+25 {2: 'SYSTEM', 3: 'VAL_DMCAL_STATE 0;1000'}
+SHEET msgbox 22
+1 {0: 'Content', 4: 'notes'}
+2 {0: 'Please short the HI, LO, HI-Sense, and LO-Sense terminals, and warm up for 3 minutes!', 1: 0.0, 3: '通用', 4: '上位机软件用'}
+3 {0: 'Please short the HI, LO, HI-Sense, and LO-Sense terminals, and warm up for 1 minutes!', 1: 0.0, 3: 'Swallow', 4: '上位机软件用'}
+4 {0: 'Please short the HI and LO terminals, and warm up for 1 minute!', 1: 0.0, 3: '通用', 4: '上位机软件用'}
+5 {0: 'Please short HI with HI-Sense, and LO with LO-Sense respectively, and warm up for 2 minutes!', 1: 0.0, 3: '通用', 4: '自动插拔模块不支持'}
+6 {0: 'Please connect DM and Calibrator in DCV/ACV/2WR/Cap/Freq Mode!', 1: 1.0, 3: '通用'}
+7 {0: 'Please connect DM and Calibrator in 4WR Mode!', 1: 2.0, 3: '通用'}
+8 {0: 'For 4WR, please connect DM and Calibrator in 2WR Mode!', 1: 3.0, 3: '通用'}
+9 {0: 'Please connect DM and Calibrator in 200mA Current Mode!', 1: 4.0, 3: 'Swallow'}
+10 {0: 'Please connect DM and Calibrator in 2A Current Mode!', 1: 5.0, 3: 'Swallow'}
+11 {0: 'Please connect DM and Calibrator in 10A Current Mode!', 1: 6.0}
+12 {0: 'Please remove all cables from the front panel of the multimeter!', 1: 7.0, 4: 'DM3068电容校准时用'}
+13 {0: 'Please insert the test fixture!', 1: 255.0, 4: '上位机软件用'}
+15 {0: '模式', 1: 'K1', 2: 'K2', 3: 'K3', 4: 'K4', 5: 'K5', 6: 'K6', 7: '继电器状态码', 8: '命令字', 9: '特殊说明'}
+16 {0: 'DCV/ACV/2W/CAP校准', 1: 'OFF', 2: 'OFF', 3: 'ON', 4: 'OFF', 5: 'OFF', 6: 'OFF', 7: '0x20  32', 8: 1.0, 9: '命令字为ASCLL码'}
+17 {0: '4W-Ohm（<110K时）', 1: 'OFF', 2: 'OFF', 3: 'ON', 4: 'ON', 5: 'OFF', 6: 'OFF', 7: '0x28  40', 8: 2.0, 9: '继电器状态码为16进制数'}
+18 {0: '4W-Ohm（>110K时）', 1: 'OFF', 2: 'OFF', 3: 'ON', 4: 'OFF', 5: 'ON', 6: 'OFF', 7: '0x30  48', 8: 3.0}
+19 {0: '小电流功能-200mA', 1: 'ON', 2: 'ON', 3: 'OFF', 4: 'OFF', 5: 'OFF', 6: 'OFF', 7: '0xC0 192', 8: 4.0}
+20 {0: '大电流功能-2A', 1: 'OFF', 2: 'ON', 3: 'OFF', 4: 'OFF', 5: 'OFF', 6: 'ON', 7: '0x44  68', 8: 5.0}
+21 {0: '大电流功能-10A', 1: 'OFF', 2: 'ON', 3: 'OFF', 4: 'OFF', 5: 'OFF', 6: 'OFF', 7: '0x40  64', 8: 6.0, 9: 'K6断开默认连接10A输入端'}
+22 {0: '全部断开', 1: 'OFF', 2: 'OFF', 3: 'OFF', 4: 'OFF', 5: 'OFF', 6: 'OFF', 7: '0x00   0', 8: 7.0, 9: 'K4与K5继电器状态交换！！！'}
+23 {7: 57.0, 8: 8.0}
+SHEET templet of cmd 22
+1 {2: '发送对象', 3: '命令', 4: '注释'}
+2 {2: 'DMM', 3: 'CMDSET RIGOL', 4: '切换到RIGOL命令集'}
+3 {2: 'DMM', 3: 'CMDSET AGILENT', 4: '切换到Agilent命令集'}
+4 {2: 'DMM', 3: 'VOLT:DC:ZERO:AUTO ON', 4: '设置AutoZero (OFF/ON)'}
+5 {2: 'DMM', 3: 'RES:OCOM OFF', 4: '设置OC (OFF/ON)'}
+6 {2: 'DMM', 3: 'VOLT:DC:NPLC 100', 4: '设置PLC (参数为整形数)'}
+7 {2: 'DMM', 3: 'TRIG:DEL 1', 4: '设置触发延迟(单位秒)'}
+8 {2: 'DMM', 3: 'CURR:AC:BAND MAX', 4: '设置Filter(Slow fast Med)对应(Min Max Def)'}
+9 {2: 'DMM', 3: 'TRIG:COUN 1', 4: '设置Trig Count :设置允许触发的次数'}
+10 {2: 'DMM', 3: 'SAMP:COUN 1', 4: '设置Sample Cnt参数为每次触发所获取的数据数量'}
+11 {0: 'Swallow用例'}
+12 {0: '2010-7-19CAP加入校验消零;CAP修改了校准提示'}
+13 {0: '2010-07-20 FRES:ZERO:AUTO OFF改为ZERO:AUTO OFF'}
+14 {0: '2010-08-02 电阻2M改为1M'}
+15 {0: '2010-08-09 加入开机自检和自校准命令990'}
+16 {0: '2010-09-08 电容最小档位，校验点改为0.0015uF'}
+17 {0: '2010-09-20 添加了命令530AC低频校准'}
+18 {0: '2010-10-25 由于下位机修改了AC部分所以将AC的叫准校验等待时间延长'}
+19 {0: '2010-11-15频率校验改500kHz 2V为500kHz 1V'}
+20 {0: '2010-11-19ACV低频校准移动到线性度之后，其他所有ACV校准之前'}
+21 {0: '2010-11-22在ACV校准前多加一次2V档增益校准'}
+22 {0: '2011-05-03 在Swallow的acv校准的每个档位加入trig:del def语句恢复trigger delay的默认设置，解决ACV高频校准不过的问题'}
+FILE /mnt/data/rigol_decoded/DM3068校准校验_EN.xls
+SHEET 说明 101
+1 {0: 'DM3000(32B)校准校验用例(09.05.06)'}
+2 {0: '修订时间', 1: '备注', 2: '修订人'}
+3 {0: '08.11.18', 1: '修改校准步数和ACV，ACI的部分校准点', 2: '柴亚丽'}
+4 {0: '08.12.15', 1: '删除4WR 100Mohm 的零点校准,如果4WR 100Mohm校验失败，必须重新先校准2WR的100Mohm', 2: '柴亚丽'}
+5 {0: '08.12.16', 1: '在4WR100Mohm校验的前面增加了连接线的提示信息，以便单独校准4WR的100Mohm', 2: '柴亚丽'}
+6 {0: '08.12.16', 1: '2WR 100Mohm零点校准要断开输入\n4WR 100Mohm校验增加切换档位的命令', 2: '冯明亮'}
+7 {0: '09.02.11', 1: '(针对32B)修改ACV和ACI的校准，具体包括：\n1）ACV，删除频率校准部分的20KHZ，100KHZ，200KHZ，300KHZ校准。现在ACV只需要做：噪声，1/20满量程，满量程和1K参数计算，以及50KHZ校准。步骤和方法与之前完全相同（750V采用320V校准）。\n2）ACI，删除全部频率校准部分，即，ACI按以前方法做：噪声，1/20满量程，满量程和1K参数计算，即可。', 2: '柴亚丽'}
+8 {0: '09.02.11', 1: 'ACV/ACI的增益校准滤波为慢；频率校准滤波为快', 2: '柴亚丽'}
+9 {0: '09.02.11', 1: 'ProgramTable2在ProgramTable1基础上ACV修改校验为满量程，1KHz，50KHz；ACI修改校验为满量程，1KHz', 2: '柴亚丽'}
+10 {0: '09.02.13', 1: '参考FML的文档修改ProgramTable2中的ACV，ACI校准', 2: '柴亚丽'}
+11 {0: '09.02.16', 1: '修改ProgramTable2中的ACV200V档和750V档的稳定时间及ACV所有档位的频率校准时间', 2: '柴亚丽'}
+12 {0: '09.02.17', 1: '修改ProgramTable2中的4WR200ohm的满程校准为189.98752而不是189.89752', 2: '柴亚丽'}
+13 {1: '用于32B的校准与校验', 2: '柴亚丽'}
+14 {0: '09.02.19', 1: '修改ProgramTable2中ACV校准的OPER后的等待时间6s和校准后的延迟时间10s', 2: '柴亚丽'}
+15 {0: '09.04.16', 1: '参考(09.04.13)ACVACI校验修改参考(冯)文档修改ProgramTable2中ACV和ACI的校验', 2: '柴亚丽'}
+16 {0: '09.04.16', 1: '增加ProgramTable2中ACV和ACI的校验VAL_VAL_ISPASS参数，且为具体的频率值', 2: '柴亚丽'}
+18 {0: '09.04.18', 1: '修改为ProgramTable2为CVCDM，修改表格内部格式，与软件匹配。', 2: '郑晓伟'}
+19 {0: '09.04.18', 1: '修改多处ACV校验读取测量值之后的等待时间改“sleep 0”为“sleep 1000”。', 2: '冯明亮'}
+20 {0: '09.04.18', 1: '修改多处ACV 20V档位的300KHZ校验点为3V 300KHZ。', 2: '冯明亮'}
+21 {0: '09.04.18', 1: '增加ACI 10A校验的切换到小电流的提示。', 2: '冯明亮'}
+22 {0: '09.04.18', 1: '修改ACI 10A校验顺序，先校验大电流后校验小电流，减少插拔次数。', 2: '冯明亮'}
+23 {0: '09.04.18', 1: '修改ACI 10A校验时Fluke输出后等待其稳定的等待时间', 2: '冯明亮'}
+24 {0: '09.04.20', 1: '除ACV，ACI外，所有的功能和量程校验，增加频率参数,避免校准软件崩溃。', 2: '冯明亮，郑晓伟'}
+25 {0: '09.04.29', 1: '修改Freq校准为1V，450KHz，校验点的幅值为2V', 2: '柴亚丽'}
+26 {0: '09.05.06', 1: '2WR和CAP校验时，打开NULL功能；这是因为校准软件的校验指标没有添加附加误差，必须这样处理', 2: '柴亚丽'}
+SHEET CVCSNIPE 2825
+1 {0: 'Index', 1: '校准项目', 2: '发送对象', 3: '命令', 4: '注释'}
+2 {0: 1.0, 1: '直流电压200mV零点校准'}
+3 {0: 2.0, 2: 'SYSTEM', 3: 'MessageBox "请安装短路器,并预热1分钟!" ', 4: '请安装短路器,并预热6分钟!'}
+4 {0: 3.0, 2: 'SYSTEM', 3: 'Sleep 60000', 4: '6m'}
+5 {0: 4.0, 2: 'DMM', 3: ':FUNCTION:VOLTAGE:DC', 4: '设置DCV量程'}
+6 {0: 5.0, 2: 'DMM', 3: ':MEASURE:VOLTAGE:DC 0', 4: '设置DCV量程'}
+7 {0: 6.0, 2: 'SYSTEM', 3: 'Sleep 2000'}
+8 {0: 7.0, 2: 'SYSTEM', 3: 'VAL_CMD_SEND 0;100', 4: '判断指令是否发送成功,如果发送成功,则返回跟发送指令相同的值；第一个参数是:calbration:step 0中的参数0,第二个参数是Sleep的秒数'}
+9 {0: 8.0, 2: 'SYSTEM', 3: 'VAL_DMCAL_STATE 0;1000', 4: '判断校准是否完成 校准结束返回0；第一个参数是循环的次数,如果是0,就是无限循环,直到满足条件为0；第二个参数是Sleep的秒数'}
+10 {0: 9.0, 2: 'SYSTEM', 3: 'VAL_CMD_SEND 487;100', 4: '保存校准结果（相当于Sleep 100    :calibra:step 416这两条命令的循环）'}
+11 {0: 10.0, 1: '直流电压2V零点校准'}
+12 {0: 11.0, 2: 'SYSTEM', 3: 'MessageBox "请安装短路器!" ', 4: '请安装短路器!'}
+13 {0: 12.0, 2: 'DMM', 3: ':FUNCTION:VOLTAGE:DC', 4: '设置DCV量程'}
+14 {0: 13.0, 2: 'DMM', 3: ':MEASURE:VOLTAGE:DC 1'}
+15 {0: 14.0, 2: 'SYSTEM', 3: 'Sleep 2000'}
+16 {0: 15.0, 2: 'SYSTEM', 3: 'VAL_CMD_SEND 1;100'}
+17 {0: 16.0, 2: 'SYSTEM', 3: 'VAL_DMCAL_STATE 0;1000'}
+18 {0: 17.0, 2: 'SYSTEM', 3: 'VAL_CMD_SEND 487;100', 4: '保存校准结果'}
+19 {0: 18.0, 1: '直流电压20V零点校准'}
+20 {0: 19.0, 2: 'SYSTEM', 3: 'MessageBox "请安装短路器!" ', 4: '请安装短路器!'}
+21 {0: 20.0, 2: 'DMM', 3: ':FUNCTION:VOLTAGE:DC', 4: '设置DCV量程'}
+22 {0: 21.0, 2: 'DMM', 3: ':MEASURE:VOLTAGE:DC 2'}
+23 {0: 22.0, 2: 'SYSTEM', 3: 'Sleep 2000'}
+24 {0: 23.0, 2: 'SYSTEM', 3: 'VAL_CMD_SEND 2;100'}
+25 {0: 24.0, 2: 'SYSTEM', 3: 'VAL_DMCAL_STATE 0;1000'}
+SHEET CVCSWALLOW 2867
+1 {1: '校准项目', 2: '发送对象', 3: '命令', 4: '注释'}
+2 {1: '四线电阻线性度校准'}
+3 {2: 'DMM', 3: 'CMDSET AGILENT'}
+4 {2: 'DMM', 3: 'CONF:FRES 20000', 4: '设置FRES功能'}
+5 {2: 'DMM', 3: 'ZERO:AUTO OFF', 4: '设置AUTOZEROO 为OFF'}
+6 {2: 'DMM', 3: 'FRES:OCOM OFF', 4: '设置OC (OFF/ON)'}
+7 {2: 'DMM', 3: 'FRES:NPLC 100', 4: '设置PLC为100'}
+8 {2: 'DMM', 3: 'TRIG:DEL 0.5', 4: 'trig delay 500ms'}
+9 {2: 'DMM', 3: 'CMDSET RIGOL'}
+10 {2: 'SYSTEM', 3: 'MessageBox "Please insert the test fixture!"  '}
+11 {2: 'SYSTEM', 3: 'MessageBox "Please connect DM and Calibrator in 4WR Mode!" ', 4: '请以四线电阻的方式连接Fluke,并预热40s！'}
+12 {2: 'FLUKE', 3: 'OUT 0OHM'}
+13 {2: 'FLUKE', 3: 'RANGELCK OFF', 4: '量程设为非锁定状态后面需要设置(参数ON/OFF)'}
+14 {2: 'FLUKE', 3: 'ZCOMP WIRE4', 4: '打开 4wire comp'}
+15 {2: 'FLUKE', 3: 'EARTH OPEN', 4: '参数为OPEN/TIED'}
+16 {2: 'FLUKE', 3: 'EXTGUARD ON', 4: 'N参数为ON/OFF'}
+17 {2: 'FLUKE', 3: 'OPER'}
+18 {2: 'SYSTEM', 3: 'IS_STABLILIZED ', 4: '询问校准仪输出是否已经稳定'}
+19 {2: 'SYSTEM', 3: 'Sleep 6000'}
+20 {2: 'SYSTEM', 3: 'VAL_CMD_SEND 21;8000'}
+21 {2: 'SYSTEM', 3: 'VAL_DMCAL_STATE 0;1000'}
+22 {2: 'FLUKE', 3: 'OUT 2000OHM'}
+23 {2: 'SYSTEM', 3: 'IS_STABLILIZED ', 4: '询问校准仪输出是否已经稳定'}
+24 {2: 'SYSTEM', 3: 'Sleep 6000'}
+25 {2: 'SYSTEM', 3: 'VAL_CMD_SEND 22;8000'}
+SHEET msgbox 22
+1 {0: 'Content', 4: 'notes'}
+2 {0: 'Please short the HI, LO, HI-Sense, and LO-Sense terminals, and warm up for 3 minutes!', 1: 0.0, 3: '通用', 4: '上位机软件用'}
+3 {0: 'Please short the HI, LO, HI-Sense, and LO-Sense terminals, and warm up for 1 minutes!', 1: 0.0, 3: 'Swallow', 4: '上位机软件用'}
+4 {0: 'Please short the HI and LO terminals, and warm up for 1 minute!', 1: 0.0, 3: '通用', 4: '上位机软件用'}
+5 {0: 'Please short HI with HI-Sense, and LO with LO-Sense respectively, and warm up for 2 minutes!', 1: 0.0, 3: '通用', 4: '自动插拔模块不支持'}
+6 {0: 'Please connect DM and Calibrator in DCV/ACV/2WR/Cap/Freq Mode!', 1: 1.0, 3: '通用'}
+7 {0: 'Please connect DM and Calibrator in 4WR Mode!', 1: 2.0, 3: '通用'}
+8 {0: 'For 4WR, please connect DM and Calibrator in 2WR Mode!', 1: 3.0, 3: '通用'}
+9 {0: 'Please connect DM and Calibrator in 200mA Current Mode!', 1: 4.0, 3: 'Swallow'}
+10 {0: 'Please connect DM and Calibrator in 2A Current Mode!', 1: 5.0, 3: 'Swallow'}
+11 {0: 'Please connect DM and Calibrator in 10A Current Mode!', 1: 6.0}
+12 {0: 'Please remove all cables from the front panel of the multimeter!', 1: 7.0, 4: 'DM3068电容校准时用'}
+13 {0: 'Please insert the test fixture!', 1: 255.0, 4: '上位机软件用'}
+15 {0: '模式', 1: 'K1', 2: 'K2', 3: 'K3', 4: 'K4', 5: 'K5', 6: 'K6', 7: '继电器状态码', 8: '命令字', 9: '特殊说明'}
+16 {0: 'DCV/ACV/2W/CAP校准', 1: 'OFF', 2: 'OFF', 3: 'ON', 4: 'OFF', 5: 'OFF', 6: 'OFF', 7: '0x20  32', 8: 1.0, 9: '命令字为ASCLL码'}
+17 {0: '4W-Ohm（<110K时）', 1: 'OFF', 2: 'OFF', 3: 'ON', 4: 'ON', 5: 'OFF', 6: 'OFF', 7: '0x28  40', 8: 2.0, 9: '继电器状态码为16进制数'}
+18 {0: '4W-Ohm（>110K时）', 1: 'OFF', 2: 'OFF', 3: 'ON', 4: 'OFF', 5: 'ON', 6: 'OFF', 7: '0x30  48', 8: 3.0}
+19 {0: '小电流功能-200mA', 1: 'ON', 2: 'ON', 3: 'OFF', 4: 'OFF', 5: 'OFF', 6: 'OFF', 7: '0xC0 192', 8: 4.0}
+20 {0: '大电流功能-2A', 1: 'OFF', 2: 'ON', 3: 'OFF', 4: 'OFF', 5: 'OFF', 6: 'ON', 7: '0x44  68', 8: 5.0}
+21 {0: '大电流功能-10A', 1: 'OFF', 2: 'ON', 3: 'OFF', 4: 'OFF', 5: 'OFF', 6: 'OFF', 7: '0x40  64', 8: 6.0, 9: 'K6断开默认连接10A输入端'}
+22 {0: '全部断开', 1: 'OFF', 2: 'OFF', 3: 'OFF', 4: 'OFF', 5: 'OFF', 6: 'OFF', 7: '0x00   0', 8: 7.0, 9: 'K4与K5继电器状态交换！！！'}
+23 {7: 57.0, 8: 8.0}
+SHEET templet of cmd 22
+1 {2: '发送对象', 3: '命令', 4: '注释'}
+2 {2: 'DMM', 3: 'CMDSET RIGOL', 4: '切换到RIGOL命令集'}
+3 {2: 'DMM', 3: 'CMDSET AGILENT', 4: '切换到Agilent命令集'}
+4 {2: 'DMM', 3: 'VOLT:DC:ZERO:AUTO ON', 4: '设置AutoZero (OFF/ON)'}
+5 {2: 'DMM', 3: 'RES:OCOM OFF', 4: '设置OC (OFF/ON)'}
+6 {2: 'DMM', 3: 'VOLT:DC:NPLC 100', 4: '设置PLC (参数为整形数)'}
+7 {2: 'DMM', 3: 'TRIG:DEL 1', 4: '设置触发延迟(单位秒)'}
+8 {2: 'DMM', 3: 'CURR:AC:BAND MAX', 4: '设置Filter(Slow fast Med)对应(Min Max Def)'}
+9 {2: 'DMM', 3: 'TRIG:COUN 1', 4: '设置Trig Count :设置允许触发的次数'}
+10 {2: 'DMM', 3: 'SAMP:COUN 1', 4: '设置Sample Cnt参数为每次触发所获取的数据数量'}
+11 {0: 'Swallow用例'}
+12 {0: '2010-7-19CAP加入校验消零;CAP修改了校准提示'}
+13 {0: '2010-07-20 FRES:ZERO:AUTO OFF改为ZERO:AUTO OFF'}
+14 {0: '2010-08-02 电阻2M改为1M'}
+15 {0: '2010-08-09 加入开机自检和自校准命令990'}
+16 {0: '2010-09-08 电容最小档位，校验点改为0.0015uF'}
+17 {0: '2010-09-20 添加了命令530AC低频校准'}
+18 {0: '2010-10-25 由于下位机修改了AC部分所以将AC的叫准校验等待时间延长'}
+19 {0: '2010-11-15频率校验改500kHz 2V为500kHz 1V'}
+20 {0: '2010-11-19ACV低频校准移动到线性度之后，其他所有ACV校准之前'}
+21 {0: '2010-11-22在ACV校准前多加一次2V档增益校准'}
+22 {0: '2011-05-03 在Swallow的acv校准的每个档位加入trig:del def语句恢复trigger delay的默认设置，解决ACV高频校准不过的问题'}
+FILE /mnt/data/rigol_work/SnipeCalVER/DM3068_Standard_Point.xls
+SHEET Test Result 17
+1 {0: 'Function', 1: 'Range', 2: 'Real', 4: 'Date', 5: 'FlukeSerial'}
+2 {0: 'DCV_LINE', 1: '10V', 2: '-2.2,-1,-0.25,0.25,1,2.2', 4: 41876.0, 5: 9741010}
+3 {0: 'DCV', 1: '200mV', 2: '-0.2,0.2', 4: 41876.0, 5: 9741010}
+4 {0: 'DCV', 1: '2V', 2: '-2,2', 4: 41876.0, 5: 9741010}
+5 {0: 'DCV', 1: '20V', 2: '-20,20', 4: 41876.0, 5: 9741010}
+6 {0: 'DCV', 1: '200V', 2: '-200,200', 4: 41876.0, 5: 9741010}
+7 {0: 'DCV', 1: '1000V', 2: '-1000,1000', 4: 41876.0, 5: 9741010}
+8 {0: 'DCI', 1: '200uA', 2: '-0.0002,0.0002', 4: 41876.0, 5: 9741010}
+9 {0: 'DCI', 1: '2mA', 2: '-0.002,0.002', 4: 41876.0, 5: 9741010}
+10 {0: 'DCI', 1: '20mA', 2: '-0.02,0.02', 4: 41876.0, 5: 9741010}
+11 {0: 'DCI', 1: '200mA', 2: '-0.2,0.2', 4: 41876.0, 5: 9741010}
+12 {0: 'FRES_LINE', 1: '200ohm', 2: '0,0.4,0.8,1.2,1.6,2,2.4,2.8,3.2,3.6,4,4.4', 4: 41876.0, 5: 9741010}
+13 {0: 'FRES', 1: '200ohm', 2: '200', 4: 41876.0, 5: 9741010}
+14 {0: 'FRES', 1: '2kohm', 2: '2000', 4: 41876.0, 5: 9741010}
+15 {0: 'FRES', 1: '20kohm', 2: '20000', 4: 41876.0, 5: 9741010}
+16 {0: 'FRES', 1: '200kohm', 2: '200000', 4: 41876.0, 5: 9741010}
+17 {0: 'DCV_VER_ADD', 1: '2V', 2: '1.6,0.6,-0.6,-1.6', 4: 41876.0, 5: 9741010}
+SHEET IbisMarkPoint 17
+1 {0: 'Function', 1: 'Range', 2: 'Real', 4: 'Date', 5: 'FlukeSerial'}
+2 {0: 'DCV_LINE', 1: '10V', 2: '-2.2,-1,-0.25,0.25,1,2.2', 4: 41876.0, 5: 9741010}
+3 {0: 'DCV', 1: '200mV', 2: '-0.2,0.2', 4: 41876.0, 5: 9741010}
+4 {0: 'DCV', 1: '2V', 2: '-2,2', 4: 41876.0, 5: 9741010}
+5 {0: 'DCV', 1: '20V', 2: '-20,20', 4: 41876.0, 5: 9741010}
+6 {0: 'DCV', 1: '200V', 2: '-200,200', 4: 41876.0, 5: 9741010}
+7 {0: 'DCV', 1: '1000V', 2: '-1000,1000', 4: 41876.0, 5: 9741010}
+8 {0: 'DCI', 1: '200uA', 2: '-0.0002,0.0002', 4: 41876.0, 5: 9741010}
+9 {0: 'DCI', 1: '2mA', 2: '-0.002,0.002', 4: 41876.0, 5: 9741010}
+10 {0: 'DCI', 1: '20mA', 2: '-0.02,0.02', 4: 41876.0, 5: 9741010}
+11 {0: 'DCI', 1: '200mA', 2: '-0.2,0.2', 4: 41876.0, 5: 9741010}
+12 {0: 'FRES_LINE', 1: '200ohm', 2: '0,0.4,0.8,1.2,1.6,2,2.4,2.8,3.2,3.6,4,4.4', 4: 41876.0, 5: 9741010}
+13 {0: 'FRES', 1: '200ohm', 2: '200', 4: 41876.0, 5: 9741010}
+14 {0: 'FRES', 1: '2kohm', 2: '2000', 4: 41876.0, 5: 9741010}
+15 {0: 'FRES', 1: '20kohm', 2: '20000', 4: 41876.0, 5: 9741010}
+16 {0: 'FRES', 1: '200kohm', 2: '200000', 4: 41876.0, 5: 9741010}
+17 {0: 'DCV_VER_ADD', 1: '2V', 2: '1.6,0.6,-0.6,-1.6', 4: 41876.0, 5: 9741010}
