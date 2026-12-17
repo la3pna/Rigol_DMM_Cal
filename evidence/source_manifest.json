@@ -1,0 +1,197 @@
+[
+  {
+    "path": "rigol_decoded/DM3058校准校验.xls",
+    "size": 2198528,
+    "sha256": "110b8df4e40bd7869daf5e69ed7379ac0ad7239f460e77377ed23e92f188c83f"
+  },
+  {
+    "path": "rigol_decoded/DM3058校准校验5560.xls",
+    "size": 2194432,
+    "sha256": "012dcffd6952abd17af2eb57a8c253d4ee57bc78c3d0c1a95e15f536fbd8004a"
+  },
+  {
+    "path": "rigol_decoded/DM3058校准校验5560_EN.xls",
+    "size": 2194432,
+    "sha256": "d9d5e0a67af1fe16b114bae523a7344fee68b1134d5be5e2e3b004e0aedcc1dc"
+  },
+  {
+    "path": "rigol_decoded/DM3058校准校验_EN.xls",
+    "size": 2199040,
+    "sha256": "fcc9abc7816b7fbe02ca9a8bfd9437957a0af8e8e5a0e303a921c2e458fd8143"
+  },
+  {
+    "path": "rigol_decoded/DM3068校准校验.xls",
+    "size": 515072,
+    "sha256": "49d8dcbb5edff6786a47ec42ebf09553bad1c56689521949f772734da4148dfb"
+  },
+  {
+    "path": "rigol_decoded/DM3068校准校验5560.xls",
+    "size": 1699328,
+    "sha256": "6c205d6fb80d6223564c47e108b872c7ce41c4794cb268e9ab7c80c483d6903f"
+  },
+  {
+    "path": "rigol_decoded/DM3068校准校验5560_EN.xls",
+    "size": 1698816,
+    "sha256": "971475da57809687b5e8f4e27d60f94597261635924451dd726700b47c5007ce"
+  },
+  {
+    "path": "rigol_decoded/DM3068校准校验_EN.xls",
+    "size": 515072,
+    "sha256": "a3b1665eb949c2d70858319cf2f75d936fdf37133bf96d7e0fc098ab762edda6"
+  },
+  {
+    "path": "rigol_decoded/DM858E校准校验.xls",
+    "size": 736256,
+    "sha256": "8ff0933dd8c0c53f1b70db7136760d7a311241fb6234bbddab4b77c279314530"
+  },
+  {
+    "path": "rigol_decoded/DM858E校准校验5560.xls",
+    "size": 735744,
+    "sha256": "54859a15ddf96cc0dec3d32ce690d49650bcb4f3cb8d4644c003317aa30a5db3"
+  },
+  {
+    "path": "rigol_decoded/DM858E校准校验5560_EN.xls",
+    "size": 736256,
+    "sha256": "1e36264e613c923096ea1f99bf6bb2a58b0c8e5f528e90f89f22fb155c5952ae"
+  },
+  {
+    "path": "rigol_decoded/DM858E校准校验_EN.xls",
+    "size": 737280,
+    "sha256": "b34d8410de50665a985531ef5f96491b13ee0537f43c3a86306a26f529957b9a"
+  },
+  {
+    "path": "rigol_decoded/DM858校准校验.xls",
+    "size": 739328,
+    "sha256": "c77a956e158e9135bb3458801eea233be55f5f8aeafb63b41da55095c18c47e7"
+  },
+  {
+    "path": "rigol_decoded/DM858校准校验5560.xls",
+    "size": 739328,
+    "sha256": "d0f509af80692619a8c76d7fc63c34c582356c5a8a7b94dc9cb53daca9c6f2dc"
+  },
+  {
+    "path": "rigol_decoded/DM858校准校验5560_EN.xls",
+    "size": 739840,
+    "sha256": "164b6ea24b516f4169492e5e51d0edd743f52f72149832b1c0432e08835763f3"
+  },
+  {
+    "path": "rigol_decoded/DM858校准校验_EN.xls",
+    "size": 739840,
+    "sha256": "a924cc7b827882e044be45da3907fc2555cb890b54c6ef4e890c9ba3eb8ce8a1"
+  },
+  {
+    "path": "rigol_decoded/parameter.xls",
+    "size": 123904,
+    "sha256": "c834c86e61a706b47b68c99ded1b43963cdfd591da0161a9f3357a8c98d9540a"
+  },
+  {
+    "path": "rigol_work/Firmware/3068U版本/DM3068_System.ldr",
+    "size": 2097201,
+    "sha256": "be3322fdad9355a992d9242772df5b928c8f3468a98938739303eddb18b3d06d"
+  },
+  {
+    "path": "rigol_work/Firmware/3068版本/DM3068_System.ldr",
+    "size": 2097201,
+    "sha256": "5df8209689e27181ff256dc4ffcfab31596c3ebd8539925df610d1526893476a"
+  },
+  {
+    "path": "rigol_work/SnipeCalVER/DM3058校准校验.cas",
+    "size": 2198536,
+    "sha256": "e84b50a55e078073e486df6c0ed9e05f67617d3420722f843c368303fedfbdb9"
+  },
+  {
+    "path": "rigol_work/SnipeCalVER/DM3058校准校验5560.cas",
+    "size": 2194440,
+    "sha256": "95ec63b37eee77e849bd1faf7d01564cab337a54515f9dda874adc063f9ac494"
+  },
+  {
+    "path": "rigol_work/SnipeCalVER/DM3058校准校验5560_EN.cas",
+    "size": 2194440,
+    "sha256": "4e1f9245fa21901e082ee030e47531c1750d62d38db38bca02aa2d7ba1e1e182"
+  },
+  {
+    "path": "rigol_work/SnipeCalVER/DM3058校准校验_EN.cas",
+    "size": 2199048,
+    "sha256": "09f75effb1be350c70342b58424f747b56ccc0aac0afbc05e419601bffa265ca"
+  },
+  {
+    "path": "rigol_work/SnipeCalVER/DM3068_Standard_Point.xls",
+    "size": 19456,
+    "sha256": "31c5014b4ce1e13f230fbc33c4ab38de2a563b5e4a7d118265b9cff402b9e4ea"
+  },
+  {
+    "path": "rigol_work/SnipeCalVER/DM3068校准校验.cas",
+    "size": 515080,
+    "sha256": "2761801c9a4eb426619a48c79ca7ff22d995b250d78ab995a88bfe4f87c7e4e9"
+  },
+  {
+    "path": "rigol_work/SnipeCalVER/DM3068校准校验5560.cas",
+    "size": 1699336,
+    "sha256": "564f31bafdbc2ac923ebfbfc1d4a303882e6ea135e9fcf17b5fe2f9c0ca54e4d"
+  },
+  {
+    "path": "rigol_work/SnipeCalVER/DM3068校准校验5560_EN.cas",
+    "size": 1698824,
+    "sha256": "4ed34aa044f4e3c0ea0c1be44f3535f161135fa7bb8da2d21aa0cd6ec98c4e82"
+  },
+  {
+    "path": "rigol_work/SnipeCalVER/DM3068校准校验_EN.cas",
+    "size": 515080,
+    "sha256": "351b5c5ec13fc2a3212a22f5afd8a18f1d2e95d8282b59e50f0ab8f46db83eb6"
+  },
+  {
+    "path": "rigol_work/SnipeCalVER/DM858E校准校验.cas",
+    "size": 736264,
+    "sha256": "1ac2cfd79ef2ba9dc05d0cc4b27ac86f0bf8224513d1c237c5c96e6162308622"
+  },
+  {
+    "path": "rigol_work/SnipeCalVER/DM858E校准校验5560.cas",
+    "size": 735752,
+    "sha256": "bafb94906d3b2b3c5ef3ab5acc02a22d1386a1431e2e3deecfc45941ed7381e9"
+  },
+  {
+    "path": "rigol_work/SnipeCalVER/DM858E校准校验5560_EN.cas",
+    "size": 736264,
+    "sha256": "ce2bb9a1cb86a616f4299b6e4af91bbe2ddb712ba7d6434d0d4d93b9b73b9b69"
+  },
+  {
+    "path": "rigol_work/SnipeCalVER/DM858E校准校验_EN.cas",
+    "size": 737288,
+    "sha256": "e3ac7b810f4198f3d4b4068e1a9de1e6ac697db7f7126a9e3fbaf2a2ee6ff9b2"
+  },
+  {
+    "path": "rigol_work/SnipeCalVER/DM858校准校验.cas",
+    "size": 739336,
+    "sha256": "ac8f7689c03dd826506a5354118ca05f5fabbc51d3c1e291800cbd6ffbf027cd"
+  },
+  {
+    "path": "rigol_work/SnipeCalVER/DM858校准校验5560.cas",
+    "size": 739336,
+    "sha256": "b662ba492445e5e605847ace9e0d8664c2e41b8f156d445d0ccc4ad2d2510430"
+  },
+  {
+    "path": "rigol_work/SnipeCalVER/DM858校准校验5560_EN.cas",
+    "size": 739848,
+    "sha256": "2fbc13c71ae6536ddc377869e7350bdbf2c7ddceff0eeb85bfa4ae0f3b96c378"
+  },
+  {
+    "path": "rigol_work/SnipeCalVER/DM858校准校验_EN.cas",
+    "size": 739848,
+    "sha256": "c3e1bccc271b1023cace69b624dbac4fe674f58864f6349522a02a33a263c0af"
+  },
+  {
+    "path": "rigol_work/SnipeCalVER/SnipeCalVER.exe",
+    "size": 486912,
+    "sha256": "1764ae02457ddb0e120fac9bea97c7147041bab93a0f95ff177d6af2d8dba76d"
+  },
+  {
+    "path": "rigol_work/SnipeCalVER/SnipeCalVER.pdb",
+    "size": 503296,
+    "sha256": "e399c5681bf6c5ea5b560225e24561a7e3823eac3b267b2a6ac3193e17f0a592"
+  },
+  {
+    "path": "rigol_work/SnipeCalVER/parameter.vpf",
+    "size": 123912,
+    "sha256": "5033511ac69945bc6a5ad7bfcb5285538a1a9d0b672997deef7fed90e121f6e8"
+  }
+]

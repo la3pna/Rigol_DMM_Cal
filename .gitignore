@@ -1,0 +1,10 @@
+local_archive/
+decoded/
+*.cas
+*.vpf
+*.ldr
+*.xls
+*.exe
+*.dll
+*.pdb
+__pycache__/
