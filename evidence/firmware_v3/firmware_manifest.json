@@ -1,0 +1,100 @@
+[
+  {
+    "file": "DM3068_System.ldr",
+    "version": "01.01.00.01.10.00.00",
+    "bytes": 2097201,
+    "sha256": "c4e553511d4b687b3b738c0459ddf8f050d4a9a6f13bb97713331d83fba27d2c",
+    "wrapper_bytes": 49,
+    "boot_blocks": 65,
+    "boot_end": 115123,
+    "boot_sha256": "558c3c013dcb329f95c5de8dfbcb1b3bc3e2dbe1927dcf0cc5ea2f1135980d23",
+    "compressed_offset": 327729,
+    "compressed_bytes": 733464,
+    "declared_decoded_bytes": 1837254,
+    "compressed_end": 1061206,
+    "decoded_sha256": "e46b223f81fafa7fa1fa1d1f9ce24362d00985d00b3bbbe0ccaa8a57e3d1fca3",
+    "lzma_eof": false,
+    "application_kind": "compressed",
+    "application_blocks": 2681,
+    "application_end": 1837254,
+    "application_address_min": 4,
+    "fpga_sync_offsets": [
+      1880117
+    ],
+    "mapped_token_hits": 34,
+    "pointer_candidates": 130
+  },
+  {
+    "file": "DM3068_System.ldr",
+    "version": "01.01.00.04.24.29.00",
+    "bytes": 2097201,
+    "sha256": "be3322fdad9355a992d9242772df5b928c8f3468a98938739303eddb18b3d06d",
+    "wrapper_bytes": 49,
+    "boot_blocks": 65,
+    "boot_end": 115123,
+    "boot_sha256": "558c3c013dcb329f95c5de8dfbcb1b3bc3e2dbe1927dcf0cc5ea2f1135980d23",
+    "compressed_offset": 327729,
+    "compressed_bytes": 532040,
+    "declared_decoded_bytes": 1460862,
+    "compressed_end": 859782,
+    "decoded_sha256": "eb1f90fc5b1be81323b530f060623bd1a5b2ea6e84ed77f8f927e98a1eb399e1",
+    "lzma_eof": false,
+    "application_kind": "compressed",
+    "application_blocks": 2596,
+    "application_end": 1460862,
+    "application_address_min": 4,
+    "fpga_sync_offsets": [
+      1880117
+    ],
+    "mapped_token_hits": 15,
+    "pointer_candidates": 70
+  },
+  {
+    "file": "DM3068_System.ldr",
+    "version": "01.01.00.01.11.00.00",
+    "bytes": 2097201,
+    "sha256": "5df8209689e27181ff256dc4ffcfab31596c3ebd8539925df610d1526893476a",
+    "wrapper_bytes": 49,
+    "boot_blocks": 65,
+    "boot_end": 115123,
+    "boot_sha256": "558c3c013dcb329f95c5de8dfbcb1b3bc3e2dbe1927dcf0cc5ea2f1135980d23",
+    "compressed_offset": 327729,
+    "compressed_bytes": 732352,
+    "declared_decoded_bytes": 1846644,
+    "compressed_end": 1060094,
+    "decoded_sha256": "06701731bb02ec96ad687f78b651cd1a33fa810f84c6572d47730f33d34fe682",
+    "lzma_eof": false,
+    "application_kind": "compressed",
+    "application_blocks": 2679,
+    "application_end": 1846644,
+    "application_address_min": 4,
+    "fpga_sync_offsets": [
+      1880117
+    ],
+    "mapped_token_hits": 34,
+    "pointer_candidates": 130
+  },
+  {
+    "file": "DM3058_System.ldr",
+    "version": "01.01.00.02.03.01.00",
+    "bytes": 2097201,
+    "sha256": "58c096fa863e38c756a25aec911996023cde6ec84c0cb76202455fdcfd34087b",
+    "wrapper_bytes": 49,
+    "boot_blocks": 2481,
+    "boot_end": 1704227,
+    "boot_sha256": "192d196ab10fc58473ab86215feba9d5ccc9e4fcdcd2298db0f81d225618e17b",
+    "application_kind": "direct",
+    "application_blocks": 2481,
+    "application_end": 1704227,
+    "application_address_min": 4,
+    "fpga_sync_offsets": [],
+    "mapped_token_hits": 22,
+    "pointer_candidates": 54
+  },
+  {
+    "file": "DM800(ARM)Update.GEL",
+    "bytes": 58507679,
+    "sha256": "0bb8c172ff870f8e7a3de59066c8ce58c9d5974313ec6ac4a38cc01540a63a84",
+    "members": 13
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "file": "DM3068(DSP)update.zip",
+    "bytes": 1380780,
+    "sha256": "9e027b21d77acec3696eec072f5bccb82b9b9a97673a80e059ac7a70d8d28bf4"
+  },
+  {
+    "file": "DM800 Firmware.zip",
+    "bytes": 58252995,
+    "sha256": "cf626a169153c6edf8b5f79e62392d11fda976086f4dae96b07a5ab01287513e"
+  },
+  {
+    "file": "DM3058 firmware.zip",
+    "bytes": 951010,
+    "sha256": "c125697d9e38c7006e0908707bac649a3122a6dbf211bb0ecf4ec145479fcf47"
+  },
+  {
+    "file": "Rigol_analysis.zip",
+    "bytes": 27678427,
+    "sha256": "5a9e74a73a62f925f366ed68e76ee578d95bc6706d74634f84d136cd736c0f8c"
+  }
+]

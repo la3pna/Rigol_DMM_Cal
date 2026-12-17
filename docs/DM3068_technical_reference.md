@@ -1,3 +1,5 @@
+> Revision 3 update: see [Firmware analysis](firmware_analysis.md). The Blackfin architecture, LZMA application format and mapped SCPI token addresses are now established; older firmware statements in this document are retained as historical revision-2 findings. The exact chip, dispatch handlers and calibration-data backup remain unresolved.
+
 # Rigol DM3068 — calibration architecture and protocol research
 
 **Revision 2 | 2026-12-17 | Static analysis, not hardware validated**

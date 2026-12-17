@@ -1,0 +1,8 @@
+ 19773: 000ec829   276 FUNC    GLOBAL DEFAULT   14 CDataManage::cbCaliAccSet(unsigned int, google::protobuf::Map<int, Value> const&, google::protobuf::Map<int, Value>*)
+ 19774: 000ec93d   400 FUNC    GLOBAL DEFAULT   14 CDataManage::cbCaliAccSave(unsigned int, google::protobuf::Map<int, Value> const&, google::protobuf::Map<int, Value>*)
+ 19775: 000ec2fd   240 FUNC    GLOBAL DEFAULT   14 CDataManage::cbCaliDataGet(unsigned int, google::protobuf::Map<int, Value> const&, google::protobuf::Map<int, Value>*)
+ 19776: 000ec235   200 FUNC    GLOBAL DEFAULT   14 CDataManage::cbCaliDataSet(unsigned int, google::protobuf::Map<int, Value> const&, google::protobuf::Map<int, Value>*)
+ 19777: 000ec415   436 FUNC    GLOBAL DEFAULT   14 CDataManage::cbCaliDataSave(unsigned int, google::protobuf::Map<int, Value> const&, google::protobuf::Map<int, Value>*)
+ 19778: 000ec3ed    40 FUNC    GLOBAL DEFAULT   14 CDataManage::cbCaliStateGet(unsigned int, google::protobuf::Map<int, Value> const&, google::protobuf::Map<int, Value>*)
+ 19779: 000eba41   672 FUNC    GLOBAL DEFAULT   14 CDataManage::DM_LoadCaliData(unsigned int, std::__ndk1::vector<structCaliPoint, std::__ndk1::allocator<structCaliPoint> >)
+ 19781: 000ec5c9   608 FUNC    GLOBAL DEFAULT   14 CDataManage::cbCaliDataDelete(unsigned int, google::protobuf::Map<int, Value> const&, google::protobuf::Map<int, Value>*)
