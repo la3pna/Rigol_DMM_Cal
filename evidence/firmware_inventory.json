@@ -1,0 +1,192 @@
+{
+  "images": [
+    {
+      "path": "Firmware/3068U版本/DM3068_System.ldr",
+      "bytes": 2097201,
+      "sha256": "be3322fdad9355a992d9242772df5b928c8f3468a98938739303eddb18b3d06d",
+      "header": "RIGOL:DM3:SYSTEM UPDATE FILE01.01.00.04.24.29.00",
+      "menu_strings": [
+        {
+          "offset_hex": "0x19cd41",
+          "text": "Cali: "
+        },
+        {
+          "offset_hex": "0x19d165",
+          "text": "Calibrate On/Off"
+        },
+        {
+          "offset_hex": "0x19d291",
+          "text": "Calibration"
+        },
+        {
+          "offset_hex": "0x1a0660",
+          "text": "Cannot Calibrate"
+        },
+        {
+          "offset_hex": "0x1b6376",
+          "text": "Calibration Comeback:"
+        },
+        {
+          "offset_hex": "0x1b638c",
+          "text": "Press this key to restore the calibration under the current range to default."
+        },
+        {
+          "offset_hex": "0x1b63e4",
+          "text": "Press this key to restore all calibration data to defaults."
+        },
+        {
+          "offset_hex": "0x1b64ca",
+          "text": "Calibration Save:"
+        },
+        {
+          "offset_hex": "0x1b64dc",
+          "text": "Press this key to store the calibration results of the current item and range."
+        },
+        {
+          "offset_hex": "0x1b6716",
+          "text": "Press this key to enter the calibration of the current item and range."
+        },
+        {
+          "offset_hex": "0x1b8898",
+          "text": "Gain Calibration:"
+        },
+        {
+          "offset_hex": "0x1b88aa",
+          "text": "Press this key to perform the gain calibration for the current item under the current range."
+        },
+        {
+          "offset_hex": "0x1b9f76",
+          "text": "Half-Scale Calibration:"
+        },
+        {
+          "offset_hex": "0x1b9f8e",
+          "text": "Press this key to execute the Half-Scale Position calibration for the current item under the current range."
+        },
+        {
+          "offset_hex": "0x1ba5a4",
+          "text": "Press this key to open or close the calibration."
+        },
+        {
+          "offset_hex": "0x1ba782",
+          "text": "This key provides an access to enter the calibration of the meter under a password restriction."
+        },
+        {
+          "offset_hex": "0x1bbc89",
+          "text": "This key is used to turn on or off the system security in order to make a calibration when password verification is successful."
+        },
+        {
+          "offset_hex": "0x1bd19b",
+          "text": "Calibrate:"
+        },
+        {
+          "offset_hex": "0x1bda8f",
+          "text": "Press this key to enter the setting interface about the system, remote interface and calibration."
+        },
+        {
+          "offset_hex": "0x1bdd1e",
+          "text": "Offset Calibration:"
+        },
+        {
+          "offset_hex": "0x1bdd32",
+          "text": "Press this key to calibrate the Zero Position of the current Project range. When the current Project is Capacitance, remove the HI-test-lead and earth the other test leads (HI, HI-Sense, LO-Sense,I)."
+        }
+      ]
+    },
+    {
+      "path": "Firmware/3068版本/DM3068_System.ldr",
+      "bytes": 2097201,
+      "sha256": "5df8209689e27181ff256dc4ffcfab31596c3ebd8539925df610d1526893476a",
+      "header": "RIGOL:DM3:SYSTEM UPDATE FILE01.01.00.01.11.00.00",
+      "menu_strings": [
+        {
+          "offset_hex": "0x19cd41",
+          "text": "Cali: "
+        },
+        {
+          "offset_hex": "0x19d165",
+          "text": "Calibrate On/Off"
+        },
+        {
+          "offset_hex": "0x19d291",
+          "text": "Calibration"
+        },
+        {
+          "offset_hex": "0x1a0660",
+          "text": "Cannot Calibrate"
+        },
+        {
+          "offset_hex": "0x1b6376",
+          "text": "Calibration Comeback:"
+        },
+        {
+          "offset_hex": "0x1b638c",
+          "text": "Press this key to restore the calibration under the current range to default."
+        },
+        {
+          "offset_hex": "0x1b63e4",
+          "text": "Press this key to restore all calibration data to defaults."
+        },
+        {
+          "offset_hex": "0x1b64ca",
+          "text": "Calibration Save:"
+        },
+        {
+          "offset_hex": "0x1b64dc",
+          "text": "Press this key to store the calibration results of the current item and range."
+        },
+        {
+          "offset_hex": "0x1b6716",
+          "text": "Press this key to enter the calibration of the current item and range."
+        },
+        {
+          "offset_hex": "0x1b8898",
+          "text": "Gain Calibration:"
+        },
+        {
+          "offset_hex": "0x1b88aa",
+          "text": "Press this key to perform the gain calibration for the current item under the current range."
+        },
+        {
+          "offset_hex": "0x1b9f76",
+          "text": "Half-Scale Calibration:"
+        },
+        {
+          "offset_hex": "0x1b9f8e",
+          "text": "Press this key to execute the Half-Scale Position calibration for the current item under the current range."
+        },
+        {
+          "offset_hex": "0x1ba5a4",
+          "text": "Press this key to open or close the calibration."
+        },
+        {
+          "offset_hex": "0x1ba782",
+          "text": "This key provides an access to enter the calibration of the meter under a password restriction."
+        },
+        {
+          "offset_hex": "0x1bbc89",
+          "text": "This key is used to turn on or off the system security in order to make a calibration when password verification is successful."
+        },
+        {
+          "offset_hex": "0x1bd19b",
+          "text": "Calibrate:"
+        },
+        {
+          "offset_hex": "0x1bda8f",
+          "text": "Press this key to enter the setting interface about the system, remote interface and calibration."
+        },
+        {
+          "offset_hex": "0x1bdd1e",
+          "text": "Offset Calibration:"
+        },
+        {
+          "offset_hex": "0x1bdd32",
+          "text": "Press this key to calibrate the Zero Position of the current Project range. When the current Project is Capacitance, remove the HI-test-lead and earth the other test leads (HI, HI-Sense, LO-Sense,I)."
+        }
+      ]
+    }
+  ],
+  "different_byte_positions": 756357,
+  "identical_4096_byte_blocks_including_partial_final": 314,
+  "total_blocks": 513,
+  "exe_sha256": "1764ae02457ddb0e120fac9bea97c7147041bab93a0f95ff177d6af2d8dba76d"
+}

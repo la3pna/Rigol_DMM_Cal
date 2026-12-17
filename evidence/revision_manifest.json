@@ -1,0 +1,82 @@
+[
+  {
+    "path": "README.md",
+    "sha256": "59606cd9c9ea48ba6ea7ec62be46774c684525e72e6399391880c4771b73489e",
+    "bytes": 598
+  },
+  {
+    "path": "docs/DM3068_technical_reference.md",
+    "sha256": "19214c6a54351e7455d8687e4e60133d019da823017e2767c3e02f483a98b02e",
+    "bytes": 28519
+  },
+  {
+    "path": "docs/analysis_2026-12-17_initial_superseded.md",
+    "sha256": "37c1451eedc6de3c89945c5596a3a4b64f4d989195c98e589c78f28bd199a01a",
+    "bytes": 9302
+  },
+  {
+    "path": "evidence/dm3068_commands.csv",
+    "sha256": "c842b0bf450bd878ef3d90102724223260a8f8b71da83da3bb8634f49f17d8cc",
+    "bytes": 31597
+  },
+  {
+    "path": "evidence/dm3068_sections.csv",
+    "sha256": "96c059d79d3eb55ab491421a3dfa1e6ff6959dfa28e8bbe3f6bc062ea08bac94",
+    "bytes": 15135
+  },
+  {
+    "path": "evidence/dm3068_steps.csv",
+    "sha256": "99d7aef30fd357793c3ee5360e35bcab313a3f616f8cf4e023968f86da78d260",
+    "bytes": 24662
+  },
+  {
+    "path": "evidence/firmware_inventory.json",
+    "sha256": "6cb7839288b0588d8190df18855388a9cb1a9f292645ee113ee44f296446da46",
+    "bytes": 6463
+  },
+  {
+    "path": "evidence/full_il.txt",
+    "sha256": "1e001b419de1b403b13bb2491f5e594f2d26b9e77726c07703c8019f731a9177",
+    "bytes": 2996667
+  },
+  {
+    "path": "evidence/reference_points.csv",
+    "sha256": "659db1fa1b880117bf64d1e3e35882ef9a7706d1c0983532a51e5925b62e123f",
+    "bytes": 444
+  },
+  {
+    "path": "evidence/source_manifest.json",
+    "sha256": "aaf9497b6f409fe7941d4a8e811578c3a180f32ffc20d1ffeb0b5eb120d7974b",
+    "bytes": 6613
+  },
+  {
+    "path": "evidence/verification_write_flags.csv",
+    "sha256": "26676997b8e73635156c807d42e352ea4076cd8f178168b1e4ca4cde139bc495",
+    "bytes": 1258
+  },
+  {
+    "path": "tools/biff8_inspect.py",
+    "sha256": "2adf1de1a307e1b64d583e09047014f18ce83bc69e7feb2ae73f7335bbf2d46c",
+    "bytes": 3084
+  },
+  {
+    "path": "tools/disassemble_il.py",
+    "sha256": "7f313f87813374856099b390f29a2ae84125f81342699739339b1b9499beef9f",
+    "bytes": 4598
+  },
+  {
+    "path": "tools/extract_calibration.py",
+    "sha256": "123b1530ecd3a446d59c02c3730edb059d51aadb1eeabaa2c184fecb19d20cd9",
+    "bytes": 2680
+  },
+  {
+    "path": "tools/index_dm3068.py",
+    "sha256": "3e35d868b49b53f402e63386c8960d656dc254b98b258217333220563d6db504",
+    "bytes": 2565
+  },
+  {
+    "path": "tools/inspect_dotnet.py",
+    "sha256": "15022429337480141baf88c51fe9cc94a9a10c82480e2601f05926ae4aeac05b",
+    "bytes": 2811
+  }
+]
