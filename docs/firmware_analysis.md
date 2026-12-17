@@ -1,5 +1,7 @@
 # Rigol DM3068 firmware investigation — revision 3
 
+**Revision 4 update:** see [SCPI dictionary and dispatch](scpi_dispatch.md) for the reconstructed command hierarchy, function vector addresses, call candidates and correction of the DATA? interpretation. The unresolved statements in sections 5 and 8 below are historical.
+
 Date: 2026-12-17. Companion to `DM3068_technical_reference.md`. This chapter supersedes the firmware limitations in revision 2; the host-side SWALLOW mapping remains in force. All results are from offline analysis. No physical instrument has been connected, updated or adjusted. No claim of verified calibration-data readback is made.
 
 ## 1. Sources and reproducibility

@@ -1,0 +1,231 @@
+[
+  {
+    "file": "DM3068_System.ldr",
+    "version": "01.01.00.01.10.00.00",
+    "sha256": "c4e553511d4b687b3b738c0459ddf8f050d4a9a6f13bb97713331d83fba27d2c",
+    "trees": [
+      {
+        "base": "0xa827c0",
+        "nodes": 553,
+        "terminal_nodes": 417,
+        "handler_count": 417,
+        "vector_candidates": [
+          "0xa84ad0"
+        ],
+        "selected_vector": "0xa84ad0"
+      },
+      {
+        "base": "0xa854e8",
+        "nodes": 101,
+        "terminal_nodes": 97,
+        "handler_count": 97,
+        "vector_candidates": [
+          "0xa877f8"
+        ],
+        "selected_vector": "0xa877f8"
+      },
+      {
+        "base": "0xa88918",
+        "nodes": 318,
+        "terminal_nodes": 249,
+        "handler_count": 249,
+        "vector_candidates": [
+          "0xa8ac28"
+        ],
+        "selected_vector": "0xa8ac28"
+      }
+    ],
+    "vector_runs": [
+      {
+        "base": "0x26eed8",
+        "length": 29
+      },
+      {
+        "base": "0x2c182c",
+        "length": 37
+      },
+      {
+        "base": "0xa7e540",
+        "length": 20
+      },
+      {
+        "base": "0xa84ad0",
+        "length": 417
+      },
+      {
+        "base": "0xa877f8",
+        "length": 97
+      },
+      {
+        "base": "0xa8ac28",
+        "length": 249
+      },
+      {
+        "base": "0xa8cddc",
+        "length": 38
+      }
+    ]
+  },
+  {
+    "file": "DM3068_System.ldr",
+    "version": "01.01.00.01.11.00.00",
+    "sha256": "5df8209689e27181ff256dc4ffcfab31596c3ebd8539925df610d1526893476a",
+    "trees": [
+      {
+        "base": "0xa82aac",
+        "nodes": 556,
+        "terminal_nodes": 419,
+        "handler_count": 419,
+        "vector_candidates": [
+          "0xa84d6c"
+        ],
+        "selected_vector": "0xa84d6c"
+      },
+      {
+        "base": "0xa85778",
+        "nodes": 101,
+        "terminal_nodes": 97,
+        "handler_count": 97,
+        "vector_candidates": [
+          "0xa87a38"
+        ],
+        "selected_vector": "0xa87a38"
+      },
+      {
+        "base": "0xa88b50",
+        "nodes": 318,
+        "terminal_nodes": 249,
+        "handler_count": 249,
+        "vector_candidates": [
+          "0xa8ae10"
+        ],
+        "selected_vector": "0xa8ae10"
+      }
+    ],
+    "vector_runs": [
+      {
+        "base": "0x26eed8",
+        "length": 29
+      },
+      {
+        "base": "0x2c19c4",
+        "length": 37
+      },
+      {
+        "base": "0xa7e7e8",
+        "length": 20
+      },
+      {
+        "base": "0xa84d6c",
+        "length": 419
+      },
+      {
+        "base": "0xa87a38",
+        "length": 97
+      },
+      {
+        "base": "0xa8ae10",
+        "length": 249
+      },
+      {
+        "base": "0xa8cfbc",
+        "length": 38
+      }
+    ]
+  },
+  {
+    "file": "DM3068_System.ldr",
+    "version": "01.01.00.04.24.29.00",
+    "sha256": "be3322fdad9355a992d9242772df5b928c8f3468a98938739303eddb18b3d06d",
+    "trees": [],
+    "vector_runs": [
+      {
+        "base": "0x270e3c",
+        "length": 30
+      },
+      {
+        "base": "0x285bac",
+        "length": 37
+      },
+      {
+        "base": "0x2f9328",
+        "length": 20
+      },
+      {
+        "base": "0x2ff92c",
+        "length": 423
+      },
+      {
+        "base": "0xa62a0c",
+        "length": 38
+      }
+    ]
+  },
+  {
+    "file": "DM3058_System.ldr",
+    "version": "01.01.00.02.03.01.00",
+    "sha256": "58c096fa863e38c756a25aec911996023cde6ec84c0cb76202455fdcfd34087b",
+    "trees": [
+      {
+        "base": "0xa786f8",
+        "nodes": 406,
+        "terminal_nodes": 308,
+        "handler_count": 308,
+        "vector_candidates": [
+          "0xa7b918"
+        ],
+        "selected_vector": "0xa7b918"
+      },
+      {
+        "base": "0xa7c70c",
+        "nodes": 116,
+        "terminal_nodes": 107,
+        "handler_count": 107,
+        "vector_candidates": [
+          "0xa7f92c"
+        ],
+        "selected_vector": "0xa7f92c"
+      },
+      {
+        "base": "0xa80e14",
+        "nodes": 325,
+        "terminal_nodes": 252,
+        "handler_count": 252,
+        "vector_candidates": [
+          "0xa84034"
+        ],
+        "selected_vector": "0xa84034"
+      }
+    ],
+    "vector_runs": [
+      {
+        "base": "0x25a3a4",
+        "length": 29
+      },
+      {
+        "base": "0x2ae11c",
+        "length": 37
+      },
+      {
+        "base": "0xa75e60",
+        "length": 20
+      },
+      {
+        "base": "0xa7b918",
+        "length": 308
+      },
+      {
+        "base": "0xa7f92c",
+        "length": 107
+      },
+      {
+        "base": "0xa84034",
+        "length": 252
+      },
+      {
+        "base": "0xa8863c",
+        "length": 38
+      }
+    ]
+  }
+]
