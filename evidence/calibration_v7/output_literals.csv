@@ -1,0 +1,17 @@
+version,role,site,register,value,text
+01.01.00.01.10.00.00,output_helper,0xd5ea,9,0x1813fd,
+01.01.00.01.10.00.00,output_helper,0xd5fc,0,0x2000f,
+01.01.00.01.10.00.00,output_helper,0xd60a,9,0x1813fd,
+01.01.00.01.10.00.00,output_helper,0xd622,8,0x1814f8,
+01.01.00.01.10.00.00,output_helper,0xd63c,9,0x1813fd,
+01.01.00.01.10.00.00,output_helper,0xd654,10,0x1814f8,
+01.01.00.01.10.00.00,output_helper,0xd66a,0,0x2000f,
+01.01.00.01.10.00.00,completion_tail,0xa08f6,0,0xa819fc,:CALIBRATION:STEP %d
+01.01.00.01.11.00.00,output_helper,0xdad6,9,0x1813fd,
+01.01.00.01.11.00.00,output_helper,0xdae8,0,0x2000f,
+01.01.00.01.11.00.00,output_helper,0xdaf6,9,0x1813fd,
+01.01.00.01.11.00.00,output_helper,0xdb0e,8,0x1814f8,
+01.01.00.01.11.00.00,output_helper,0xdb28,9,0x1813fd,
+01.01.00.01.11.00.00,output_helper,0xdb40,10,0x1814f8,
+01.01.00.01.11.00.00,output_helper,0xdb56,0,0x2000f,
+01.01.00.01.11.00.00,completion_tail,0xa2026,0,0xa81cd4,:CALIBRATION:STEP %d

@@ -1,0 +1,51 @@
+{
+  "01.01.00.01.10.00.00": {
+    "tree_records": 972,
+    "terminal_records": 763,
+    "unique_paths": 662,
+    "classifications": {
+      "other_action_unverified": 301,
+      "other_query_unverified": 307,
+      "identity_query_candidate": 3,
+      "state_or_persistence": 7,
+      "test_potential_side_effects": 5,
+      "calibration_restricted": 26,
+      "service_configuration_restricted": 13
+    }
+  },
+  "01.01.00.01.11.00.00": {
+    "tree_records": 975,
+    "terminal_records": 765,
+    "unique_paths": 664,
+    "classifications": {
+      "other_action_unverified": 302,
+      "other_query_unverified": 308,
+      "identity_query_candidate": 3,
+      "state_or_persistence": 7,
+      "test_potential_side_effects": 5,
+      "calibration_restricted": 26,
+      "service_configuration_restricted": 13
+    }
+  },
+  "01.01.00.02.03.01.00": {
+    "tree_records": 847,
+    "terminal_records": 667,
+    "unique_paths": 578,
+    "classifications": {
+      "other_action_unverified": 268,
+      "other_query_unverified": 270,
+      "identity_query_candidate": 3,
+      "state_or_persistence": 6,
+      "test_potential_side_effects": 5,
+      "calibration_restricted": 19,
+      "service_configuration_restricted": 7
+    }
+  },
+  "ordinary_DM3068_diff": {
+    "added": [
+      ":SENSE:RESISTANCE:LOWER:VOLTAGE",
+      ":SENSE:RESISTANCE:LOWER:VOLTAGE?"
+    ],
+    "removed": []
+  }
+}

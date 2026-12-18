@@ -1,0 +1,7 @@
+version,role,site,target
+01.01.00.01.10.00.00,output_helper,0xd5f4,0xcdc6
+01.01.00.01.10.00.00,output_helper,0xd62e,0xee494
+01.01.00.01.10.00.00,completion_tail,0xa08fe,0xd5ce
+01.01.00.01.11.00.00,output_helper,0xdae0,0xd2b2
+01.01.00.01.11.00.00,output_helper,0xdb1a,0xf0058
+01.01.00.01.11.00.00,completion_tail,0xa202e,0xdaba

@@ -1,3 +1,5 @@
+> V6 update: see [Calibration storage and diagnostic readback](calibration_storage_and_readback.md). The observed flash-to-RAM read length is now resolved as 2112 bytes and diagnostic output candidates are identified; full backup/restore remains unverified.
+
 # DM3068 calibration dispatcher and candidate nonvolatile storage — V5
 
 Date: 2026-12-18. Scope: ordinary DM3068 firmware 01.01.00.01.10.00.00 and 01.01.00.01.11.00.00. This extends V2–V4 and supersedes any unconditional claims about successful restoration by STEP 1002. Static offline analysis only; nothing was executed on an instrument. This is not a procedure for adjusting or modifying an instrument.

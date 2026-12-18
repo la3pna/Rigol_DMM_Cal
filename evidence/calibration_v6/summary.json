@@ -1,0 +1,498 @@
+[
+  {
+    "version": "01.01.00.01.10.00.00",
+    "fields": 201,
+    "unique_locations": 132,
+    "covered_bytes": 974,
+    "uncovered_bytes": 1138,
+    "aliases": [
+      {
+        "offset": "0x11c",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0x124",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x144",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0x14c",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x16c",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0x174",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x194",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0x19c",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x1e4",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0x1ec",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x20c",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0x214",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x234",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0x23c",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x25c",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0x264",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x284",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x28c",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x2ac",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0x2b4",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x2c",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0x2fc",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0x304",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x324",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0x32c",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x34",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x34c",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0x354",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x374",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0x37c",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x3a4",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x3c4",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0x3cc",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x4",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0x54",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0x5c",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x7c",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0x84",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0xa4",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0xac",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0xc",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0xcc",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0xd4",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0xf4",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0xfc",
+        "width": 8,
+        "count": 3
+      }
+    ],
+    "groups": {
+      "DCV": 25,
+      "2WR": 31,
+      "4WR": 31,
+      "DCI": 30,
+      "ACV": 16,
+      "ACI": 18,
+      "CAP": 18,
+      "FREQ": 3,
+      "PGA": 6,
+      "DCV_LINEAR": 15,
+      "ACV_LINEAR": 3,
+      "Ohm_LINEAR": 5
+    }
+  },
+  {
+    "version": "01.01.00.01.11.00.00",
+    "fields": 201,
+    "unique_locations": 132,
+    "covered_bytes": 974,
+    "uncovered_bytes": 1138,
+    "aliases": [
+      {
+        "offset": "0x11c",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0x124",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x144",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0x14c",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x16c",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0x174",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x194",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0x19c",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x1e4",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0x1ec",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x20c",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0x214",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x234",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0x23c",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x25c",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0x264",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x284",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x28c",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x2ac",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0x2b4",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x2c",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0x2fc",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0x304",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x324",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0x32c",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x34",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x34c",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0x354",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x374",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0x37c",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x3a4",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x3c4",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0x3cc",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x4",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0x54",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0x5c",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0x7c",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0x84",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0xa4",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0xac",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0xc",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0xcc",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0xd4",
+        "width": 8,
+        "count": 3
+      },
+      {
+        "offset": "0xf4",
+        "width": 8,
+        "count": 2
+      },
+      {
+        "offset": "0xfc",
+        "width": 8,
+        "count": 3
+      }
+    ],
+    "groups": {
+      "DCV": 25,
+      "2WR": 31,
+      "4WR": 31,
+      "DCI": 30,
+      "ACV": 16,
+      "ACI": 18,
+      "CAP": 18,
+      "FREQ": 3,
+      "PGA": 6,
+      "DCV_LINEAR": 15,
+      "ACV_LINEAR": 3,
+      "Ohm_LINEAR": 5
+    }
+  }
+]

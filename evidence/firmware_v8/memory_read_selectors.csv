@@ -1,0 +1,33 @@
+version,step,format,selector_candidate,compare_or_load_site,instruction_word,format_site,format_string,note
+01.01.00.01.10.00.00,940,U8,1,0x9e81a,0xc09,0x9e824,"Addr:0x%08X,U8:%d
+","argument order, base, address validation and transport not verified"
+01.01.00.01.10.00.00,940,U16,2,0x9e834,0xc13,0x9e83e,"Addr:0x%08X,U16:%d
+","argument order, base, address validation and transport not verified"
+01.01.00.01.10.00.00,940,U32,41,0x9e84c,0x614b,0x9e85a,"Addr:0x%08X,U32:%d
+","argument order, base, address validation and transport not verified"
+01.01.00.01.10.00.00,940,S32,42,0x9e868,0x6153,0x9e876,"Addr:0x%08X,S32:%d
+","argument order, base, address validation and transport not verified"
+01.01.00.01.10.00.00,940,f32,43,0x9e884,0x615b,0x9e8a0,"Addr:0x%08X,f32:%f
+","argument order, base, address validation and transport not verified"
+01.01.00.01.10.00.00,940,U64,81,0x9e8ae,0xe123,0x9e8c2,"Addr:0x%08X,U64:%ld
+","argument order, base, address validation and transport not verified"
+01.01.00.01.10.00.00,940,S64,82,0x9e8d0,0xe123,0x9e8e4,"Addr:0x%08X,S64:%ld
+","argument order, base, address validation and transport not verified"
+01.01.00.01.10.00.00,940,f64,83,0x9e8f2,0xe123,0x9e906,"Addr:0x%08X,f64:%lf
+","argument order, base, address validation and transport not verified"
+01.01.00.01.11.00.00,940,U8,1,0x9fea2,0xc09,0x9feac,"Addr:0x%08X,U8:%d
+","argument order, base, address validation and transport not verified"
+01.01.00.01.11.00.00,940,U16,2,0x9febc,0xc13,0x9fec6,"Addr:0x%08X,U16:%d
+","argument order, base, address validation and transport not verified"
+01.01.00.01.11.00.00,940,U32,41,0x9fed4,0x614b,0x9fee2,"Addr:0x%08X,U32:%d
+","argument order, base, address validation and transport not verified"
+01.01.00.01.11.00.00,940,S32,42,0x9fef0,0x6153,0x9fefe,"Addr:0x%08X,S32:%d
+","argument order, base, address validation and transport not verified"
+01.01.00.01.11.00.00,940,f32,43,0x9ff0c,0x615b,0x9ff2e,"Addr:0x%08X,f32:%f
+","argument order, base, address validation and transport not verified"
+01.01.00.01.11.00.00,940,U64,81,0x9ff3c,0xe123,0x9ff50,"Addr:0x%08X,U64:%ld
+","argument order, base, address validation and transport not verified"
+01.01.00.01.11.00.00,940,S64,82,0x9ff5e,0xe123,0x9ff72,"Addr:0x%08X,S64:%ld
+","argument order, base, address validation and transport not verified"
+01.01.00.01.11.00.00,940,f64,83,0x9ff80,0xe123,0x9ff94,"Addr:0x%08X,f64:%lf
+","argument order, base, address validation and transport not verified"

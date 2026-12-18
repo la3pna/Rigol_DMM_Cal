@@ -1,0 +1,116 @@
+version,file_offset,text
+01.01.00.01.10.00.00,0x19c302,332Factory
+01.01.00.01.10.00.00,0x19d14f,3;SelfTest Result
+01.01.00.01.10.00.00,0x19d161,1330Calibrate On/Off
+01.01.00.01.10.00.00,0x19d290,3Calibration
+01.01.00.01.10.00.00,0x19d2b1,"7""313;33Self Test"
+01.01.00.01.10.00.00,0x19d2c3,333;333133Password
+01.01.00.01.10.00.00,0x19d324,333;33333333wFPGA
+01.01.00.01.10.00.00,0x1a0660,Cannot Calibrate
+01.01.00.01.10.00.00,0x1a0691,Sure to change the Password?
+01.01.00.01.10.00.00,0x1a077a,Please enter Password first
+01.01.00.01.10.00.00,0x1a08ff,Password changed successfully
+01.01.00.01.10.00.00,0x1a091e,Invaild Password
+01.01.00.01.10.00.00,0x1a0ab4,Selftest Complete
+01.01.00.01.10.00.00,0x1b638c,Press this key to restore the calibration under the current range to default.
+01.01.00.01.10.00.00,0x1b63e4,Press this key to restore all calibration data to defaults.
+01.01.00.01.10.00.00,0x1b64dc,Press this key to store the calibration results of the current item and range.
+01.01.00.01.10.00.00,0x1b6531,Press this key to check the information of this DM3068 or do selftest.
+01.01.00.01.10.00.00,0x1b6716,Press this key to enter the calibration of the current item and range.
+01.01.00.01.10.00.00,0x1b6843,"Press this key to enter the interface which includes settings about the system power-on status, factory defaults and the front switch status."
+01.01.00.01.10.00.00,0x1b88aa,Press this key to perform the gain calibration for the current item under the current range.
+01.01.00.01.10.00.00,0x1b8cac,3. Select Default. Then the instrument will use the factory defaults when next power-on.
+01.01.00.01.10.00.00,0x1b9cc9,The Meas panel-key allows you to set the parameter for certain measurement. You can use the default settings before leaving factory to directly start a measurement or make changes as required.
+01.01.00.01.10.00.00,0x1b9f8e,Press this key to execute the Half-Scale Position calibration for the current item under the current range.
+01.01.00.01.10.00.00,0x1ba039,"Press this key to set the parity of RS-232 to None.  Please ensure the setting you specified here match your computer. The factory default is ""None"". The current settings are stored in the non-volatile memory."
+01.01.00.01.10.00.00,0x1ba37f,"Press this key to set the parity of RS-232 to Odd. Make sure that these settings match your computer. The factory default is ""None"". The current settings are stored in the non-volatile memory."
+01.01.00.01.10.00.00,0x1ba5a4,Press this key to open or close the calibration.
+01.01.00.01.10.00.00,0x1ba6b1,"Press this key and enter the parity setting interface of RS-232. Make sure these settings match your computer. The factory default is ""None"". The current settings are stored in non-volatile memory."
+01.01.00.01.10.00.00,0x1ba782,This key provides an access to enter the calibration of the meter under a password restriction.
+01.01.00.01.10.00.00,0x1ba933,Press this key to restore the Factory defaults.
+01.01.00.01.10.00.00,0x1bbc89,This key is used to turn on or off the system security in order to make a calibration when password verification is successful.
+01.01.00.01.10.00.00,0x1bbd71,Press this key to view the current self-test result.
+01.01.00.01.10.00.00,0x1bbdad,Press this key to view the last self-test result.
+01.01.00.01.10.00.00,0x1bbde5,Press this key to start the self-test. Note this process may take several minutes and cannot exit during the test.
+01.01.00.01.10.00.00,0x1bcbe2,"Press this key to enter the setting interface of System, including Language, Screen display, Sound, Format and Factory defaults."
+01.01.00.01.10.00.00,0x1bd1a6,Press this key and view the information or do selftest.
+01.01.00.01.10.00.00,0x1bd22f,This key provides an access to the Self-test interface.
+01.01.00.01.10.00.00,0x1bda8f,"Press this key to enter the setting interface about the system, remote interface and calibration."
+01.01.00.01.10.00.00,0x1bdd32,"Press this key to calibrate the Zero Position of the current Project range. When the current Project is Capacitance, remove the HI-test-lead and earth the other test leads (HI, HI-Sense, LO-Sense,I)."
+01.01.00.01.10.00.00,0x1bde98,Restores factory defaults.
+01.01.00.01.11.00.00,0x19c305,Factory
+01.01.00.01.11.00.00,0x19d151,SelfTest Result
+01.01.00.01.11.00.00,0x19d165,Calibrate On/Off
+01.01.00.01.11.00.00,0x19d291,Calibration
+01.01.00.01.11.00.00,0x19d2b9,Self Test
+01.01.00.01.11.00.00,0x19d2cd,Password
+01.01.00.01.11.00.00,0x1a0660,Cannot Calibrate
+01.01.00.01.11.00.00,0x1a0691,Sure to change the Password?
+01.01.00.01.11.00.00,0x1a077a,Please enter Password first
+01.01.00.01.11.00.00,0x1a08ff,Password changed successfully
+01.01.00.01.11.00.00,0x1a091e,Invaild Password
+01.01.00.01.11.00.00,0x1a0ab4,Selftest Complete
+01.01.00.01.11.00.00,0x1b638c,Press this key to restore the calibration under the current range to default.
+01.01.00.01.11.00.00,0x1b63e4,Press this key to restore all calibration data to defaults.
+01.01.00.01.11.00.00,0x1b64dc,Press this key to store the calibration results of the current item and range.
+01.01.00.01.11.00.00,0x1b6531,Press this key to check the information of this DM3068 or do selftest.
+01.01.00.01.11.00.00,0x1b6716,Press this key to enter the calibration of the current item and range.
+01.01.00.01.11.00.00,0x1b6843,"Press this key to enter the interface which includes settings about the system power-on status, factory defaults and the front switch status."
+01.01.00.01.11.00.00,0x1b88aa,Press this key to perform the gain calibration for the current item under the current range.
+01.01.00.01.11.00.00,0x1b8cac,3. Select Default. Then the instrument will use the factory defaults when next power-on.
+01.01.00.01.11.00.00,0x1b9cc9,The Meas panel-key allows you to set the parameter for certain measurement. You can use the default settings before leaving factory to directly start a measurement or make changes as required.
+01.01.00.01.11.00.00,0x1b9f8e,Press this key to execute the Half-Scale Position calibration for the current item under the current range.
+01.01.00.01.11.00.00,0x1ba039,"Press this key to set the parity of RS-232 to None.  Please ensure the setting you specified here match your computer. The factory default is ""None"". The current settings are stored in the non-volatile memory."
+01.01.00.01.11.00.00,0x1ba37f,"Press this key to set the parity of RS-232 to Odd. Make sure that these settings match your computer. The factory default is ""None"". The current settings are stored in the non-volatile memory."
+01.01.00.01.11.00.00,0x1ba5a4,Press this key to open or close the calibration.
+01.01.00.01.11.00.00,0x1ba6b1,"Press this key and enter the parity setting interface of RS-232. Make sure these settings match your computer. The factory default is ""None"". The current settings are stored in non-volatile memory."
+01.01.00.01.11.00.00,0x1ba782,This key provides an access to enter the calibration of the meter under a password restriction.
+01.01.00.01.11.00.00,0x1ba933,Press this key to restore the Factory defaults.
+01.01.00.01.11.00.00,0x1bbc89,This key is used to turn on or off the system security in order to make a calibration when password verification is successful.
+01.01.00.01.11.00.00,0x1bbd71,Press this key to view the current self-test result.
+01.01.00.01.11.00.00,0x1bbdad,Press this key to view the last self-test result.
+01.01.00.01.11.00.00,0x1bbde5,Press this key to start the self-test. Note this process may take several minutes and cannot exit during the test.
+01.01.00.01.11.00.00,0x1bcbe2,"Press this key to enter the setting interface of System, including Language, Screen display, Sound, Format and Factory defaults."
+01.01.00.01.11.00.00,0x1bd1a6,Press this key and view the information or do selftest.
+01.01.00.01.11.00.00,0x1bd22f,This key provides an access to the Self-test interface.
+01.01.00.01.11.00.00,0x1bda8f,"Press this key to enter the setting interface about the system, remote interface and calibration."
+01.01.00.01.11.00.00,0x1bdd32,"Press this key to calibrate the Zero Position of the current Project range. When the current Project is Capacitance, remove the HI-test-lead and earth the other test leads (HI, HI-Sense, LO-Sense,I)."
+01.01.00.01.11.00.00,0x1bde98,Restores factory defaults.
+01.01.00.04.24.29.00,0x19c305,Factory
+01.01.00.04.24.29.00,0x19d151,SelfTest Result
+01.01.00.04.24.29.00,0x19d165,Calibrate On/Off
+01.01.00.04.24.29.00,0x19d291,Calibration
+01.01.00.04.24.29.00,0x19d2b9,Self Test
+01.01.00.04.24.29.00,0x19d2cd,Password
+01.01.00.04.24.29.00,0x1a0660,Cannot Calibrate
+01.01.00.04.24.29.00,0x1a0691,Sure to change the Password?
+01.01.00.04.24.29.00,0x1a077a,Please enter Password first
+01.01.00.04.24.29.00,0x1a08ff,Password changed successfully
+01.01.00.04.24.29.00,0x1a091e,Invaild Password
+01.01.00.04.24.29.00,0x1a0ab4,Selftest Complete
+01.01.00.04.24.29.00,0x1b638c,Press this key to restore the calibration under the current range to default.
+01.01.00.04.24.29.00,0x1b63e4,Press this key to restore all calibration data to defaults.
+01.01.00.04.24.29.00,0x1b64dc,Press this key to store the calibration results of the current item and range.
+01.01.00.04.24.29.00,0x1b6531,Press this key to check the information of this DM3068 or do selftest.
+01.01.00.04.24.29.00,0x1b6716,Press this key to enter the calibration of the current item and range.
+01.01.00.04.24.29.00,0x1b6843,"Press this key to enter the interface which includes settings about the system power-on status, factory defaults and the front switch status."
+01.01.00.04.24.29.00,0x1b88aa,Press this key to perform the gain calibration for the current item under the current range.
+01.01.00.04.24.29.00,0x1b8cac,3. Select Default. Then the instrument will use the factory defaults when next power-on.
+01.01.00.04.24.29.00,0x1b9cc9,The Meas panel-key allows you to set the parameter for certain measurement. You can use the default settings before leaving factory to directly start a measurement or make changes as required.
+01.01.00.04.24.29.00,0x1b9f8e,Press this key to execute the Half-Scale Position calibration for the current item under the current range.
+01.01.00.04.24.29.00,0x1ba039,"Press this key to set the parity of RS-232 to None.  Please ensure the setting you specified here match your computer. The factory default is ""None"". The current settings are stored in the non-volatile memory."
+01.01.00.04.24.29.00,0x1ba37f,"Press this key to set the parity of RS-232 to Odd. Make sure that these settings match your computer. The factory default is ""None"". The current settings are stored in the non-volatile memory."
+01.01.00.04.24.29.00,0x1ba5a4,Press this key to open or close the calibration.
+01.01.00.04.24.29.00,0x1ba6b1,"Press this key and enter the parity setting interface of RS-232. Make sure these settings match your computer. The factory default is ""None"". The current settings are stored in non-volatile memory."
+01.01.00.04.24.29.00,0x1ba782,This key provides an access to enter the calibration of the meter under a password restriction.
+01.01.00.04.24.29.00,0x1ba933,Press this key to restore the Factory defaults.
+01.01.00.04.24.29.00,0x1bbc89,This key is used to turn on or off the system security in order to make a calibration when password verification is successful.
+01.01.00.04.24.29.00,0x1bbd71,Press this key to view the current self-test result.
+01.01.00.04.24.29.00,0x1bbdad,Press this key to view the last self-test result.
+01.01.00.04.24.29.00,0x1bbde5,Press this key to start the self-test. Note this process may take several minutes and cannot exit during the test.
+01.01.00.04.24.29.00,0x1bcbe2,"Press this key to enter the setting interface of System, including Language, Screen display, Sound, Format and Factory defaults."
+01.01.00.04.24.29.00,0x1bd1a6,Press this key and view the information or do selftest.
+01.01.00.04.24.29.00,0x1bd22f,This key provides an access to the Self-test interface.
+01.01.00.04.24.29.00,0x1bda8f,"Press this key to enter the setting interface about the system, remote interface and calibration."
+01.01.00.04.24.29.00,0x1bdd32,"Press this key to calibrate the Zero Position of the current Project range. When the current Project is Capacitance, remove the HI-test-lead and earth the other test leads (HI, HI-Sense, LO-Sense,I)."
+01.01.00.04.24.29.00,0x1bde98,Restores factory defaults.

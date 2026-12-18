@@ -1,0 +1,141 @@
+version,address,text
+01.01.00.01.10.00.00,0x2e62e4,"-233,""Invalid version"""
+01.01.00.01.10.00.00,0x2e6824,"-330,""Self-test failed"""
+01.01.00.01.10.00.00,0x2e69cc,"-330,""Self-test failed; 601 - ADC Offset Too Noisy"""
+01.01.00.01.10.00.00,0x2e6a00,"-330,""Self-test failed; 602 - ADC Fullscale Too Noisy"""
+01.01.00.01.10.00.00,0x2e6a38,"-330,""Self-test failed; 603 - ADC Gain Test"""
+01.01.00.01.10.00.00,0x2e6a68,"-330,""Self-test failed; 604 - OHM Common Drive Test"""
+01.01.00.01.10.00.00,0x2e6aa0,"-330,""Self-test failed; 605 - DCV Common Drive Test"""
+01.01.00.01.10.00.00,0x2e6ad8,"-330,""Self-test failed; 606 - DCI Common Drive Test"""
+01.01.00.01.10.00.00,0x2e6b10,"-330,""Self-test failed; 607 - DC 200V Zero Test"""
+01.01.00.01.10.00.00,0x2e6b44,"-330,""Self-test failed; 608 - DC 1000V Zero Test"""
+01.01.00.01.10.00.00,0x2e6b78,"-330,""Self-test failed; 609 - Input Leakage Test"""
+01.01.00.01.10.00.00,0x2e6bac,"-330,""Self-test failed; 610 - Ohms 0.2uA and DC x1 Test"""
+01.01.00.01.10.00.00,0x2e6be8,"-330,""Self-test failed; 611 - DCV Autozero Test"""
+01.01.00.01.10.00.00,0x2e6c1c,"-330,""Self-test failed; 612 - DCI Autozero Test"""
+01.01.00.01.10.00.00,0x2e6c50,"-330,""Self-test failed; 613 - Precharge Offset Test"""
+01.01.00.01.10.00.00,0x2e6c88,"-330,""Self-test failed; 614 - DC 20V Gain Test"""
+01.01.00.01.10.00.00,0x2e6cb8,"-330,""Self-test failed; 615 - AC 200mV Zero Test"""
+01.01.00.01.10.00.00,0x2e6cec,"-330,""Self-test failed; 616 - DC 200V Gain Test"""
+01.01.00.01.10.00.00,0x2e6d20,"-330,""Self-test failed; 617 - DC x10 Gain Test"""
+01.01.00.01.10.00.00,0x2e6d50,"-330,""Self-test failed; 618 - DC 1000V Gain Test"""
+01.01.00.01.10.00.00,0x2e6d84,"-330,""Self-test failed; 619 - Low Current Shunt Test"""
+01.01.00.01.10.00.00,0x2e6dbc,"-330,""Self-test failed; 620 - High Current Shunt Test"""
+01.01.00.01.10.00.00,0x2e6df4,"-330,""Self-test failed; 621 - Ohms 1uA Current Source Test"""
+01.01.00.01.10.00.00,0x2e6e30,"-330,""Self-test failed; 622 - Ohms 10uA Current Source Test"""
+01.01.00.01.10.00.00,0x2e6e70,"-330,""Self-test failed; 623 - Ohms 100uA Current Source Test"""
+01.01.00.01.10.00.00,0x2e6eb0,"-330,""Self-test failed; 624 - Ohms 1mA Current Source Test"""
+01.01.00.01.10.00.00,0x2e6eec,"-330,""Self-test failed; 625 - AC Gain Test"""
+01.01.00.01.10.00.00,0x2e6f18,"-330,""Self-test failed; 626 - Frequency counter Test"""
+01.01.00.01.10.00.00,0x2e6f50,"-330,""Self-test failed; 627 - Capacitance Function Test"""
+01.01.00.01.10.00.00,0x2e6f8c,"-330,""Self-test failed; 628 - FPGA Configuration failed"""
+01.01.00.01.10.00.00,0x2e7224,"-719,""AC flatness DAC convergence failed"""
+01.01.00.01.10.00.00,0x2e8778,FAT1X version 1.1
+01.01.00.01.10.00.00,0x2ff310,Update FPGA?
+01.01.00.01.10.00.00,0xa744a8,Version: 
+01.01.00.01.10.00.00,0xa74f14,..\lwip\api\api_lib.c
+01.01.00.01.10.00.00,0xa7525c,..\lwip\api\api_msg.c
+01.01.00.01.10.00.00,0xa756f0,..\lwip\core\ipv4\autoip.c
+01.01.00.01.10.00.00,0xa75c6c,..\lwip\core\dhcp.c
+01.01.00.01.10.00.00,0xa77028,..\lwip\netif\etharp.c
+01.01.00.01.10.00.00,0xa779e0,..\lwip\netif\ethernetif.c
+01.01.00.01.10.00.00,0xa77b40,..\lwip\core\ipv4\icmp.c
+01.01.00.01.10.00.00,0xa77de4,..\lwip\core\ipv4\inet_chksum.c
+01.01.00.01.10.00.00,0xa78234,..\lwip\core\ipv4\ip.c
+01.01.00.01.10.00.00,0xa78350,..\lwip\core\ipv4\ip_addr.c
+01.01.00.01.10.00.00,0xa783f4,..\lwip\core\ipv4\ip_frag.c
+01.01.00.01.10.00.00,0xa7981c,..\lwip\core\mem.c
+01.01.00.01.10.00.00,0xa79bac,..\lwip\core\memp.c
+01.01.00.01.10.00.00,0xa79d74,..\lwip\api\netbuf.c
+01.01.00.01.10.00.00,0xa7a014,..\lwip\core\netif.c
+01.01.00.01.10.00.00,0xa7a1c4,..\lwip\core\pbuf.c
+01.01.00.01.10.00.00,0xa7a998,..\lwip\core\raw.c
+01.01.00.01.10.00.00,0xa7ac78,..\lwip\api\sockets.c
+01.01.00.01.10.00.00,0xa7bd1c,..\lwip\arch\sys_arch.c
+01.01.00.01.10.00.00,0xa7bf50,..\lwip\core\tcp.c
+01.01.00.01.10.00.00,0xa7ca14,..\lwip\core\tcp_in.c
+01.01.00.01.10.00.00,0xa7d3ec,..\lwip\core\tcp_out.c
+01.01.00.01.10.00.00,0xa7de68,..\lwip\api\tcpip.c
+01.01.00.01.10.00.00,0xa7df08,..\lwip\core\timers.c
+01.01.00.01.10.00.00,0xa7e138,..\lwip\core\udp.c
+01.01.00.01.10.00.00,0xa7f52c,%E ADC
+01.01.00.01.10.00.00,0xa81840,F:\1___DEV\3_DSP\swallow_fpga_top_2010-05-21_triggerDelay28bit.bin
+01.01.00.01.10.00.00,0xa826a8,VERSion?
+01.01.00.01.10.00.00,0xa854d4,VERSion?
+01.01.00.01.10.00.00,0xa884cc,VERSion?
+01.01.00.01.10.00.00,0xa888bc,BOARdtest
+01.01.00.01.10.00.00,0xa888dc,FLASh?
+01.01.00.01.10.00.00,0xa888ec,SDRAM?
+01.01.00.01.10.00.00,0xa8ba18,DM3068_Fpga.bin
+01.01.00.01.10.00.00,0xa8ba28,RIGOL:DM3:FPGA UPDATE FILE
+01.01.00.01.10.00.00,0xa8c944,DM3068_Fpga.bin
+01.01.00.01.11.00.00,0x2e6484,"-233,""Invalid version"""
+01.01.00.01.11.00.00,0x2e69c4,"-330,""Self-test failed"""
+01.01.00.01.11.00.00,0x2e6b6c,"-330,""Self-test failed; 601 - ADC Offset Too Noisy"""
+01.01.00.01.11.00.00,0x2e6ba0,"-330,""Self-test failed; 602 - ADC Fullscale Too Noisy"""
+01.01.00.01.11.00.00,0x2e6bd8,"-330,""Self-test failed; 603 - ADC Gain Test"""
+01.01.00.01.11.00.00,0x2e6c08,"-330,""Self-test failed; 604 - OHM Common Drive Test"""
+01.01.00.01.11.00.00,0x2e6c40,"-330,""Self-test failed; 605 - DCV Common Drive Test"""
+01.01.00.01.11.00.00,0x2e6c78,"-330,""Self-test failed; 606 - DCI Common Drive Test"""
+01.01.00.01.11.00.00,0x2e6cb0,"-330,""Self-test failed; 607 - DC 200V Zero Test"""
+01.01.00.01.11.00.00,0x2e6ce4,"-330,""Self-test failed; 608 - DC 1000V Zero Test"""
+01.01.00.01.11.00.00,0x2e6d18,"-330,""Self-test failed; 609 - Input Leakage Test"""
+01.01.00.01.11.00.00,0x2e6d4c,"-330,""Self-test failed; 610 - Ohms 0.2uA and DC x1 Test"""
+01.01.00.01.11.00.00,0x2e6d88,"-330,""Self-test failed; 611 - DCV Autozero Test"""
+01.01.00.01.11.00.00,0x2e6dbc,"-330,""Self-test failed; 612 - DCI Autozero Test"""
+01.01.00.01.11.00.00,0x2e6df0,"-330,""Self-test failed; 613 - Precharge Offset Test"""
+01.01.00.01.11.00.00,0x2e6e28,"-330,""Self-test failed; 614 - DC 20V Gain Test"""
+01.01.00.01.11.00.00,0x2e6e58,"-330,""Self-test failed; 615 - AC 200mV Zero Test"""
+01.01.00.01.11.00.00,0x2e6e8c,"-330,""Self-test failed; 616 - DC 200V Gain Test"""
+01.01.00.01.11.00.00,0x2e6ec0,"-330,""Self-test failed; 617 - DC x10 Gain Test"""
+01.01.00.01.11.00.00,0x2e6ef0,"-330,""Self-test failed; 618 - DC 1000V Gain Test"""
+01.01.00.01.11.00.00,0x2e6f24,"-330,""Self-test failed; 619 - Low Current Shunt Test"""
+01.01.00.01.11.00.00,0x2e6f5c,"-330,""Self-test failed; 620 - High Current Shunt Test"""
+01.01.00.01.11.00.00,0x2e6f94,"-330,""Self-test failed; 621 - Ohms 1uA Current Source Test"""
+01.01.00.01.11.00.00,0x2e6fd0,"-330,""Self-test failed; 622 - Ohms 10uA Current Source Test"""
+01.01.00.01.11.00.00,0x2e7010,"-330,""Self-test failed; 623 - Ohms 100uA Current Source Test"""
+01.01.00.01.11.00.00,0x2e7050,"-330,""Self-test failed; 624 - Ohms 1mA Current Source Test"""
+01.01.00.01.11.00.00,0x2e708c,"-330,""Self-test failed; 625 - AC Gain Test"""
+01.01.00.01.11.00.00,0x2e70b8,"-330,""Self-test failed; 626 - Frequency counter Test"""
+01.01.00.01.11.00.00,0x2e70f0,"-330,""Self-test failed; 627 - Capacitance Function Test"""
+01.01.00.01.11.00.00,0x2e712c,"-330,""Self-test failed; 628 - FPGA Configuration failed"""
+01.01.00.01.11.00.00,0x2e73c4,"-719,""AC flatness DAC convergence failed"""
+01.01.00.01.11.00.00,0x2e8918,FAT1X version 1.1
+01.01.00.01.11.00.00,0x2ff4f0,Update FPGA?
+01.01.00.01.11.00.00,0xa74788,Version: 
+01.01.00.01.11.00.00,0xa750e4,..\lwip\api\api_lib.c
+01.01.00.01.11.00.00,0xa7542c,..\lwip\api\api_msg.c
+01.01.00.01.11.00.00,0xa758c0,..\lwip\core\ipv4\autoip.c
+01.01.00.01.11.00.00,0xa75e3c,..\lwip\core\dhcp.c
+01.01.00.01.11.00.00,0xa771f8,..\lwip\netif\etharp.c
+01.01.00.01.11.00.00,0xa77bb0,..\lwip\netif\ethernetif.c
+01.01.00.01.11.00.00,0xa77d10,..\lwip\core\ipv4\icmp.c
+01.01.00.01.11.00.00,0xa77fb4,..\lwip\core\ipv4\inet_chksum.c
+01.01.00.01.11.00.00,0xa78404,..\lwip\core\ipv4\ip.c
+01.01.00.01.11.00.00,0xa78520,..\lwip\core\ipv4\ip_addr.c
+01.01.00.01.11.00.00,0xa785c4,..\lwip\core\ipv4\ip_frag.c
+01.01.00.01.11.00.00,0xa79ac4,..\lwip\core\mem.c
+01.01.00.01.11.00.00,0xa79e54,..\lwip\core\memp.c
+01.01.00.01.11.00.00,0xa7a01c,..\lwip\api\netbuf.c
+01.01.00.01.11.00.00,0xa7a2bc,..\lwip\core\netif.c
+01.01.00.01.11.00.00,0xa7a46c,..\lwip\core\pbuf.c
+01.01.00.01.11.00.00,0xa7ac40,..\lwip\core\raw.c
+01.01.00.01.11.00.00,0xa7af20,..\lwip\api\sockets.c
+01.01.00.01.11.00.00,0xa7bfc4,..\lwip\arch\sys_arch.c
+01.01.00.01.11.00.00,0xa7c1f8,..\lwip\core\tcp.c
+01.01.00.01.11.00.00,0xa7ccbc,..\lwip\core\tcp_in.c
+01.01.00.01.11.00.00,0xa7d694,..\lwip\core\tcp_out.c
+01.01.00.01.11.00.00,0xa7e110,..\lwip\api\tcpip.c
+01.01.00.01.11.00.00,0xa7e1b0,..\lwip\core\timers.c
+01.01.00.01.11.00.00,0xa7e3e0,..\lwip\core\udp.c
+01.01.00.01.11.00.00,0xa7f804,%E ADC
+01.01.00.01.11.00.00,0xa81b18,F:\1___DEV\3_DSP\swallow_fpga_top_2010-05-21_triggerDelay28bit.bin
+01.01.00.01.11.00.00,0xa82994,VERSion?
+01.01.00.01.11.00.00,0xa85764,VERSion?
+01.01.00.01.11.00.00,0xa88704,VERSion?
+01.01.00.01.11.00.00,0xa88af4,BOARdtest
+01.01.00.01.11.00.00,0xa88b14,FLASh?
+01.01.00.01.11.00.00,0xa88b24,SDRAM?
+01.01.00.01.11.00.00,0xa8bbf8,DM3068_Fpga.bin
+01.01.00.01.11.00.00,0xa8bc08,RIGOL:DM3:FPGA UPDATE FILE
+01.01.00.01.11.00.00,0xa8cb24,DM3068_Fpga.bin

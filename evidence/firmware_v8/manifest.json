@@ -1,0 +1,29 @@
+{
+  "firmware": [
+    {
+      "version": "01.01.00.01.10.00.00",
+      "sha256": "c4e553511d4b687b3b738c0459ddf8f050d4a9a6f13bb97713331d83fba27d2c"
+    },
+    {
+      "version": "01.01.00.01.11.00.00",
+      "sha256": "5df8209689e27181ff256dc4ffcfab31596c3ebd8539925df610d1526893476a"
+    },
+    {
+      "version": "01.01.00.04.24.29.00",
+      "sha256": "be3322fdad9355a992d9242772df5b928c8f3468a98938739303eddb18b3d06d"
+    }
+  ],
+  "rows": {
+    "fpga_identity": 3,
+    "service_resource_strings": 115,
+    "diagnostic_branches": 78,
+    "diagnostic_literals": 1196,
+    "diagnostic_calls": 774,
+    "diagnostic_short_jumps": 118,
+    "initializer_tail_stores": 64,
+    "initializer_tail_doubles": 32,
+    "selftest_codes": 56,
+    "memory_read_selectors": 16,
+    "architecture_strings": 140
+  }
+}

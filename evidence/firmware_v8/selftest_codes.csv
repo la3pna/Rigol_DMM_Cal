@@ -1,0 +1,57 @@
+version,error,description,address
+01.01.00.01.10.00.00,601,ADC Offset Too Noisy,0x2e69cc
+01.01.00.01.10.00.00,602,ADC Fullscale Too Noisy,0x2e6a00
+01.01.00.01.10.00.00,603,ADC Gain Test,0x2e6a38
+01.01.00.01.10.00.00,604,OHM Common Drive Test,0x2e6a68
+01.01.00.01.10.00.00,605,DCV Common Drive Test,0x2e6aa0
+01.01.00.01.10.00.00,606,DCI Common Drive Test,0x2e6ad8
+01.01.00.01.10.00.00,607,DC 200V Zero Test,0x2e6b10
+01.01.00.01.10.00.00,608,DC 1000V Zero Test,0x2e6b44
+01.01.00.01.10.00.00,609,Input Leakage Test,0x2e6b78
+01.01.00.01.10.00.00,610,Ohms 0.2uA and DC x1 Test,0x2e6bac
+01.01.00.01.10.00.00,611,DCV Autozero Test,0x2e6be8
+01.01.00.01.10.00.00,612,DCI Autozero Test,0x2e6c1c
+01.01.00.01.10.00.00,613,Precharge Offset Test,0x2e6c50
+01.01.00.01.10.00.00,614,DC 20V Gain Test,0x2e6c88
+01.01.00.01.10.00.00,615,AC 200mV Zero Test,0x2e6cb8
+01.01.00.01.10.00.00,616,DC 200V Gain Test,0x2e6cec
+01.01.00.01.10.00.00,617,DC x10 Gain Test,0x2e6d20
+01.01.00.01.10.00.00,618,DC 1000V Gain Test,0x2e6d50
+01.01.00.01.10.00.00,619,Low Current Shunt Test,0x2e6d84
+01.01.00.01.10.00.00,620,High Current Shunt Test,0x2e6dbc
+01.01.00.01.10.00.00,621,Ohms 1uA Current Source Test,0x2e6df4
+01.01.00.01.10.00.00,622,Ohms 10uA Current Source Test,0x2e6e30
+01.01.00.01.10.00.00,623,Ohms 100uA Current Source Test,0x2e6e70
+01.01.00.01.10.00.00,624,Ohms 1mA Current Source Test,0x2e6eb0
+01.01.00.01.10.00.00,625,AC Gain Test,0x2e6eec
+01.01.00.01.10.00.00,626,Frequency counter Test,0x2e6f18
+01.01.00.01.10.00.00,627,Capacitance Function Test,0x2e6f50
+01.01.00.01.10.00.00,628,FPGA Configuration failed,0x2e6f8c
+01.01.00.01.11.00.00,601,ADC Offset Too Noisy,0x2e6b6c
+01.01.00.01.11.00.00,602,ADC Fullscale Too Noisy,0x2e6ba0
+01.01.00.01.11.00.00,603,ADC Gain Test,0x2e6bd8
+01.01.00.01.11.00.00,604,OHM Common Drive Test,0x2e6c08
+01.01.00.01.11.00.00,605,DCV Common Drive Test,0x2e6c40
+01.01.00.01.11.00.00,606,DCI Common Drive Test,0x2e6c78
+01.01.00.01.11.00.00,607,DC 200V Zero Test,0x2e6cb0
+01.01.00.01.11.00.00,608,DC 1000V Zero Test,0x2e6ce4
+01.01.00.01.11.00.00,609,Input Leakage Test,0x2e6d18
+01.01.00.01.11.00.00,610,Ohms 0.2uA and DC x1 Test,0x2e6d4c
+01.01.00.01.11.00.00,611,DCV Autozero Test,0x2e6d88
+01.01.00.01.11.00.00,612,DCI Autozero Test,0x2e6dbc
+01.01.00.01.11.00.00,613,Precharge Offset Test,0x2e6df0
+01.01.00.01.11.00.00,614,DC 20V Gain Test,0x2e6e28
+01.01.00.01.11.00.00,615,AC 200mV Zero Test,0x2e6e58
+01.01.00.01.11.00.00,616,DC 200V Gain Test,0x2e6e8c
+01.01.00.01.11.00.00,617,DC x10 Gain Test,0x2e6ec0
+01.01.00.01.11.00.00,618,DC 1000V Gain Test,0x2e6ef0
+01.01.00.01.11.00.00,619,Low Current Shunt Test,0x2e6f24
+01.01.00.01.11.00.00,620,High Current Shunt Test,0x2e6f5c
+01.01.00.01.11.00.00,621,Ohms 1uA Current Source Test,0x2e6f94
+01.01.00.01.11.00.00,622,Ohms 10uA Current Source Test,0x2e6fd0
+01.01.00.01.11.00.00,623,Ohms 100uA Current Source Test,0x2e7010
+01.01.00.01.11.00.00,624,Ohms 1mA Current Source Test,0x2e7050
+01.01.00.01.11.00.00,625,AC Gain Test,0x2e708c
+01.01.00.01.11.00.00,626,Frequency counter Test,0x2e70b8
+01.01.00.01.11.00.00,627,Capacitance Function Test,0x2e70f0
+01.01.00.01.11.00.00,628,FPGA Configuration failed,0x2e712c
