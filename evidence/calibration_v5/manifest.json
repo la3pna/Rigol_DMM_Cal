@@ -1,0 +1,26 @@
+[
+  {
+    "version": "01.01.00.01.10.00.00",
+    "sha256": "c4e553511d4b687b3b738c0459ddf8f050d4a9a6f13bb97713331d83fba27d2c",
+    "wrapper": "0xb959c",
+    "stub": "0x8d276",
+    "main": "0x9d746",
+    "end": "0xa0910",
+    "default": "0xa08e6",
+    "main_bytes": 12746,
+    "slots": 224,
+    "host_steps": 99
+  },
+  {
+    "version": "01.01.00.01.11.00.00",
+    "sha256": "5df8209689e27181ff256dc4ffcfab31596c3ebd8539925df610d1526893476a",
+    "wrapper": "0xbaf0a",
+    "stub": "0x8e604",
+    "main": "0x9ed86",
+    "end": "0xa2040",
+    "default": "0xa2016",
+    "main_bytes": 12986,
+    "slots": 224,
+    "host_steps": 99
+  }
+]

@@ -1,4 +1,12 @@
-# Rigol DMM calibration research — revision 4
+# Rigol DMM calibration research — revision 5
+
+- [V5 calibration dispatcher and candidate NOR storage](docs/calibration_dispatch_and_storage.md) — 224 mapped IDs per ordinary firmware build, correction to STEP 1002, and storage call candidates.
+- `tools/map_calibration_dispatch.py` and `tools/inspect_storage_candidates.py` reproduce the new offline analysis.
+- `evidence/calibration_v5/` contains the new CSVs and SHA-256 manifest.
+
+V5 is partial instruction-level analysis, not a full Blackfin disassembly. Do not assume verified backup or restore.
+
+## Revision 4 and prior research
 
 - [DM3068 technical reference (host protocol, corrected SWALLOW mapping)](docs/DM3068_technical_reference.md)
 - [SCPI dictionary and dispatch analysis (new V4)](docs/scpi_dispatch.md)

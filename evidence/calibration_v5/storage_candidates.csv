@@ -1,0 +1,13 @@
+version,site,kind,value,note
+01.01.00.01.10.00.00,0xe117e,literal,0x201f0000,R0 immediate before first call
+01.01.00.01.10.00.00,0xe118a,literal,0xff904cc4,R3 immediate before second call
+01.01.00.01.10.00.00,0xe119a,literal,0x1f0000,R0 immediate before second call
+01.01.00.01.10.00.00,0xe1198,literal,0x840,R1 signed immediate; units unresolved
+01.01.00.01.10.00.00,0xe1186,direct_call,0x150b4,candidate NOR erase or write helper; not hardware verified
+01.01.00.01.10.00.00,0xe11a2,direct_call,0x153d0,candidate NOR erase or write helper; not hardware verified
+01.01.00.01.11.00.00,0xe2cf8,literal,0x201f0000,R0 immediate before first call
+01.01.00.01.11.00.00,0xe2d04,literal,0xff904cc4,R3 immediate before second call
+01.01.00.01.11.00.00,0xe2d14,literal,0x1f0000,R0 immediate before second call
+01.01.00.01.11.00.00,0xe2d12,literal,0x840,R1 signed immediate; units unresolved
+01.01.00.01.11.00.00,0xe2d00,direct_call,0x15794,candidate NOR erase or write helper; not hardware verified
+01.01.00.01.11.00.00,0xe2d1c,direct_call,0x15ab0,candidate NOR erase or write helper; not hardware verified
