@@ -1,0 +1,10 @@
+{
+  "version": "01.01.00.01.11.00.00",
+  "firmware_sha256": "5df8209689e27181ff256dc4ffcfab31596c3ebd8539925df610d1526893476a",
+  "listing_sha256": "f849b6caf5b70188fed76ae6f2dfbb60249a395e44d8b00867d9eac041b0ac21",
+  "verified_listing_byte_records": 433559,
+  "focused_records": 1568,
+  "descriptor_model_records": 240,
+  "nplc_settings": 8,
+  "scope": "Static evidence and derived models; actual ADC sample rate and hardware operation unverified."
+}

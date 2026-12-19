@@ -1,0 +1,5 @@
+case,prefix,selected_sequential_strict,selected_intended,best_error,best_index,above_index_sequential,above_index_intended
+above_then_closer_below,"[2.01, 2.0]",1,0,0.00010000000000021103,1,255,0
+below_then_worse_above,"[2.0, 2.01]",0,0,0.00010000000000021103,0,255,255
+no_candidate,[5.0],13,13,2.0,255,255,255
+exact_target,[2.0001],0,0,0.0,0,255,255

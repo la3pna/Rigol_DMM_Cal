@@ -1,0 +1,44 @@
+[
+  {
+    "subject": "active_calibration_jump_table",
+    "address": "0x2e5c98",
+    "length": 48,
+    "hex": "cc660000c2660000b8660000d4640000ca640000c0640000c2650000c2650000c26500004c640000c265000042640000"
+  },
+  {
+    "subject": "normal_correction_jump_table",
+    "address": "0x2e5cc8",
+    "length": 48,
+    "hex": "f6660000546c0000bc6b0000006b0000766a0000cc6900003e690000b0680000366d00008e6800002a68000088670000"
+  },
+  {
+    "subject": "bmp_header",
+    "address": "0x2e33e8",
+    "length": 62,
+    "hex": "424d3e080000000000003e0000002800000000010000400000000100010000000000000800000000000000000000000000000000000000000000ffffff00"
+  },
+  {
+    "subject": "binary64_zero_and_one",
+    "address": "0x2e5be0",
+    "length": 16,
+    "hex": "0000000000000000000000000000f03f"
+  },
+  {
+    "subject": "aperture_minimum",
+    "address": "0xa809f8",
+    "length": 8,
+    "hex": "2d431cebe2361a3f"
+  },
+  {
+    "subject": "aperture_maximum",
+    "address": "0xa807e8",
+    "length": 8,
+    "hex": "000000000000f03f"
+  },
+  {
+    "subject": "aperture_default",
+    "address": "0xa80500",
+    "length": 8,
+    "hex": "9a9999999999b93f"
+  }
+]

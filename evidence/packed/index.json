@@ -1,0 +1,296 @@
+{
+  "format": 1,
+  "archives": [
+    {
+      "name": "firmware_v10",
+      "sha256": "8522451421d6a807099242f74e85e5cc5aa2320917163279ae9a49fea3dd264a",
+      "parts": [
+        {
+          "path": "evidence/packed/firmware_v10.zip.part001",
+          "size": 196608,
+          "sha256": "84a9660e5b932cc072b3b63f9ee3bc9883bfe3a71a3ce2ad3a006d8428f04d78"
+        },
+        {
+          "path": "evidence/packed/firmware_v10.zip.part002",
+          "size": 196608,
+          "sha256": "17a1523ac5078ea7634ceb8cee83126909fd9234410e9043f650e54ee410c420"
+        },
+        {
+          "path": "evidence/packed/firmware_v10.zip.part003",
+          "size": 180010,
+          "sha256": "3020080d5b8d0908af3d29b835177334c0bb973f88287293b18797199fb56c13"
+        }
+      ],
+      "members": [
+        {
+          "path": "evidence/firmware_v10/01.01.00.01.10.00.00_application_calls.csv",
+          "size": 1727850,
+          "sha256": "b6a4856d8e8d5b525ced063ec9794c05a8d8a2fdde39eb458648e4b6a661f2da"
+        },
+        {
+          "path": "evidence/firmware_v10/01.01.00.01.11.00.00_application_calls.csv",
+          "size": 1625146,
+          "sha256": "b65708ffa65402ae64919000bf04dac7683220b9fbe7dec665a06b24f477006e"
+        },
+        {
+          "path": "evidence/firmware_v10/01.01.00.02.03.01.00_application_calls.csv",
+          "size": 1551698,
+          "sha256": "cc3b49da06ca6ffae18821cd5d160ed74f6f8f033e391874a85de5921145062c"
+        },
+        {
+          "path": "evidence/firmware_v10/01.01.00.04.24.29.00_application_calls.csv",
+          "size": 1517358,
+          "sha256": "42fb2bd99e1ca324ed0a74cd2b24d9efabf1fa2085f1bae3b55987aa464dc0ea"
+        },
+        {
+          "path": "evidence/firmware_v10/address_references.csv",
+          "size": 388916,
+          "sha256": "03f3bd8329080af610b544e1fa19a91a34f985b65e3fa7bd857289cd8369bf19"
+        },
+        {
+          "path": "evidence/firmware_v10/function_candidates.csv",
+          "size": 1011614,
+          "sha256": "e270c7c442a7d5056d58b9a3a52db14b851b7e05a4071a911c0845ce5132d1cf"
+        }
+      ]
+    },
+    {
+      "name": "firmware_v11",
+      "sha256": "4b3997d6ef94203bf0fc6ca68a5287802f9e681d6a68cc23fb03b53819922a7f",
+      "parts": [
+        {
+          "path": "evidence/packed/firmware_v11.zip.part001",
+          "size": 196608,
+          "sha256": "460b01a30130f5d6a547a4842fff5abda9c39ad45d6cd7fd275061ef0694aca2"
+        },
+        {
+          "path": "evidence/packed/firmware_v11.zip.part002",
+          "size": 196608,
+          "sha256": "17939ea14da9e7a2a74f7274f8ec9cf2d853c37c861490a0cf5f00b78ce854f3"
+        },
+        {
+          "path": "evidence/packed/firmware_v11.zip.part003",
+          "size": 12351,
+          "sha256": "e8b5eb9584d895a557e8f36b050b89024d60d4d42f3986c5bb038f50f13eeee6"
+        }
+      ],
+      "members": [
+        {
+          "path": "evidence/firmware_v11/direct_calls.csv",
+          "size": 5894963,
+          "sha256": "5e699ed2d43726fba48c21f0e0395eac65bc4519b7ee7d4f6cf4e9cb0558c411"
+        },
+        {
+          "path": "evidence/firmware_v11/focused_instructions.csv",
+          "size": 135760,
+          "sha256": "b4c47e505d396b13579c607c2bd13185cdaf38b62842b867f839b7c5d4280aac"
+        }
+      ]
+    },
+    {
+      "name": "firmware_v12",
+      "sha256": "ef33461ae8ed01a5f46cd8ce8b560a54de98c6bad8e9b004d482b2f192b2e993",
+      "parts": [
+        {
+          "path": "evidence/packed/firmware_v12.zip.part001",
+          "size": 196608,
+          "sha256": "0a002659b16c30a10ad16fd9438bea8dc40d170d1750b1796448c558ac7c9852"
+        },
+        {
+          "path": "evidence/packed/firmware_v12.zip.part002",
+          "size": 196608,
+          "sha256": "9422dc33742cbffd1ec14125b9d2c81f1daad8c020d6cae5541472ac21d80a49"
+        },
+        {
+          "path": "evidence/packed/firmware_v12.zip.part003",
+          "size": 196608,
+          "sha256": "158ec78827695d1a300e45f05fed2ce94d05c61d9624e4dd7e5c2d9ffd5d5562"
+        },
+        {
+          "path": "evidence/packed/firmware_v12.zip.part004",
+          "size": 196608,
+          "sha256": "903adb6988d4fdd8a777fc518a8aaeafecea60f7725b386f35d27abde4e37a4e"
+        },
+        {
+          "path": "evidence/packed/firmware_v12.zip.part005",
+          "size": 196608,
+          "sha256": "b27859f251830e13e6b176a6f6218cc9677e9a18ac6d993f3dec5730062de37b"
+        },
+        {
+          "path": "evidence/packed/firmware_v12.zip.part006",
+          "size": 196608,
+          "sha256": "08a61db36135c15998d2b396d5e68ab26269f6801dd23edd5045e5ce4f869488"
+        },
+        {
+          "path": "evidence/packed/firmware_v12.zip.part007",
+          "size": 196608,
+          "sha256": "293843f275b3134aaba0ee92b1e7ebcb52be42a5efc83618a672fd0f8045d097"
+        },
+        {
+          "path": "evidence/packed/firmware_v12.zip.part008",
+          "size": 196608,
+          "sha256": "5e21bc31dc226b04695617108b8ea023709face4805d56f2b45090ff4c9ccbcd"
+        },
+        {
+          "path": "evidence/packed/firmware_v12.zip.part009",
+          "size": 196608,
+          "sha256": "3d6edd2b2a932fef1335e573cd2565a305149087fc7e27aa8f921ad401a344fe"
+        },
+        {
+          "path": "evidence/packed/firmware_v12.zip.part010",
+          "size": 196608,
+          "sha256": "84a3b7cd685058a647a6dd08fdda4d494f520da0cf9b0a1ec3b3be1294dfc03d"
+        },
+        {
+          "path": "evidence/packed/firmware_v12.zip.part011",
+          "size": 196608,
+          "sha256": "a01414a3c585f7941e86eb7d8266f6ebefd344e526a4cdb2dcb5715874779c5b"
+        },
+        {
+          "path": "evidence/packed/firmware_v12.zip.part012",
+          "size": 2432,
+          "sha256": "20bb4148f70c5e1226749547dfc3bf72cd2890d3611acfa3bb9d3731c7a62827"
+        }
+      ],
+      "members": [
+        {
+          "path": "evidence/firmware_v12/address_pair_xrefs.csv",
+          "size": 11077464,
+          "sha256": "013f5fed30b66bc01143b22c5e9ce5ccdfe9cd727f535fcd64579973017f1970"
+        },
+        {
+          "path": "evidence/firmware_v12/adjacent_mmio_accesses.csv",
+          "size": 285976,
+          "sha256": "c96955877cbe914dc6359d1bbfa257a0e80458f70e1815b746dc85ac4574eb5c"
+        },
+        {
+          "path": "evidence/firmware_v12/boot_call_edges.csv",
+          "size": 207898,
+          "sha256": "90dce43b3e52620b8191940b85622ed11d023b0fa4833392802696d3c0dab9c9"
+        },
+        {
+          "path": "evidence/firmware_v12/call_edges.csv",
+          "size": 6152294,
+          "sha256": "2c9ba26965dd5836bc25cb12a9a44f6ecbf92b67a9438f61c497d7e24b04625e"
+        },
+        {
+          "path": "evidence/firmware_v12/focused_subsystems.csv",
+          "size": 444932,
+          "sha256": "e5bd1a3b0c25f0a6b1c4baa17e2309abfc66fad26e341e3e5833cf21e73e7c99"
+        },
+        {
+          "path": "evidence/firmware_v12/function_cfg_candidates.csv",
+          "size": 1599326,
+          "sha256": "4b7df7683517fa0da05d64d1f6f81d13c72c886b1790282a00a82465cf33933f"
+        },
+        {
+          "path": "evidence/firmware_v12/referenced_strings.csv",
+          "size": 200460,
+          "sha256": "7e4b99e58c585698d6db96f5e4140304154df0805c040304559f308cc762000e"
+        },
+        {
+          "path": "evidence/firmware_v12/scpi_handler_calls.csv",
+          "size": 363087,
+          "sha256": "360e3df95af9185465e6b7afae9a273c492ba0cadaeff6026305064233ad1fc0"
+        }
+      ]
+    },
+    {
+      "name": "firmware_v13",
+      "sha256": "c5f1fe704e837a290baa6a6f36c4899ed0eb3eebc94c3abf7edce58e060b84b4",
+      "parts": [
+        {
+          "path": "evidence/packed/firmware_v13.zip",
+          "size": 38453,
+          "sha256": "c5f1fe704e837a290baa6a6f36c4899ed0eb3eebc94c3abf7edce58e060b84b4"
+        }
+      ],
+      "members": [
+        {
+          "path": "evidence/firmware_v13/focused_instructions.csv",
+          "size": 255368,
+          "sha256": "c7f05c04ac02db262181cc666f205b551a6f4b8c21a36f4f5950e8497cadd935"
+        }
+      ]
+    },
+    {
+      "name": "firmware_v14",
+      "sha256": "53b6a8cac6f6dacef8961772333a67d82c3127c65cf90a5f4535b32edcd42793",
+      "parts": [
+        {
+          "path": "evidence/packed/firmware_v14.zip.part001",
+          "size": 196608,
+          "sha256": "c12d16c991798fc659700c769b091cccf909d9a3c4f329fa52adb71a7f400fae"
+        },
+        {
+          "path": "evidence/packed/firmware_v14.zip.part002",
+          "size": 196608,
+          "sha256": "5e0acf671868038bc8b5d39979a5363dea26a959f5f6ecdbae49a7a58ee90288"
+        },
+        {
+          "path": "evidence/packed/firmware_v14.zip.part003",
+          "size": 196608,
+          "sha256": "fb037f033e14632fe27198e429e5a5b4738e83b997f4e49fc0566014fd1ae6ec"
+        },
+        {
+          "path": "evidence/packed/firmware_v14.zip.part004",
+          "size": 7828,
+          "sha256": "9dd818f3a8a117a07fca33350c0b636d0d92b7ccb1034605bf051a12e77925a0"
+        }
+      ],
+      "members": [
+        {
+          "path": "evidence/firmware_v14/focused_instructions.csv",
+          "size": 141264,
+          "sha256": "e7dc7930009efe1b2d08c478b612f631e0108f388329e53c54a5db451bdfc0cb"
+        },
+        {
+          "path": "evidence/firmware_v14/normalized_equalizer.png",
+          "size": 165348,
+          "sha256": "55e6a93ab35dc2ba26a4e8a957e918f1bb4bafc21fd659745413b3b8c6b890c8"
+        },
+        {
+          "path": "evidence/firmware_v14/normalized_response.csv",
+          "size": 1118009,
+          "sha256": "bf54c16c1020c1947562a31ddc3fc73d88832473e2209f2f4b4fe574d8982ab9"
+        }
+      ]
+    },
+    {
+      "name": "firmware_v17",
+      "sha256": "1a16d94385a98450f24eec826916a795a7dd176bac7630e37a1643a55455d07c",
+      "parts": [
+        {
+          "path": "evidence/packed/firmware_v17.zip",
+          "size": 34663,
+          "sha256": "1a16d94385a98450f24eec826916a795a7dd176bac7630e37a1643a55455d07c"
+        }
+      ],
+      "members": [
+        {
+          "path": "evidence/firmware_v17/focused_instructions.csv",
+          "size": 249055,
+          "sha256": "bf83584572ccae10d3e94cb55efaa21ec741168e22498788c24380fec0693c91"
+        }
+      ]
+    },
+    {
+      "name": "firmware_v9",
+      "sha256": "f351c57654c31a8d9c24aab77bff54c7ec07d37e563003a862865ee728f09d32",
+      "parts": [
+        {
+          "path": "evidence/packed/firmware_v9.zip",
+          "size": 7470,
+          "sha256": "f351c57654c31a8d9c24aab77bff54c7ec07d37e563003a862865ee728f09d32"
+        }
+      ],
+      "members": [
+        {
+          "path": "evidence/firmware_v9/adjacent_buffer_accesses.csv",
+          "size": 108463,
+          "sha256": "d44dc7b5d6146bf6676fe5df17c445a4057aefa94a7f994c012726cd81be5e09"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+name,index,address,value
+power_k,0,0x187d9c,0.0018814
+power_k,1,0x187da4,0.0124104
+power_k,2,0x187dac,0.0861302
+power_alpha,0,0x187db4,0.9962372
+power_alpha,1,0x187dbc,0.9751792
+power_alpha,2,0x187dc4,0.8277396
+post_k,0,0x187d6c,0.0062
+post_k,1,0x187d74,0.0245
+post_k,2,0x187d7c,0.08615
+post_alpha,0,0x187d84,0.9876
+post_alpha,1,0x187d8c,0.951
+post_alpha,2,0x187d94,0.8277

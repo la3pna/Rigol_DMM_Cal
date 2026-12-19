@@ -1,0 +1,1284 @@
+{
+  "revision": 17,
+  "scope": "All current generated documentation, tools, tests and evidence; excludes vendor source inputs and full IL/disassembly. Remote historical files may additionally remain archived. Packed evidence is lossless; unpack_evidence.py restores original paths.",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 102,
+      "sha256": "876a6cfe1cc16cda5319c9dfd73e0c9d8c35db6ee088ba70c29343d359dc76bc",
+      "git_blob": "b7ccdb00db5f2a6521157c1e6cd9180db2e28089"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1726,
+      "sha256": "38f656d11986a20397a63bca6f51e5afae6b9b09d141b0ebed0c92d277f6961f",
+      "git_blob": "6e76a2d6e3c5297c0d8a72f61b938b306045fae3"
+    },
+    {
+      "path": "docs/01_architecture_and_firmware.md",
+      "bytes": 2876,
+      "sha256": "c7080ee818272fd2a369905fe8b5382f3d0d3f1c924abea46e545ed5f69ff84b",
+      "git_blob": "0ac2b1c2b27a64ea1a3c57b67d693a88515368c3"
+    },
+    {
+      "path": "docs/02_measurement_control_and_fpga.md",
+      "bytes": 9927,
+      "sha256": "b77a5ae032186f67ef8ebf20347febfc1ce46450077d5c289a034b8efaf0e7be",
+      "git_blob": "93900f4f57db8b9871bf63c1112d19dcbf81ffc2"
+    },
+    {
+      "path": "docs/03_measurement_algorithms.md",
+      "bytes": 3563,
+      "sha256": "50adb3a61f37f700994039702b9dda89c2abab42575e851062967baceaaaef16",
+      "git_blob": "eafb546b99303ad5fddbca160b30e80b636fd553"
+    },
+    {
+      "path": "docs/04_calibration_and_storage.md",
+      "bytes": 3822,
+      "sha256": "5f681ca8168e17ce05a885fcb2f29b2eea0e3c285373eeaaa1005ea8e24b5386",
+      "git_blob": "6759b60e6ed1227aff52fb1b77c75991c1563199"
+    },
+    {
+      "path": "docs/05_user_functions_and_diagnostics.md",
+      "bytes": 2105,
+      "sha256": "6c37d7c7296eb229597b7fbe9c1787d7ade9addf386697b5e79e75f2d21ac2f6",
+      "git_blob": "894518563843ce058d8c999cc233d7a272b0342d"
+    },
+    {
+      "path": "docs/06_communications_and_scpi.md",
+      "bytes": 1727,
+      "sha256": "4a07251cd936f289f4792df40fcc00381d30dd49bab0ebadf706ce705f06c296",
+      "git_blob": "4e1a72d5fd364085b8af869478f89764040d6156"
+    },
+    {
+      "path": "docs/07_reproduction_and_status.md",
+      "bytes": 2852,
+      "sha256": "5c7f25511c6dcf00c960945c82c0a4b2bd9de33eea1968235971a9d2e1386244",
+      "git_blob": "abc8deb7101ab3b08e040b65600142da01019b4d"
+    },
+    {
+      "path": "evidence/calibration_v5/cross_version.csv",
+      "bytes": 5606,
+      "sha256": "bdd6c8a95dd65775672115f8599ebb67a2c615b16a830d6fd2647713efa9db22",
+      "git_blob": "8c775189b56af66043d5efc4d3a1dc8ab14a3633"
+    },
+    {
+      "path": "evidence/calibration_v5/jump_tables.csv",
+      "bytes": 965,
+      "sha256": "58422826b034bb96873f13af1e136fd827efffe848000dc2370edb8025bd7e53",
+      "git_blob": "9c03c097de6317d8546169624eca6cca86d5f4cf"
+    },
+    {
+      "path": "evidence/calibration_v5/manifest.json",
+      "bytes": 631,
+      "sha256": "9f2eb4f5e04d40f74f2b89f575bce0ff07637e35a40a31796ac28a96688030ec",
+      "git_blob": "dff2400c6876fa75c2c0f9e1896b333b631abec1"
+    },
+    {
+      "path": "evidence/calibration_v5/special_steps.csv",
+      "bytes": 695,
+      "sha256": "4927cfa1760a4c2089c882c3f72ec7571fd389d28b3c9c8e8d26829724f93010",
+      "git_blob": "4fd2262594440cc7128c8c46d81e53572626f169"
+    },
+    {
+      "path": "evidence/calibration_v5/step_dispatch.csv",
+      "bytes": 37672,
+      "sha256": "9df47b1e79dfc9e809976cd78b3f7343f691c2a03b76753a3276e48719a3e3a1",
+      "git_blob": "da244acfa67c822086170d51380b6636ae96b812"
+    },
+    {
+      "path": "evidence/calibration_v5/storage_candidates.csv",
+      "bytes": 1097,
+      "sha256": "7ab76a45ec143227bd304440644e58ed48b66c5edb10d603a57d7ee8a29b5628",
+      "git_blob": "ff6ced122101c592e645d98814b5c653590649b4"
+    },
+    {
+      "path": "evidence/calibration_v6/buffer_references.csv",
+      "bytes": 62457,
+      "sha256": "a66759a95d27976b1a38606709233d2f27400eb6751390fd1089c4b907153374",
+      "git_blob": "6787d7739f83197563bde2cb0f50b1946517cb67"
+    },
+    {
+      "path": "evidence/calibration_v6/flash_copy.csv",
+      "bytes": 363,
+      "sha256": "a3feee3ed443a52094ab8e5a0bfe2b15eeb374e9c86b4ec6ed14226311f10cae",
+      "git_blob": "2732f7b5a1e467a3618ac15c685e92579282b8e0"
+    },
+    {
+      "path": "evidence/calibration_v6/readback_branches.csv",
+      "bytes": 2091,
+      "sha256": "50ce55ecf4c14d16f4a3a66e02caa163fde7a7ff77d28c5ad191a077344836ba",
+      "git_blob": "5ee1c001c4a86ea3f36473aabddc9bdd3ea6bae8"
+    },
+    {
+      "path": "evidence/calibration_v6/readback_fields.csv",
+      "bytes": 51272,
+      "sha256": "2b6e83b4d87d157ef924bde0b928da13d2c5c94173e11c4bad7be5d8a17738f8",
+      "git_blob": "c5e1e4d97d9caf0ebc832b6e25e801ccb2ec9706"
+    },
+    {
+      "path": "evidence/calibration_v6/summary.json",
+      "bytes": 8275,
+      "sha256": "5179d480159a702ed6d6ab32a3001c3fcc813138b855b6d1bfd5e206552a1975",
+      "git_blob": "8f9b80fa252990edcb10f85a0171ffd6fac34d82"
+    },
+    {
+      "path": "evidence/calibration_v7/initializer_constants.csv",
+      "bytes": 1681,
+      "sha256": "a06ffc6d994d48b3118b274cd2783ab7a60d156e9b0873a8c52b6fcfc0464495",
+      "git_blob": "3c67337d358a8c62bf6caaa8f4f482f21e6a2bf6"
+    },
+    {
+      "path": "evidence/calibration_v7/initializer_zero_stores.csv",
+      "bytes": 1684,
+      "sha256": "c4a79b4dfd08ec1c5bb1922cf4c0048a1b3d8f631e0f695d0f61e5c136c0ebab",
+      "git_blob": "5feeccc6408a1ec67330ea27f881d08b03be78fe"
+    },
+    {
+      "path": "evidence/calibration_v7/output_calls.csv",
+      "bytes": 327,
+      "sha256": "dabb29ac1d0a43146a7b482599b776db9b1348d634bb8ff698abbdb99012fc9d",
+      "git_blob": "9d63b595cd120b7e955b38f3bf49f93f50ecbd89"
+    },
+    {
+      "path": "evidence/calibration_v7/output_defaults_summary.json",
+      "bytes": 1163,
+      "sha256": "d50e0ff338446de5030164cc6667211ea9c587056532cd09692a81e83dbb0d99",
+      "git_blob": "1908845a6bbd5d4d60e7424ab83965dbb4d5cef3"
+    },
+    {
+      "path": "evidence/calibration_v7/output_literals.csv",
+      "bytes": 946,
+      "sha256": "e4b66dc9c2c0a9b7c1c444121d2ff997d204bcbd1530451f7254d9ecdc9b0554",
+      "git_blob": "18cee48c0149b875361d5db5cff4671ae3d3fcbb"
+    },
+    {
+      "path": "evidence/calibration_v7/scpi_inventory.csv",
+      "bytes": 287248,
+      "sha256": "f188b55342d7c2508a6dea3bd747c5136de53427b5d629ade796872e0c28fedb",
+      "git_blob": "53ee52c67b61798ce26019ed2f5868957ddb75ea"
+    },
+    {
+      "path": "evidence/calibration_v7/scpi_inventory_summary.json",
+      "bytes": 1384,
+      "sha256": "d83acc8018d6647db66032ac47e27a2a2fec3855b6736811d1e642ee649c4651",
+      "git_blob": "436bfc52f55787f0b431a97c449214eef9b26b7d"
+    },
+    {
+      "path": "evidence/dispatch_v4/01.01.00.01.10.00.00/memory_map.csv",
+      "bytes": 1037,
+      "sha256": "953f3ec2f71df76ad5b79d9ea0f0e6a6bf7d9722ade331038e8e48b4026b81c3",
+      "git_blob": "dbb5519e2b0b821c68479cc6458187a52b6116e2"
+    },
+    {
+      "path": "evidence/dispatch_v4/01.01.00.01.10.00.00/scpi_tree.csv",
+      "bytes": 104803,
+      "sha256": "19f2230c7eae98bce050bae8057b5dee8af81e08c66214c660dcc81c92db0879",
+      "git_blob": "4f89eac5fb11daf8bad4e5b4e55f4de5a59f99e8"
+    },
+    {
+      "path": "evidence/dispatch_v4/01.01.00.01.11.00.00/memory_map.csv",
+      "bytes": 1149,
+      "sha256": "51272beebefb88428ec3d2224ae39642eaf870445610af751f5cee1da9e2beff",
+      "git_blob": "9858955cf7832fd6230bed097fcc9274fdecc0d6"
+    },
+    {
+      "path": "evidence/dispatch_v4/01.01.00.01.11.00.00/scpi_tree.csv",
+      "bytes": 105162,
+      "sha256": "50457918c49f222e04eb3f542814722407e7ad835be8fcdd1ab322632fe016bb",
+      "git_blob": "7c5088039b8f5694447bbd62fa411dd7db43ac87"
+    },
+    {
+      "path": "evidence/dispatch_v4/01.01.00.02.03.01.00/memory_map.csv",
+      "bytes": 923,
+      "sha256": "eabf69af7e34f520dd19a28d00724ce57d90523458e5d95645188d36b76f9746",
+      "git_blob": "511a8ebb4c63d27143a9da388fabdc9bb7af4c6e"
+    },
+    {
+      "path": "evidence/dispatch_v4/01.01.00.02.03.01.00/scpi_tree.csv",
+      "bytes": 89331,
+      "sha256": "d1fbae694350d6ed4cc885706f14d4cf427fba525fe76fb8b9d2212999ebd6cc",
+      "git_blob": "fda9df58c2bbbba749a3e05c11c7536f794852c4"
+    },
+    {
+      "path": "evidence/dispatch_v4/01.01.00.04.24.29.00/memory_map.csv",
+      "bytes": 1148,
+      "sha256": "70ddd848663b0a15f079661034647894d0e55cd4d8c21a3b4d5ffb4c5da123f9",
+      "git_blob": "a6dad3738e34e21612c9185e36fdeb586d7f809e"
+    },
+    {
+      "path": "evidence/dispatch_v4/calibration_call_candidates.csv",
+      "bytes": 49022,
+      "sha256": "b235865a45de34b9967bd2aa7ab4d34df6455a17d0d191d88fb924fc1b5f8437",
+      "git_blob": "f24668a863e957a9ba6372ec059df389d2d223ce"
+    },
+    {
+      "path": "evidence/dispatch_v4/cross_tree_comparison.csv",
+      "bytes": 562,
+      "sha256": "049ef8d1981b75df14277ae8498f9003eeb911966a093e77ee4fcf3d9b639d53",
+      "git_blob": "e37198f34ff9dc2d869d135922379d3535f89708"
+    },
+    {
+      "path": "evidence/dispatch_v4/dispatch_manifest.json",
+      "bytes": 4620,
+      "sha256": "84803c334f54673cfdee7c546b5a9e9a28f5af4f2b935f4eeda4fff2bec5254f",
+      "git_blob": "3fb04cda636d834a1234877bc999a495f3a9768e"
+    },
+    {
+      "path": "evidence/dm3068_commands.csv",
+      "bytes": 30714,
+      "sha256": "5f0add8af30ec3a8009e80f50c15e12121afe73c3b262fd0634bb72cd1b8c2d9",
+      "git_blob": "c6abe324d4f5e714b81e237a64c318ba41d4b9e0"
+    },
+    {
+      "path": "evidence/dm3068_sections.csv",
+      "bytes": 14852,
+      "sha256": "3611ebef39196f5c1964122fa61e0e53f0b9c6f1a30a9a48445599e87ab7c322",
+      "git_blob": "55e3a8f55f3f351d289590008f59d7f20a35b51d"
+    },
+    {
+      "path": "evidence/dm3068_steps.csv",
+      "bytes": 24305,
+      "sha256": "991c5d86ab05c16cdf047c0e3c99d3cd69155c73721fef20e6608f2feac03775",
+      "git_blob": "3332f2c34f7fcf7574fe7f57e375d7b73df9eb63"
+    },
+    {
+      "path": "evidence/firmware_inventory.json",
+      "bytes": 6463,
+      "sha256": "6cb7839288b0588d8190df18855388a9cb1a9f292645ee113ee44f296446da46",
+      "git_blob": "16726bdf17ebe2dfd8ed261263b39676e1e9d5ea"
+    },
+    {
+      "path": "evidence/firmware_v10/01.01.00.01.10.00.00_boot_calls.csv",
+      "bytes": 147,
+      "sha256": "1fccc676c2c4df212f571785603a6e7fc1a0d31fc3601504218138ebff9c1e5c",
+      "git_blob": "715c7a7ae38a3b18f84f9191e7585b0a00da40a1"
+    },
+    {
+      "path": "evidence/firmware_v10/01.01.00.01.11.00.00_boot_calls.csv",
+      "bytes": 147,
+      "sha256": "f3be681e8b3c6dce2e792b2e57fac86a410f190ecca25d25115f11dba0908fda",
+      "git_blob": "088b6cea0768b0c73233186226b6558caebd55e4"
+    },
+    {
+      "path": "evidence/firmware_v10/01.01.00.04.24.29.00_boot_calls.csv",
+      "bytes": 147,
+      "sha256": "4f4bce4b255072b6e0d3ff73ae7b92d85f46dafaff6fafa6381c1d9b7ec8e7e8",
+      "git_blob": "e542c75344fdeeb3c12d1a205ce9b4d58f222503"
+    },
+    {
+      "path": "evidence/firmware_v10/address_counts.csv",
+      "bytes": 48282,
+      "sha256": "01d33495b4b133bf622878fd9f1da20483db88ee2655b70d26aec69d820a25b7",
+      "git_blob": "ff36d5bc6e4c3357877ca99a831fa33e0bc12bb5"
+    },
+    {
+      "path": "evidence/firmware_v10/flash_pages.csv",
+      "bytes": 17899,
+      "sha256": "5af8c7fad3e5e35e5eea509a7865a81172c5fe5342c70fea803aa17bb07ec8be",
+      "git_blob": "6099479270b3553c1f2626c9fadab22d2788106d"
+    },
+    {
+      "path": "evidence/firmware_v10/library_strings.csv",
+      "bytes": 6177,
+      "sha256": "3d7627454bd5687b2542123d53a6bcb8db17ce6af09f263b676856959b4091d9",
+      "git_blob": "ecc123b73f7f35fb68287c3820883e1c5af62c26"
+    },
+    {
+      "path": "evidence/firmware_v10/metadata_fields.csv",
+      "bytes": 6895,
+      "sha256": "6db25c4b556886810efe7dc0c524f731dd46a527971e0bafd2abb3461dfa5d30",
+      "git_blob": "88f702d977db7a4ea69f1e8057895bf899ad0153"
+    },
+    {
+      "path": "evidence/firmware_v10/subsystem_string_references.csv",
+      "bytes": 3211,
+      "sha256": "8a614647ea428aa1e45d99290d94206fa0d810b003d5e3936d48290b49f9aeb1",
+      "git_blob": "833ed52b59486947e6d24f6f0a41613a5f9008f3"
+    },
+    {
+      "path": "evidence/firmware_v10/subsystem_strings.csv",
+      "bytes": 1881,
+      "sha256": "c1c96ce327010aa765df855462a9a307348cdf89f148fbb742f0f0502c81a396",
+      "git_blob": "7cbe18a57dc6dd018a8c155f6cd0c1b8492c4abf"
+    },
+    {
+      "path": "evidence/firmware_v10/summary.json",
+      "bytes": 4341,
+      "sha256": "4bae854e16a8a6b5e1dc4e58d73e56e061974f565d436a8709687c8337a97054",
+      "git_blob": "25fdf8ac3c5467c3d5e7fe8004a2896b2712c386"
+    },
+    {
+      "path": "evidence/firmware_v11/binutils_build_tail.log",
+      "bytes": 939,
+      "sha256": "18dd0599a9a23c928555980206ae731a8c3654f8e964c9c4f47d33cdc123a227",
+      "git_blob": "29e9c04130cbc28d8f503f27f86e0cf5f8473c43"
+    },
+    {
+      "path": "evidence/firmware_v11/binutils_config.log",
+      "bytes": 5045,
+      "sha256": "3a9f9aea52ed90a6807e411808f7096b4f922b0e34fe83a338a4b59a5f160a2c",
+      "git_blob": "e76d6a582d617b7b1656624bcd1e3e4667684c47"
+    },
+    {
+      "path": "evidence/firmware_v11/binutils_source_sha256.txt",
+      "bytes": 97,
+      "sha256": "1485940e708e23a7ead9dc8fe39c12ce0e1782fce8f1728c6bbdce1d3411dcf1",
+      "git_blob": "78514b6d04edcc66b1941ffd83e24e43b6262778"
+    },
+    {
+      "path": "evidence/firmware_v11/linear_summary.csv",
+      "bytes": 1734,
+      "sha256": "8ed4c9b6248e5dca9d7b7790a8ba684e0547f87e462b68fdfbec42a60408a51c",
+      "git_blob": "feea1a8deaf611efcab0097b6c11712e76f1b111"
+    },
+    {
+      "path": "evidence/firmware_v11/objdump_formats.txt",
+      "bytes": 992,
+      "sha256": "178bc5ff8e981a42f0860462818a9d025d4555ffb7e7206caa4123b8aa7dd4b7",
+      "git_blob": "4c91489371936607b24fba590309ed650009520e"
+    },
+    {
+      "path": "evidence/firmware_v11/objdump_version.txt",
+      "bytes": 277,
+      "sha256": "c52818bc53237925b56190ad44a9b8c5b95b64c55de6baef20be0a0f01f4d268",
+      "git_blob": "cc646c75ee2e289ecd4e1297e4a28d1f508683f1"
+    },
+    {
+      "path": "evidence/firmware_v11/state_references.csv",
+      "bytes": 35120,
+      "sha256": "ceb1a16ba16e53845a514f0067b26c9b3b440702cc795b3d6fe67ed5f7fe6a14",
+      "git_blob": "b9026701753991b3dbc296ea00e64d769009fe02"
+    },
+    {
+      "path": "evidence/firmware_v11/summary.json",
+      "bytes": 5092,
+      "sha256": "4031c6731489ac9c759bc12e144f33dcb9c6c9789b3470d003034a993c301064",
+      "git_blob": "e36d6b4be538194745e902519a001596c4ad0f00"
+    },
+    {
+      "path": "evidence/firmware_v12/boot_literal_refs.csv",
+      "bytes": 52488,
+      "sha256": "e28c575f05ebb102c205848d131e01ba976b05ccd1d2107348c100bc2ded330a",
+      "git_blob": "df67bd456a8c576fb80d05d58b1bb533a7934403"
+    },
+    {
+      "path": "evidence/firmware_v12/boot_region_hashes.csv",
+      "bytes": 1245,
+      "sha256": "476b02fadde17ae68f7ba9b4ff0adcdfedb1a52b4b4abffccdec7f9136f7f454",
+      "git_blob": "acccc02316fb4f39fbcacde6c31283598dcaa381"
+    },
+    {
+      "path": "evidence/firmware_v12/boot_summary.json",
+      "bytes": 1119,
+      "sha256": "2a1f2dca11836bc5af3f40e717a8069693a458701283d3d0c0be55d9f098868e",
+      "git_blob": "cbde5c3dc7f2805aef09ae0407dddf221963e0c2"
+    },
+    {
+      "path": "evidence/firmware_v12/focused_data.json",
+      "bytes": 1141,
+      "sha256": "cb0459af626155180e1c04137b19b14d6983450983038ce53be7a24b42073371",
+      "git_blob": "a3f4047bd251f23e080abfdeeebd8c15dff7239f"
+    },
+    {
+      "path": "evidence/firmware_v12/measurement_modes.csv",
+      "bytes": 3813,
+      "sha256": "eaee2211ec502e00bd2c8b403afa960034cf4c14d4e08bb3b3d7b1781395ad5c",
+      "git_blob": "d339d83d144821e5e35f2446daf54be72f7fe529"
+    },
+    {
+      "path": "evidence/firmware_v12/scpi_families.csv",
+      "bytes": 13595,
+      "sha256": "be128edd873cd943d5adece631ba51c0e54b58a491b2e680848b44739d543e24",
+      "git_blob": "f3da939b1aee0674ee8a54d170a404b21e5b6c2d"
+    },
+    {
+      "path": "evidence/firmware_v12/summary.json",
+      "bytes": 2207,
+      "sha256": "b6916d8ceba9edc36753afe145fde858891c0243bdc4c1ad41238855e78c18a6",
+      "git_blob": "8d6f6818b3e2793b08599d32c5a2379424654660"
+    },
+    {
+      "path": "evidence/firmware_v12/u_scpi_summary.json",
+      "bytes": 510,
+      "sha256": "5969f4a103e642dee860b59def64d7528ad1669b7a4238a7b9ffa49502212bec",
+      "git_blob": "534bc7c4600ebd8ae050c9a50258b86183eb8e97"
+    },
+    {
+      "path": "evidence/firmware_v12/u_scpi_tree.csv",
+      "bytes": 59658,
+      "sha256": "a80be3b4b3cdd45415d501a6380924632cdfc6baaffcefd5a2e8171c85e868df",
+      "git_blob": "d4c36a9eb458a13018b5a12ad1e8e94a1f0842ed"
+    },
+    {
+      "path": "evidence/firmware_v13/constants.csv",
+      "bytes": 2464,
+      "sha256": "cc8e3d54a6344604b4cc88c130b5142c5d8e97d222c1113cc0dd316253490ffb",
+      "git_blob": "c8db09caaf64272771be5c0b499f70d4de725858"
+    },
+    {
+      "path": "evidence/firmware_v13/math_command_paths.csv",
+      "bytes": 43741,
+      "sha256": "55e092b678729669aae126a1c7f6cb3a8cf2f6c60c33bb6fffdc5e23d497eec7",
+      "git_blob": "42f097ff21f971c4854b65d515d8a4765551a1fa"
+    },
+    {
+      "path": "evidence/firmware_v13/strings.csv",
+      "bytes": 312,
+      "sha256": "de7c2daddc5e7b947d1f1465dc2ea33d4d1124c624dde5145eb6fe9b2a419a20",
+      "git_blob": "c3b524af34f0f49dbab2904a3203916a92e41e52"
+    },
+    {
+      "path": "evidence/firmware_v13/summary.json",
+      "bytes": 471,
+      "sha256": "e1848e4d949c198dc107d452a1747728ffa23f7663f0f10c145ddf7e9975b331",
+      "git_blob": "c4ec194c17db7edf3e6684fc59d8421d6b23e9c6"
+    },
+    {
+      "path": "evidence/firmware_v13/zero_return_services.csv",
+      "bytes": 2249,
+      "sha256": "38af24e8242a9bb237a903b9a5f3379ac1a1684e9db868758be151c5363b1e06",
+      "git_blob": "074e32046dd294fc2f97609ed7578b540f155644"
+    },
+    {
+      "path": "evidence/firmware_v14/address_references.csv",
+      "bytes": 4650,
+      "sha256": "4ffa1678c9a8ee4e8721791425ff7e1ac2ae85c55604018b30d2a1556db15156",
+      "git_blob": "7502a143bc50675f9e8a8543059ab233af8c7b3c"
+    },
+    {
+      "path": "evidence/firmware_v14/cross_version_tables.csv",
+      "bytes": 6111,
+      "sha256": "2e35cca39b6a314284da8f77f98c3595ae618557bb7a89035bad9b16a1a056d4",
+      "git_blob": "92a3d2cbfab14c57ac522148768df6d20bbd60c5"
+    },
+    {
+      "path": "evidence/firmware_v14/filter_coefficients.csv",
+      "bytes": 2470,
+      "sha256": "cbb68a1a15201071a19bd27b03eaa6c963ab99eb182019eed044ca4e2895f6f9",
+      "git_blob": "b3a1d0ac2cbcee6d340cb1ae57bdf7b0d81360df"
+    },
+    {
+      "path": "evidence/firmware_v14/response_summary.csv",
+      "bytes": 2810,
+      "sha256": "8d6d9703f4b0dfe75243fa67080aff55fecd812a643cb80cb3f1e99501a411e8",
+      "git_blob": "ffeeb217d989972db4b3c1ce5d0e73e2df952638"
+    },
+    {
+      "path": "evidence/firmware_v14/smoothing_coefficients.csv",
+      "bytes": 373,
+      "sha256": "3040cef5955f115548afce2c5ab948dd2a73356ba6725509483feaa1ff7a6f4e",
+      "git_blob": "59b01e1b6aebb3a49c832ff63b122f89a7ba5a7e"
+    },
+    {
+      "path": "evidence/firmware_v14/summary.json",
+      "bytes": 501,
+      "sha256": "580f67936d61a945e4e2f5b7cfb5269efa93dec8fca7d4e7c057bd0b4d8f9231",
+      "git_blob": "c39869818cc556f265d3d756e2e1445a13b6ab0d"
+    },
+    {
+      "path": "evidence/firmware_v15/constants.csv",
+      "bytes": 357,
+      "sha256": "5e71c26875ed63725d6683260a589aac978247a6cb87263af45b71830e26accc",
+      "git_blob": "69b009bfb376f38b8fdb819fb9039d8bb3a84542"
+    },
+    {
+      "path": "evidence/firmware_v15/dma_descriptor_model.csv",
+      "bytes": 11480,
+      "sha256": "f51929aa358187582f86be677de9ecb58fff0eb8e387bc45a50d488a255d7d76",
+      "git_blob": "b8cb9b432d978b333155fbbce9c3a008715f17f0"
+    },
+    {
+      "path": "evidence/firmware_v15/focused_instructions.csv",
+      "bytes": 70882,
+      "sha256": "226bd4fa83edde7fae205a89e18e5f1a8d25edc8bd855b2b510b2acccf25ba78",
+      "git_blob": "ea3d188da1a624e431cda211858d8bc622cf382d"
+    },
+    {
+      "path": "evidence/firmware_v15/index_25_aliases.csv",
+      "bytes": 298,
+      "sha256": "ebfea941a2699b4d4b068603dfdd492daa1fd54e693827a64dda721a41e877f5",
+      "git_blob": "6b5b4c2527e7f9f7cb8d405443985bceb6d45cfb"
+    },
+    {
+      "path": "evidence/firmware_v15/nplc_timing_model.csv",
+      "bytes": 443,
+      "sha256": "82a8d30f431a9f345a329054599037b8ca1e0b3bf093a1ab6f553c44643331bb",
+      "git_blob": "2d86df822d091a0d73b64430b2883301870ec145"
+    },
+    {
+      "path": "evidence/firmware_v15/power_filter_metrics.csv",
+      "bytes": 336,
+      "sha256": "873b117164247a712634e8fb1639a1ac0c733b47e1fd634cc4aebad01f10d363",
+      "git_blob": "14926227a70f31c927f90989e6c0b77c43f04299"
+    },
+    {
+      "path": "evidence/firmware_v15/selection_constants.csv",
+      "bytes": 328,
+      "sha256": "1a7e070ea078faa8f5109944f3203054baf007d7f3a89a14af78d844c68fe581",
+      "git_blob": "e48d422f6996171648b449e27114bf2ce74774a4"
+    },
+    {
+      "path": "evidence/firmware_v15/selection_examples.csv",
+      "bytes": 351,
+      "sha256": "ce1b73ff58f812b0fcb1d8948d5bf78081751dacde8a2160aa08809254c315e0",
+      "git_blob": "05eead8fb00ad8c4bb86bd0a30b696d60ef3dd8d"
+    },
+    {
+      "path": "evidence/firmware_v15/selection_references.csv",
+      "bytes": 1137,
+      "sha256": "ae29b1ebf94be1d9afd6452c72bf1ba99ed242cdeb4ac62d5302485e10a3752b",
+      "git_blob": "e8d203ca162fc50ec338e8f2e69d7fdc3bf5473a"
+    },
+    {
+      "path": "evidence/firmware_v15/summary.json",
+      "bytes": 452,
+      "sha256": "88988b5e7ba6c62027a3eefb4816015838bb83640db28b8ef129e8968a38257e",
+      "git_blob": "9cd6fbe7c22efda4939d14f5c3dcb471efacd333"
+    },
+    {
+      "path": "evidence/firmware_v17/autozero_parameter_tables.csv",
+      "bytes": 930,
+      "sha256": "35320b2f976bde02295d7a93973a49c6a2c4bc71b91e748be0401a3aa81d3878",
+      "git_blob": "a3a19755a13ba44becff25b3cb03e188aeee862c"
+    },
+    {
+      "path": "evidence/firmware_v17/control_call_sites.csv",
+      "bytes": 7073,
+      "sha256": "ddbb69c55b2f7c7ff2444c6e292c97954d7490f86ca54a50f050715927d4484d",
+      "git_blob": "c7c3047e1c9d60dc3a40fc78cad141182ad6a3df"
+    },
+    {
+      "path": "evidence/firmware_v17/control_family_literals.csv",
+      "bytes": 2853,
+      "sha256": "4997371e6d3d08b495a84c4b2657c9a9ad94a45b4c91b79920b82aeb9349e1a5",
+      "git_blob": "5abf111b93c23f944086a97783ba2ec17a8d7093"
+    },
+    {
+      "path": "evidence/firmware_v17/mode_dispatch.csv",
+      "bytes": 810,
+      "sha256": "fe02732365f89ef914192bd4742319370704a693817454244d7daf0212b45df4",
+      "git_blob": "e962a02c1ad09dfa26ec434e93c9375beea54ec3"
+    },
+    {
+      "path": "evidence/firmware_v17/summary.json",
+      "bytes": 523,
+      "sha256": "f6da66397e90291e97638a3526837589fb8ac658a5adffcfc9559327f7bff163",
+      "git_blob": "225e55875db6bea0c284d3fa12f595e5d04e5e53"
+    },
+    {
+      "path": "evidence/firmware_v3/DM3058_System_01.01.00.02.03.01.00_boot_blocks.csv",
+      "bytes": 60646,
+      "sha256": "1c05f4c9f357a01cdf18e39a4fd77090b0dfe0354b986119ff5780ac8fff7c04",
+      "git_blob": "4493e124e0c304cdb209bf9486dc46d83c1c4fba"
+    },
+    {
+      "path": "evidence/firmware_v3/DM3058_System_01.01.00.02.03.01.00_pointer_candidates.csv",
+      "bytes": 1824,
+      "sha256": "dc2b760b42000ee76ef4bf144cc50502f3705aa76105497ffa69b679e7144f81",
+      "git_blob": "d82d2da0bca5765ceee36bc6bb5022eae11f8474"
+    },
+    {
+      "path": "evidence/firmware_v3/DM3058_System_01.01.00.02.03.01.00_tokens.csv",
+      "bytes": 572,
+      "sha256": "845dc6c6e7bf0c67a1c9e596bb9f6526bdb75f4f407763ddcc9dfcf6d932a1bc",
+      "git_blob": "8be506ae2cb57d74d211ba2fac5998573dc25e2a"
+    },
+    {
+      "path": "evidence/firmware_v3/DM3068_System_01.01.00.01.10.00.00_app_blocks.csv",
+      "bytes": 65659,
+      "sha256": "78c116faaf5fec41d03e48d7c81787aaecb5a9a4f0e364241b00feddf9a6ff76",
+      "git_blob": "30d56fcb0039e36dd2f3a369cd78740e6e7040dc"
+    },
+    {
+      "path": "evidence/firmware_v3/DM3068_System_01.01.00.01.10.00.00_boot_blocks.csv",
+      "bytes": 1583,
+      "sha256": "3ca08da0ed7169abe03d5842c2ca8395a90015d553009f6bced94a1281f754f5",
+      "git_blob": "c543a6ab76d827f1794be91559671ee075a64630"
+    },
+    {
+      "path": "evidence/firmware_v3/DM3068_System_01.01.00.01.10.00.00_pointer_candidates.csv",
+      "bytes": 4287,
+      "sha256": "52f09a5a89e324eba41d232e33f1b4b3e05527ea551b5dc6cc9be895a9de2b74",
+      "git_blob": "c11b20932703ddcf0a49ce220d4ab824f9ec9f4f"
+    },
+    {
+      "path": "evidence/firmware_v3/DM3068_System_01.01.00.01.10.00.00_tokens.csv",
+      "bytes": 871,
+      "sha256": "e575b944a630d1a745399832d0d6294dda551f39478abba8dfadce96674afcba",
+      "git_blob": "577f011cfa31d949568bd6ecc737967fe7a1ecf0"
+    },
+    {
+      "path": "evidence/firmware_v3/DM3068_System_01.01.00.01.11.00.00_app_blocks.csv",
+      "bytes": 65611,
+      "sha256": "dd0d77c50f42411fba4edc07d407fbc2a9571daa887f2cbdf909d72900850591",
+      "git_blob": "86e6f775bc8a4222b534ddea78ad16e196d7b966"
+    },
+    {
+      "path": "evidence/firmware_v3/DM3068_System_01.01.00.01.11.00.00_boot_blocks.csv",
+      "bytes": 1583,
+      "sha256": "3ca08da0ed7169abe03d5842c2ca8395a90015d553009f6bced94a1281f754f5",
+      "git_blob": "c543a6ab76d827f1794be91559671ee075a64630"
+    },
+    {
+      "path": "evidence/firmware_v3/DM3068_System_01.01.00.01.11.00.00_pointer_candidates.csv",
+      "bytes": 4287,
+      "sha256": "97d671ad61d8167c86f7ea00148b4de3b8566e058d06bc311595b5a4136ada93",
+      "git_blob": "0d43cfed7db2607c846c0bf4609cc56eb158d8c9"
+    },
+    {
+      "path": "evidence/firmware_v3/DM3068_System_01.01.00.01.11.00.00_tokens.csv",
+      "bytes": 871,
+      "sha256": "c41a010991eba7bf19ed4c93c54905b4fd97580683a4544863f3a79b42b470a5",
+      "git_blob": "8b9be085788f5c5ccc1ff3151927d0de0951a8ea"
+    },
+    {
+      "path": "evidence/firmware_v3/DM3068_System_01.01.00.04.24.29.00_app_blocks.csv",
+      "bytes": 63189,
+      "sha256": "c1d26940cc44996a7ec31f39b33ddfe41aae214c9985ccb7c5f95f635bd08d78",
+      "git_blob": "0171e0796bba8d6ce54500e2782949d3071ea6c2"
+    },
+    {
+      "path": "evidence/firmware_v3/DM3068_System_01.01.00.04.24.29.00_boot_blocks.csv",
+      "bytes": 1583,
+      "sha256": "3ca08da0ed7169abe03d5842c2ca8395a90015d553009f6bced94a1281f754f5",
+      "git_blob": "c543a6ab76d827f1794be91559671ee075a64630"
+    },
+    {
+      "path": "evidence/firmware_v3/DM3068_System_01.01.00.04.24.29.00_pointer_candidates.csv",
+      "bytes": 2327,
+      "sha256": "3334229f629649c4391855a1ee92941f18be49180c6ea0d2c91b7ec570e3a753",
+      "git_blob": "b69ffb67a6e0f8ac98c3863b14f38d15df9fdb89"
+    },
+    {
+      "path": "evidence/firmware_v3/DM3068_System_01.01.00.04.24.29.00_tokens.csv",
+      "bytes": 406,
+      "sha256": "ac4e8dda601b1845d346f191b6f83b8f289f57ba8b15ce63279e82fe8c42be4a",
+      "git_blob": "6a07e4b368d5e275213f5581bfa5dec14e5b2bc9"
+    },
+    {
+      "path": "evidence/firmware_v3/dm800_apk_inventory.csv",
+      "bytes": 33416,
+      "sha256": "f5007e752462adf9fe217ee2315d67f96a9ba6f9a48dac8b8f6b4e3c8d1dad3e",
+      "git_blob": "09601d6942e4d4663a6da54906d3cc1cebbed380"
+    },
+    {
+      "path": "evidence/firmware_v3/dm800_calibration_symbols.txt",
+      "bytes": 1368,
+      "sha256": "10fb35cd20512ea99f36f1f795620b42226aab0e43d9543594d7e9283d3e1fd3",
+      "git_blob": "5a73a11c8f5fa7833f0bc74ba508e9cd7fbb9c51"
+    },
+    {
+      "path": "evidence/firmware_v3/dm800_tar_inventory.csv",
+      "bytes": 1181,
+      "sha256": "0ff694c2df1ed2d6295b4b9fadb92ec086bd170a1b34d0208cdc99b22e25053b",
+      "git_blob": "f1ac594104921825d110cc653e3fa0cf7ddc3e75"
+    },
+    {
+      "path": "evidence/firmware_v3/firmware_manifest.json",
+      "bytes": 3240,
+      "sha256": "5e2d726b452088d21e25ddb6eb71f7e80002eb75481b47b61b06c98029a6f8e0",
+      "git_blob": "1a50e4ff1e2c6bbd37aa6cec300bf29c8c92cb08"
+    },
+    {
+      "path": "evidence/firmware_v3/input_archive_hashes.json",
+      "bytes": 592,
+      "sha256": "7b7d909dcb160874293075b3f9a872738e27bb1c69d841729d49b4260dfc35dc",
+      "git_blob": "39133bbd95a8c9ac86dd58212bd1152e8e3c5ef2"
+    },
+    {
+      "path": "evidence/firmware_v8/architecture_strings.csv",
+      "bytes": 9187,
+      "sha256": "f643025752e77cdfc1d237e1ea0286eb858a7aa10b2ca665ed3fbe6f829c02dc",
+      "git_blob": "557f5f49cb1d6cc93cb5d58b00a1c994fe90c4ad"
+    },
+    {
+      "path": "evidence/firmware_v8/diagnostic_branches.csv",
+      "bytes": 18471,
+      "sha256": "65d0e00507aea87626826f05db9bd5f9e86fa273a80e98a787eced39b894bd29",
+      "git_blob": "58b3fff0c9dec6351b635c855a2eba02297bd889"
+    },
+    {
+      "path": "evidence/firmware_v8/diagnostic_calls.csv",
+      "bytes": 42041,
+      "sha256": "bdb196ced267a4765e0f315d286bc88d6382dda05fc166f5d5673991e8ac1321",
+      "git_blob": "5d4077599b3b9f6f3c66f9aa529929de98a650f1"
+    },
+    {
+      "path": "evidence/firmware_v8/diagnostic_literals.csv",
+      "bytes": 68418,
+      "sha256": "585e28fdca49e76d26b57f77ca7444d304af6c2a63edf46d659890e8891beb85",
+      "git_blob": "bb51fc79c4a1495b90deb55a2dd22e7d316aa6e9"
+    },
+    {
+      "path": "evidence/firmware_v8/diagnostic_short_jumps.csv",
+      "bytes": 4864,
+      "sha256": "495a3cd65221aca624fc8548e2bb50185c54ca3ff616b4e0e2c32e8ebc6d5665",
+      "git_blob": "8cd45f6ff0023e496405e2ff2efde54548ff5e50"
+    },
+    {
+      "path": "evidence/firmware_v8/fpga_identity.csv",
+      "bytes": 857,
+      "sha256": "4adb1069565cc49ed41c8be13f319227ce3622d3ae59b921861213fefed038ee",
+      "git_blob": "cf109610e932b8d49a84682ea05ffade556d3464"
+    },
+    {
+      "path": "evidence/firmware_v8/initializer_tail_doubles.csv",
+      "bytes": 1924,
+      "sha256": "1ff6a874e7a4baede43f1fa2969e80d620e23de2dcb7fc70ef187abcd12fc4e8",
+      "git_blob": "c80b3c9b9f8170018aecf658576e03b28b6055fd"
+    },
+    {
+      "path": "evidence/firmware_v8/initializer_tail_stores.csv",
+      "bytes": 3493,
+      "sha256": "1c28a3030f607a5b0e13802455134b3c2142f4594fe6c3aa0979bb7c3e4e4c70",
+      "git_blob": "01293211066bc526d70d190acb3d06fa553d1c6d"
+    },
+    {
+      "path": "evidence/firmware_v8/manifest.json",
+      "bytes": 802,
+      "sha256": "22ac1af8137881d501ded8326eddea7edf71b324f6c536a8859b6fdfad59ba70",
+      "git_blob": "edccd3e247fa8d6a537d0ed174a5582bba7e4910"
+    },
+    {
+      "path": "evidence/firmware_v8/memory_read_selectors.csv",
+      "bytes": 2454,
+      "sha256": "b0e1d3e1e77a31ba974d5d4eabdb9741fcd3868e0b957fe187b4d34f01f3285f",
+      "git_blob": "04f4098a29bbb6fef17672cc992db4050c716cf2"
+    },
+    {
+      "path": "evidence/firmware_v8/selftest_codes.csv",
+      "bytes": 3156,
+      "sha256": "1f5ce76d7c923d7e1846c0274faca3f198370b1b743feaf9bd27b6975654db1d",
+      "git_blob": "b37b02b2e9a16e5c891be8ed436d183484c3b031"
+    },
+    {
+      "path": "evidence/firmware_v8/service_resource_strings.csv",
+      "bytes": 12287,
+      "sha256": "54d0acce045ba169994f9925b142cb25d834f1a7cf4a3139971b69b3aa146330",
+      "git_blob": "b63082f75f0621f9839d41b92c1a7c0b0c0d9884"
+    },
+    {
+      "path": "evidence/firmware_v9/argument_conversion_trace.csv",
+      "bytes": 1015,
+      "sha256": "4e0cb55357481d9827fa2c55c893949099d26bc147bd78cb5d033c98088831cb",
+      "git_blob": "60c70ad8adb442da2be1b4f2e6e11086b18505a4"
+    },
+    {
+      "path": "evidence/firmware_v9/read_formats.csv",
+      "bytes": 1660,
+      "sha256": "2c59c7402e43b982bc22c2c04e78ed65619567108c9c11b9da43b796a04879a7",
+      "git_blob": "56901ba49cff81d2790801a5956504b3b923962a"
+    },
+    {
+      "path": "evidence/firmware_v9/step940_trace.csv",
+      "bytes": 18743,
+      "sha256": "cfe16d085133ab3ae564a1b35694eee4e2d4c5ab2173613b02f0802b165864a7",
+      "git_blob": "c8cbff1533f2eae4b538846d6d3024ec46491b22"
+    },
+    {
+      "path": "evidence/firmware_v9/summary.json",
+      "bytes": 1131,
+      "sha256": "634da43e4fb93e0f28702b8c9f33879cb4aa2bbd1748ce0c4a2f009f653fb49e",
+      "git_blob": "801217721416af0a37f808e9c07f1e47c08e15eb"
+    },
+    {
+      "path": "evidence/packed/firmware_v10.zip.part001",
+      "bytes": 196608,
+      "sha256": "84a9660e5b932cc072b3b63f9ee3bc9883bfe3a71a3ce2ad3a006d8428f04d78",
+      "git_blob": "cca7935f75db2eee198d0c2c8604a8c0adc5ec32"
+    },
+    {
+      "path": "evidence/packed/firmware_v10.zip.part002",
+      "bytes": 196608,
+      "sha256": "17a1523ac5078ea7634ceb8cee83126909fd9234410e9043f650e54ee410c420",
+      "git_blob": "7be0f5a0e4bc837f3d179a1df7a30828f13d4001"
+    },
+    {
+      "path": "evidence/packed/firmware_v10.zip.part003",
+      "bytes": 180010,
+      "sha256": "3020080d5b8d0908af3d29b835177334c0bb973f88287293b18797199fb56c13",
+      "git_blob": "d7d1a2d72571661d5704b7a8c267b86d915d14bd"
+    },
+    {
+      "path": "evidence/packed/firmware_v11.zip.part001",
+      "bytes": 196608,
+      "sha256": "460b01a30130f5d6a547a4842fff5abda9c39ad45d6cd7fd275061ef0694aca2",
+      "git_blob": "e2e676144d4ee97ac096adbc5dc386dbb19a3b9f"
+    },
+    {
+      "path": "evidence/packed/firmware_v11.zip.part002",
+      "bytes": 196608,
+      "sha256": "17939ea14da9e7a2a74f7274f8ec9cf2d853c37c861490a0cf5f00b78ce854f3",
+      "git_blob": "f0bc5c4717664d5c3b48603cd4bef89a006b2119"
+    },
+    {
+      "path": "evidence/packed/firmware_v11.zip.part003",
+      "bytes": 12351,
+      "sha256": "e8b5eb9584d895a557e8f36b050b89024d60d4d42f3986c5bb038f50f13eeee6",
+      "git_blob": "dbb9512268915cbf99f4f3d4e8f7f5f8e5a2da5e"
+    },
+    {
+      "path": "evidence/packed/firmware_v12.zip.part001",
+      "bytes": 196608,
+      "sha256": "0a002659b16c30a10ad16fd9438bea8dc40d170d1750b1796448c558ac7c9852",
+      "git_blob": "4055f7f84a08661e553f0c938b7f8d2ad4be6d57"
+    },
+    {
+      "path": "evidence/packed/firmware_v12.zip.part002",
+      "bytes": 196608,
+      "sha256": "9422dc33742cbffd1ec14125b9d2c81f1daad8c020d6cae5541472ac21d80a49",
+      "git_blob": "aa01799c57e6dce0b20ab68c551d2cc14128ca4e"
+    },
+    {
+      "path": "evidence/packed/firmware_v12.zip.part003",
+      "bytes": 196608,
+      "sha256": "158ec78827695d1a300e45f05fed2ce94d05c61d9624e4dd7e5c2d9ffd5d5562",
+      "git_blob": "7b52af456617cd94b14b99d6c0d04253c42a2502"
+    },
+    {
+      "path": "evidence/packed/firmware_v12.zip.part004",
+      "bytes": 196608,
+      "sha256": "903adb6988d4fdd8a777fc518a8aaeafecea60f7725b386f35d27abde4e37a4e",
+      "git_blob": "edf3b3256d7bdd94b3e530c78ba98acebbdefe03"
+    },
+    {
+      "path": "evidence/packed/firmware_v12.zip.part005",
+      "bytes": 196608,
+      "sha256": "b27859f251830e13e6b176a6f6218cc9677e9a18ac6d993f3dec5730062de37b",
+      "git_blob": "74a649e6245d03ae8a66092db722735a00dd1869"
+    },
+    {
+      "path": "evidence/packed/firmware_v12.zip.part006",
+      "bytes": 196608,
+      "sha256": "08a61db36135c15998d2b396d5e68ab26269f6801dd23edd5045e5ce4f869488",
+      "git_blob": "ddb4aac934d39459e84ee81d8db4d5fec818c34c"
+    },
+    {
+      "path": "evidence/packed/firmware_v12.zip.part007",
+      "bytes": 196608,
+      "sha256": "293843f275b3134aaba0ee92b1e7ebcb52be42a5efc83618a672fd0f8045d097",
+      "git_blob": "e960abcf87728c6f096dad4263c053e0520ca903"
+    },
+    {
+      "path": "evidence/packed/firmware_v12.zip.part008",
+      "bytes": 196608,
+      "sha256": "5e21bc31dc226b04695617108b8ea023709face4805d56f2b45090ff4c9ccbcd",
+      "git_blob": "2283370d3da96543e01c7bad2f6278e15b91324f"
+    },
+    {
+      "path": "evidence/packed/firmware_v12.zip.part009",
+      "bytes": 196608,
+      "sha256": "3d6edd2b2a932fef1335e573cd2565a305149087fc7e27aa8f921ad401a344fe",
+      "git_blob": "5f29c293a28fd8d9c74fa3c08c37a12cabda6b35"
+    },
+    {
+      "path": "evidence/packed/firmware_v12.zip.part010",
+      "bytes": 196608,
+      "sha256": "84a3b7cd685058a647a6dd08fdda4d494f520da0cf9b0a1ec3b3be1294dfc03d",
+      "git_blob": "b7bbd819def4c8f78f5a600e00ebd23f5f31b71d"
+    },
+    {
+      "path": "evidence/packed/firmware_v12.zip.part011",
+      "bytes": 196608,
+      "sha256": "a01414a3c585f7941e86eb7d8266f6ebefd344e526a4cdb2dcb5715874779c5b",
+      "git_blob": "34fc144ee28e216f559ab4fcde2c9bdaeb2fa2d5"
+    },
+    {
+      "path": "evidence/packed/firmware_v12.zip.part012",
+      "bytes": 2432,
+      "sha256": "20bb4148f70c5e1226749547dfc3bf72cd2890d3611acfa3bb9d3731c7a62827",
+      "git_blob": "6a03e0137b08d26f58c55d3c7d7a39595b57a2ca"
+    },
+    {
+      "path": "evidence/packed/firmware_v13.zip",
+      "bytes": 38453,
+      "sha256": "c5f1fe704e837a290baa6a6f36c4899ed0eb3eebc94c3abf7edce58e060b84b4",
+      "git_blob": "be3a66d8c4041ad870882fd54519e92b32a750fa"
+    },
+    {
+      "path": "evidence/packed/firmware_v14.zip.part001",
+      "bytes": 196608,
+      "sha256": "c12d16c991798fc659700c769b091cccf909d9a3c4f329fa52adb71a7f400fae",
+      "git_blob": "6c68e394c10df9f84f785ee38e2877554d5ce46f"
+    },
+    {
+      "path": "evidence/packed/firmware_v14.zip.part002",
+      "bytes": 196608,
+      "sha256": "5e0acf671868038bc8b5d39979a5363dea26a959f5f6ecdbae49a7a58ee90288",
+      "git_blob": "bde663fe00b378b4d69821f6850928617361222f"
+    },
+    {
+      "path": "evidence/packed/firmware_v14.zip.part003",
+      "bytes": 196608,
+      "sha256": "fb037f033e14632fe27198e429e5a5b4738e83b997f4e49fc0566014fd1ae6ec",
+      "git_blob": "ea6c499b98109143af569c0c9481a5a4e58420e4"
+    },
+    {
+      "path": "evidence/packed/firmware_v14.zip.part004",
+      "bytes": 7828,
+      "sha256": "9dd818f3a8a117a07fca33350c0b636d0d92b7ccb1034605bf051a12e77925a0",
+      "git_blob": "e354177472751e45f4878d7997efcce49cb3c27a"
+    },
+    {
+      "path": "evidence/packed/firmware_v17.zip",
+      "bytes": 34663,
+      "sha256": "1a16d94385a98450f24eec826916a795a7dd176bac7630e37a1643a55455d07c",
+      "git_blob": "762a5e51b20014f00a5b1141f7b2f2368157df57"
+    },
+    {
+      "path": "evidence/packed/firmware_v9.zip",
+      "bytes": 7470,
+      "sha256": "f351c57654c31a8d9c24aab77bff54c7ec07d37e563003a862865ee728f09d32",
+      "git_blob": "71638d09dbe35aca147ba61e24fb40be995c68e6"
+    },
+    {
+      "path": "evidence/packed/index.json",
+      "bytes": 10649,
+      "sha256": "85d0df4d7efaed85b48f41af6ca16bbb5029f86375639ea3af24cd1c993057e3",
+      "git_blob": "8bfada4d297705a8ed6e6f43e5d663399ebf05fe"
+    },
+    {
+      "path": "evidence/reference_points.csv",
+      "bytes": 427,
+      "sha256": "61b29bbe1901ce980a901c291d059995e558be7486e472130f673617ea6400b1",
+      "git_blob": "fe1124d64461647ae440e4c268858ae514c790ef"
+    },
+    {
+      "path": "evidence/revision_manifest.json",
+      "bytes": 2441,
+      "sha256": "b8f63acef07ea5af3ade3a87d09d698fb9ed04bd72bcca4601c5e110200f20de",
+      "git_blob": "b20c6e945f0bbded4026ea559e689f40eabbf6ae"
+    },
+    {
+      "path": "evidence/source_manifest.json",
+      "bytes": 6613,
+      "sha256": "aaf9497b6f409fe7941d4a8e811578c3a180f32ffc20d1ffeb0b5eb120d7974b",
+      "git_blob": "7eef845c2cd6fb3cc03a2cb28a9a83342f820b96"
+    },
+    {
+      "path": "evidence/verification_write_flags.csv",
+      "bytes": 1233,
+      "sha256": "80122c2190fc4176a03be834576b73dd5d6c3da3a9d61655744c1f8f25bf96e5",
+      "git_blob": "23036c6833072f04e3ad63e2263a9a215b46d0ca"
+    },
+    {
+      "path": "old/publish_documentation.py",
+      "bytes": 2145,
+      "sha256": "8dd7abe4d1cb12329bedf11306ac9ffcf1b3bbeaaea60c071eb1a7ee48bfe2a8",
+      "git_blob": "9708c16bede6b8351ebcf3d44dfe7ed47947c866"
+    },
+    {
+      "path": "old/revision_reports/DM3068_acquisition_filters_v14.md",
+      "bytes": 10885,
+      "sha256": "c68a21920e4efb59a7f47b05639523259d7bf14233eab50f9bf62f404f95d1e3",
+      "git_blob": "4e2d969ff320e3786f846df3034e26284a705f5a"
+    },
+    {
+      "path": "old/revision_reports/DM3068_filter_selection_v15.md",
+      "bytes": 8596,
+      "sha256": "554155fa556129d2dbb1926c45eb89946df428f6cc499fca7a13a694bc0f38a5",
+      "git_blob": "96e0d75d4a41085e3340bd54d12a4ba873e02e81"
+    },
+    {
+      "path": "old/revision_reports/DM3068_firmware_subsystems_v12.md",
+      "bytes": 36668,
+      "sha256": "b9e26fe7138623873e1cd036087c51920d7d96b2c1680cc24ac5e89e545bba43",
+      "git_blob": "37061e1286cb55b4a8b6b788b1d65123235d5b52"
+    },
+    {
+      "path": "old/revision_reports/DM3068_math_acquisition_v13.md",
+      "bytes": 14080,
+      "sha256": "e4ba460e81b121e2201e6b38260f5366c414aa4cfcd53f693c5fd5b693e1e4a1",
+      "git_blob": "6796cea3f01c99106257cf7b27b4c71e2fec8373"
+    },
+    {
+      "path": "old/revision_reports/DM3068_technical_reference.md",
+      "bytes": 28864,
+      "sha256": "90ab13650a657e55675564990371a569fab345511821a00b882fc06fa8715f57",
+      "git_blob": "6295d3bf69a204a7c8236c0d5eda87ee18b976f9"
+    },
+    {
+      "path": "old/revision_reports/DM3068_timing_protocol_v15.md",
+      "bytes": 6801,
+      "sha256": "66f9a2981c89eb61c4b2b606de19a943e0222972dab6f7a1f8fd489b5492588f",
+      "git_blob": "22fdc207abc05ed24a208d60b38600251d775bab"
+    },
+    {
+      "path": "old/revision_reports/README_v15.md",
+      "bytes": 8956,
+      "sha256": "72e69c8172e0e577a007806b1646b21ec2d42ed94030de49662b7ea28f58bd78",
+      "git_blob": "edefec3b0cbc1ab37c66e33966caa4b328ede5e2"
+    },
+    {
+      "path": "old/revision_reports/analysis_2026-12-17_initial_superseded.md",
+      "bytes": 9302,
+      "sha256": "37c1451eedc6de3c89945c5596a3a4b64f4d989195c98e589c78f28bd199a01a",
+      "git_blob": "5ac813cfd831dead722915aace9ce0c5c8fcf056"
+    },
+    {
+      "path": "old/revision_reports/blackfin_disassembly_and_calibration_v11.md",
+      "bytes": 11162,
+      "sha256": "5421453e4b156cb53bc5c462f52c5fc91f5c5a148bfebce7631693f3a5aa2f33",
+      "git_blob": "e97bd59692293b93c586cc4f770ad00a4f433fed"
+    },
+    {
+      "path": "old/revision_reports/calibration_dispatch_and_storage.md",
+      "bytes": 13196,
+      "sha256": "1853beb63b678e8ba4ff15f83873266e21df1a950c9ef4136fb8724b1dd57a09",
+      "git_blob": "ddb9a28de598be07fd4bccb514b2312ad57a5527"
+    },
+    {
+      "path": "old/revision_reports/calibration_storage_and_readback.md",
+      "bytes": 11609,
+      "sha256": "53f9c4fcc914e45d1a9450460a76a3f333ae2ec495f75661d554562b131497dc",
+      "git_blob": "1625a17e5a4f020a9f79a42bcce2488723a114ea"
+    },
+    {
+      "path": "old/revision_reports/diagnostics_memory_and_hardware.md",
+      "bytes": 17619,
+      "sha256": "a9d82a7f829e67e557ed0034fcbd777b62aefa564a3be3ddfb86841ca548edcc",
+      "git_blob": "aded6b7919467c8cb2cdc76316bd674bff5c8ce2"
+    },
+    {
+      "path": "old/revision_reports/firmware_analysis.md",
+      "bytes": 15179,
+      "sha256": "f04e9410945523d04863657dab4c2873a6745973f0d2ffc205d101a15f720358",
+      "git_blob": "178ec96ca1d2f29bbd5260950749e49cefb93c03"
+    },
+    {
+      "path": "old/revision_reports/output_defaults_and_scpi_inventory.md",
+      "bytes": 10095,
+      "sha256": "ab124eedc50e87c91a795c6ebe8ce5772125c20649a4abc220d3374a5021cc70",
+      "git_blob": "3856b54472ce00dec3e2d5a24d9171eb822203a7"
+    },
+    {
+      "path": "old/revision_reports/publishing.md",
+      "bytes": 1703,
+      "sha256": "0255a37942feed5f22e1787296877bfe07f4d6b8816719c942281fc83ecd7fdd",
+      "git_blob": "ac34f5b32289b20b859cade20a5dbfc2c84fbdf5"
+    },
+    {
+      "path": "old/revision_reports/scpi_dispatch.md",
+      "bytes": 12231,
+      "sha256": "6550ab584365d081ef300bfb20e0be09963b0f16a7faadb99496d3a6d633c38a",
+      "git_blob": "bdf54d15f06332419e3ed24a381ea40707aeafe5"
+    },
+    {
+      "path": "old/revision_reports/step940_memory_readback.md",
+      "bytes": 8141,
+      "sha256": "68a623771ab3e4c0fd06accfc4459ae8c20e510924428e3a261be09a233821e7",
+      "git_blob": "25a66482460ab0fe62a9889f2c780af37e50c0fc"
+    },
+    {
+      "path": "old/revision_reports/whole_firmware_inventory.md",
+      "bytes": 10868,
+      "sha256": "0de0faca4a4fe21ecc4392f6ec4a097809075e72506d92c5a266880467f9ef65",
+      "git_blob": "ea26dcc9c24d24b42489cd1b4c61e643ccf06a5a"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 29,
+      "sha256": "5fcce77e55f985c6aeb435036578433aeee2b613bd1fc86ffd4ca68bba4e9a7b",
+      "git_blob": "779f411855292cba2f7f9d863261fce576b28ce1"
+    },
+    {
+      "path": "tests/test_assemble_u8_readback.py",
+      "bytes": 1102,
+      "sha256": "88be53fc0d6b1e0689480c331c5b8a0d070d9de55cf5821ac2c636708e44bc43",
+      "git_blob": "79ae6bd2af94488d1aa5a1999c98fee9384ccaef"
+    },
+    {
+      "path": "tools/analyze_acquisition_v14.py",
+      "bytes": 4968,
+      "sha256": "5526fe28577377e9f292f3998f5edbfd864c17eee91dd414202738e51fea4cbe",
+      "git_blob": "fa7cbc0ef1349f3f9fb760d318cb2b64c49e525f"
+    },
+    {
+      "path": "tools/analyze_diagnostics_v8.py",
+      "bytes": 9060,
+      "sha256": "b9e19ed166abe698876ed3ae9b3b620193f31a3205aa829c22a265b2cd5e8394",
+      "git_blob": "8cec67b74ee6b9031bce8abde37c939dec968628"
+    },
+    {
+      "path": "tools/analyze_disassembly_v11.py",
+      "bytes": 5765,
+      "sha256": "d03444f04781d627be78198d23298c8a34c0fdea6827b6dc6d6f123e06282e74",
+      "git_blob": "0662fda49c76bd1ea73ac4f9ba6ad004c3599f8c"
+    },
+    {
+      "path": "tools/analyze_filter_selection_v15.py",
+      "bytes": 6283,
+      "sha256": "1f5e68e4b0d2e09696cb17dc9abe7ebf436e34e9866299e989e01b9f1c1435d3",
+      "git_blob": "dcc071731460b484502f9853240a538e4dbdeede"
+    },
+    {
+      "path": "tools/analyze_math_acquisition_v13.py",
+      "bytes": 4708,
+      "sha256": "2b340f2d442bdb530354e12c81ffa926cdaeaa2754aead004396b4f2a7078cad",
+      "git_blob": "41bafb0cbf44f48a03f484c8d2c2405ddb9f5642"
+    },
+    {
+      "path": "tools/analyze_measurement_control_v17.py",
+      "bytes": 3717,
+      "sha256": "8f04474a063f72c96d62b1753b8a8ecb62545901cec6a9a0e5fa25a6a4b85017",
+      "git_blob": "f0266342cb7acd05111026fa4ab5fdcc520005f6"
+    },
+    {
+      "path": "tools/analyze_output_and_defaults.py",
+      "bytes": 4364,
+      "sha256": "d6dccfe5f4ed7110753b05fd549f00807ca4919d27f4d89bd920ebcabda86bb4",
+      "git_blob": "7903a3619b881143e53d4a5d7f75b62b6546edf9"
+    },
+    {
+      "path": "tools/analyze_step940_v9.py",
+      "bytes": 6375,
+      "sha256": "283cfa0f1fbce47110cc4ebedcc91ab006e28fa5d538849d2ec90e0b6ad388fb",
+      "git_blob": "55134c7e852e8ee535abb4fd8f66b1f99bb949d6"
+    },
+    {
+      "path": "tools/analyze_subsystems_v12.py",
+      "bytes": 8388,
+      "sha256": "15e7db95a704eec9b54db79f1578d35035a0ca4ff441e1321bd84c5104baef76",
+      "git_blob": "3e4b8b86e052da69bad26a288287b60c34a2eb52"
+    },
+    {
+      "path": "tools/analyze_timing_v15.py",
+      "bytes": 3796,
+      "sha256": "aa0ace62e5a264467d45f8094aa698036049250ed556939e0d5e41fc9aaa847b",
+      "git_blob": "627706b0f725ba8f04a4b475b7844a8aa5d96d3e"
+    },
+    {
+      "path": "tools/assemble_u8_readback.py",
+      "bytes": 1897,
+      "sha256": "4751be7e0aad197665f003053d43fa0483b5d8e58074ec85a387d6eb14fccf7f",
+      "git_blob": "6ad43498bb560fa58879fa816bbea7298fe36ff8"
+    },
+    {
+      "path": "tools/biff8_inspect.py",
+      "bytes": 3084,
+      "sha256": "2adf1de1a307e1b64d583e09047014f18ce83bc69e7feb2ae73f7335bbf2d46c",
+      "git_blob": "b86fb05edb5e2a336731d5fc6de43ceef154c312"
+    },
+    {
+      "path": "tools/build_blackfin_objdump.sh",
+      "bytes": 672,
+      "sha256": "43d0f8858cdb23331bb5d677525157cf64a1fd37fb4a3d6be72d1abefeb71335",
+      "git_blob": "1b9ab0d4da709d513da12591e417a8e4792779c2"
+    },
+    {
+      "path": "tools/classify_scpi.py",
+      "bytes": 2653,
+      "sha256": "27589ff8d465e9af9fa07071d24d063a1033c6ee2498320cd9b2a2636ee47c61",
+      "git_blob": "e10eae0a29dab84b3af8c05fed03ac2836975327"
+    },
+    {
+      "path": "tools/disassemble_il.py",
+      "bytes": 4598,
+      "sha256": "7f313f87813374856099b390f29a2ae84125f81342699739339b1b9499beef9f",
+      "git_blob": "48ab7aca479b85387172f8f8b266feb1b113d950"
+    },
+    {
+      "path": "tools/export_boot_v12.py",
+      "bytes": 2474,
+      "sha256": "e49ff2c8d8331ca4bb50714c4d7cbebfea3854c06d4a74d468bc5450cab4738e",
+      "git_blob": "8bb4a8f153e13ff518af66eb28a93d945d852595"
+    },
+    {
+      "path": "tools/extract_calibration.py",
+      "bytes": 2680,
+      "sha256": "123b1530ecd3a446d59c02c3730edb059d51aadb1eeabaa2c184fecb19d20cd9",
+      "git_blob": "af2013c406c60141cb5a3748f9b6950203a533f1"
+    },
+    {
+      "path": "tools/extract_scpi_tree.py",
+      "bytes": 6600,
+      "sha256": "cd3eb4e43d26e3e2b266075c1d77110abd18b6db4e94cb05bf324cea54718a0d",
+      "git_blob": "3bee20b20e21a147125c4cc01cf76f7fc7ce9a69"
+    },
+    {
+      "path": "tools/focused_subsystems_v12.py",
+      "bytes": 5337,
+      "sha256": "087e09ed6f398def8be67d247f576974c7faf75db67a48120ac9c9b620d296fa",
+      "git_blob": "39bb99ee14b06c221c83dbd455cadc1d9fa46acb"
+    },
+    {
+      "path": "tools/index_dm3068.py",
+      "bytes": 2565,
+      "sha256": "3e35d868b49b53f402e63386c8960d656dc254b98b258217333220563d6db504",
+      "git_blob": "0e54757be92c9038d11fafa68a7ac9ca94361494"
+    },
+    {
+      "path": "tools/inspect_calibration_dump.py",
+      "bytes": 2163,
+      "sha256": "4e1e247ca722328e925d25808398d6fa0b68906d03f0844a3ff4ba3cca6a34c4",
+      "git_blob": "e453c6e10f2fa364f0b8815b8825fff6c6921730"
+    },
+    {
+      "path": "tools/inspect_dotnet.py",
+      "bytes": 2811,
+      "sha256": "15022429337480141baf88c51fe9cc94a9a10c82480e2601f05926ae4aeac05b",
+      "git_blob": "f7ff6fa1b9dc4db76d504bad80a1e839b5a1f9a9"
+    },
+    {
+      "path": "tools/inspect_firmware.py",
+      "bytes": 4847,
+      "sha256": "ef5b201db189935ab59c8c4c66382bc06af047bb114770aea1717fc69fbadea6",
+      "git_blob": "5cec8da6d2e1d4ef06181700d1caf3a64b1c414f"
+    },
+    {
+      "path": "tools/inspect_storage_candidates.py",
+      "bytes": 1668,
+      "sha256": "6e91d68fb77305d6abd63dad82f24c57a242f40ab902180f88f661bcf51b5393",
+      "git_blob": "abe86fa9c71e253d76082880e25dcc8c6c4e4c04"
+    },
+    {
+      "path": "tools/inventory_firmware_v10.py",
+      "bytes": 6854,
+      "sha256": "33baf89b7130a4adffa7adf869688363d0f7c607ce5a15da42534ace6b73d204",
+      "git_blob": "0351fb0afbd0a541d00d3d77415d81cdc248c0a1"
+    },
+    {
+      "path": "tools/map_calibration_dispatch.py",
+      "bytes": 5159,
+      "sha256": "bf36be47d9026afb3b8cfc5c88616d21d6ea64f2ad6ef9920b339a800a53d3b4",
+      "git_blob": "89ea3d26068f8dba2dbf4448f7ed467c157eaa69"
+    },
+    {
+      "path": "tools/map_calibration_readback.py",
+      "bytes": 7694,
+      "sha256": "637bdd265d18887ddd255616a51bba2f4fe63d670efb210337d6ccd59597424a",
+      "git_blob": "8f62c2d4e6af687d7d742c6022ba1aa9fc3e7e93"
+    },
+    {
+      "path": "tools/map_flash_and_libraries_v10.py",
+      "bytes": 3255,
+      "sha256": "5546335af5208db767af36ba55f5682ee7b123a3fe3c32d0d22bb898ef1c797f",
+      "git_blob": "90757380124c447cb5e74fe9386b842d79dd8c7f"
+    },
+    {
+      "path": "tools/publish_archive_v15.py",
+      "bytes": 2116,
+      "sha256": "0bb311f082dc18de025aa7d10f9de1c0ca054022269e1639390e3c93a4176a31",
+      "git_blob": "9e612976046c0991fcbd66b887481faa389b1b4c"
+    },
+    {
+      "path": "tools/recover_u_scpi_v12.py",
+      "bytes": 2616,
+      "sha256": "edaddebd682c93543398b10aba4ad824399ce10f207efc6fcff1eb91036479e8",
+      "git_blob": "bdbe7ff91aa51edf4019ae4beb8a150813ac8bc0"
+    },
+    {
+      "path": "tools/trace_calibration_calls.py",
+      "bytes": 2615,
+      "sha256": "1ea8f2a6870fc18fd5ad1390f7f2fc340243e69e029bbe039517267907b54fc1",
+      "git_blob": "eaa6501f92bdc60e5e7a274a100900da5d6e1047"
+    },
+    {
+      "path": "tools/unpack_evidence.py",
+      "bytes": 1398,
+      "sha256": "62200997ddc440cd6e931a2b6a63255001434ee685f7483f80e5fc3046c57d09",
+      "git_blob": "4bcae8415c87a33048e3a88f2916c6817e0cf74e"
+    }
+  ]
+}

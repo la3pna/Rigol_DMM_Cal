@@ -1,0 +1,8 @@
+name,address,bytes,value
+target,0x2e8840,39d6c56d34000040,2.0001
+minimum_initial,0x187d54,0000000000000040,2.0
+best_index_initial,0x187d5c,ff,255
+alternate_minimum_initial,0x187d60,0000000000000040,2.0
+alternate_index_initial,0x187d68,ff,255
+sign48_mask,0x2e5b98,0000000000800000,140737488355328
+sign48_extend,0x2e5ba0,000000000000ffff,18446462598732840960

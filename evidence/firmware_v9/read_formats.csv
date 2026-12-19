@@ -1,0 +1,17 @@
+version,selector,width_bytes,format_site,format_string,note
+01.01.00.01.10.00.00,1,1,0x9e824,"Addr:0x%08X,U8:%d",format precision and transport not validated
+01.01.00.01.10.00.00,2,2,0x9e83e,"Addr:0x%08X,U16:%d",format precision and transport not validated
+01.01.00.01.10.00.00,41,4,0x9e85a,"Addr:0x%08X,U32:%d",format precision and transport not validated
+01.01.00.01.10.00.00,42,4,0x9e876,"Addr:0x%08X,S32:%d",format precision and transport not validated
+01.01.00.01.10.00.00,43,4,0x9e8a0,"Addr:0x%08X,f32:%f",format precision and transport not validated
+01.01.00.01.10.00.00,81,8,0x9e8c2,"Addr:0x%08X,U64:%ld",format precision and transport not validated
+01.01.00.01.10.00.00,82,8,0x9e8e4,"Addr:0x%08X,S64:%ld",format precision and transport not validated
+01.01.00.01.10.00.00,83,8,0x9e906,"Addr:0x%08X,f64:%lf",format precision and transport not validated
+01.01.00.01.11.00.00,1,1,0x9feac,"Addr:0x%08X,U8:%d",format precision and transport not validated
+01.01.00.01.11.00.00,2,2,0x9fec6,"Addr:0x%08X,U16:%d",format precision and transport not validated
+01.01.00.01.11.00.00,41,4,0x9fee2,"Addr:0x%08X,U32:%d",format precision and transport not validated
+01.01.00.01.11.00.00,42,4,0x9fefe,"Addr:0x%08X,S32:%d",format precision and transport not validated
+01.01.00.01.11.00.00,43,4,0x9ff2e,"Addr:0x%08X,f32:%f",format precision and transport not validated
+01.01.00.01.11.00.00,81,8,0x9ff50,"Addr:0x%08X,U64:%ld",format precision and transport not validated
+01.01.00.01.11.00.00,82,8,0x9ff72,"Addr:0x%08X,S64:%ld",format precision and transport not validated
+01.01.00.01.11.00.00,83,8,0x9ff94,"Addr:0x%08X,f64:%lf",format precision and transport not validated

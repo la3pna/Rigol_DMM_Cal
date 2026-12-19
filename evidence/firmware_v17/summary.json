@@ -1,0 +1,12 @@
+{
+  "version": "01.01.00.01.11.00.00",
+  "firmware_sha256": "5df8209689e27181ff256dc4ffcfab31596c3ebd8539925df610d1526893476a",
+  "listing_sha256": "f849b6caf5b70188fed76ae6f2dfbb60249a395e44d8b00867d9eac041b0ac21",
+  "verified_byte_records": 433559,
+  "call_sites": 163,
+  "link_groups": 44,
+  "family_literal_candidates": 35,
+  "autozero_table_rows": 28,
+  "focus_records": 4965,
+  "limitations": "Static firmware analysis. No wire capture, physical ADC identification, measured sampling frequency, or hardware tests."
+}

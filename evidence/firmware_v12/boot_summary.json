@@ -1,0 +1,32 @@
+[
+  {
+    "version": "01.01.00.01.10.00.00",
+    "firmware_sha256": "c4e553511d4b687b3b738c0459ddf8f050d4a9a6f13bb97713331d83fba27d2c",
+    "listing_sha256": "cd4d14a854073ebeae377fac9cddb6bdb35d200844ed77b6b4bbb61549f9e87f",
+    "verified_bytes": 109982,
+    "decoded_records": 44680,
+    "direct_calls": 1320,
+    "immediate_calls": 10,
+    "unresolved_indirect": 23
+  },
+  {
+    "version": "01.01.00.01.11.00.00",
+    "firmware_sha256": "5df8209689e27181ff256dc4ffcfab31596c3ebd8539925df610d1526893476a",
+    "listing_sha256": "d0d638ab6eadca0260b5a261601b10dda277aa9184dadcd45aadc1d37eb34b2c",
+    "verified_bytes": 109982,
+    "decoded_records": 44680,
+    "direct_calls": 1320,
+    "immediate_calls": 10,
+    "unresolved_indirect": 23
+  },
+  {
+    "version": "01.01.00.04.24.29.00",
+    "firmware_sha256": "be3322fdad9355a992d9242772df5b928c8f3468a98938739303eddb18b3d06d",
+    "listing_sha256": "13fa925318e02b62162ad4196c2d2fe3046cfa1d52017a58af0861a3b6cbdd20",
+    "verified_bytes": 109982,
+    "decoded_records": 44680,
+    "direct_calls": 1320,
+    "immediate_calls": 10,
+    "unresolved_indirect": 23
+  }
+]

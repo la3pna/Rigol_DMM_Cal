@@ -1,0 +1,40 @@
+  CC       arlex.o
+  CC       ar.o
+  CC       not-ranlib.o
+  CC       arsup.o
+  CC       rename.o
+  CC       binemul.o
+  CC       emul_vanilla.o
+  CC       strings.o
+  CC       is-ranlib.o
+  CC       objcopy.o
+  CC       not-strip.o
+  CC       wrstabs.o
+  CC       addr2line.o
+  CC       readelf.o
+  CC       unwind-ia64.o
+  CC       elfedit.o
+  CC       nm.o
+  CC       is-strip.o
+  CC       cxxfilt.o
+  CC       bfdtest1.o
+  CC       bfdtest2.o
+  CCLD     size
+  CCLD     objdump
+  CCLD     ar
+  CCLD     strings
+  CCLD     ranlib
+  CCLD     addr2line
+  CCLD     elfedit
+  CCLD     nm-new
+  CCLD     cxxfilt
+  CCLD     bfdtest1
+  CCLD     bfdtest2
+  CC       testsuite/gentestdlls.o
+  CCLD     testsuite/gentestdlls
+  CCLD     strip-new
+  CCLD     objcopy
+  CCLD     readelf
+make[3]: Leaving directory '/tmp/bfin-build/binutils'
+make[2]: Leaving directory '/tmp/bfin-build/binutils'
+make[1]: Leaving directory '/tmp/bfin-build/binutils'

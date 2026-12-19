@@ -1,0 +1,41 @@
+version,offset_in_page,width_candidate,label,text,raw_hex,status
+01.01.00.01.10.00.00,0x00000000,16,model_or_raw_id,DM3068,444d3330363800000000000000000000,image observation; physical contents and semantic meaning unverified
+01.01.00.01.10.00.00,0x00000010,16,serial_like_template,[serial-like text omitted],,image observation; physical contents and semantic meaning unverified
+01.01.00.01.10.00.00,0x00000020,21,firmware_version,01.01.00.01.10.00.00,30312e30312e30302e30312e31302e30302e303000,image observation; physical contents and semantic meaning unverified
+01.01.00.01.10.00.00,0x00000035,16,unknown_string_1,NONE,4e4f4e45000000000000000000000000,image observation; physical contents and semantic meaning unverified
+01.01.00.01.10.00.00,0x00000045,16,unknown_string_2,NONE,4e4f4e45000000000000000000000000,image observation; physical contents and semantic meaning unverified
+01.01.00.01.10.00.00,0x00000055,32,date_and_calibration_like_metadata,"28/03/2013,10:08:08,0,23",32382f30332f323031332c31303a30383a30382c302c32330000000000000000,image observation; physical contents and semantic meaning unverified
+01.01.00.01.10.00.00,0x00000075,10,calibration_marker,DMCAL,444d43414c0000000000,image observation; physical contents and semantic meaning unverified
+01.01.00.01.10.00.00,0x0000007f,10,vendor_marker,RIGOL,5249474f4c0000000000,image observation; physical contents and semantic meaning unverified
+01.01.00.01.10.00.00,0x00000089,16,unknown_binary_metadata,,000102030405000000000000000000ff,image observation; physical contents and semantic meaning unverified
+01.01.00.01.10.00.00,0x00000099,32,vendor_name_candidate,Rigol Technologies,5269676f6c20546563686e6f6c6f676965730000000000000000000000000000,image observation; physical contents and semantic meaning unverified
+01.01.00.01.11.00.00,0x00000000,16,model_or_raw_id,DM3068,444d3330363800000000000000000000,image observation; physical contents and semantic meaning unverified
+01.01.00.01.11.00.00,0x00000010,16,serial_like_template,[serial-like text omitted],,image observation; physical contents and semantic meaning unverified
+01.01.00.01.11.00.00,0x00000020,21,firmware_version,01.01.00.01.11.00.00,30312e30312e30302e30312e31312e30302e303000,image observation; physical contents and semantic meaning unverified
+01.01.00.01.11.00.00,0x00000035,16,unknown_string_1,NONE,4e4f4e45000000000000000000000000,image observation; physical contents and semantic meaning unverified
+01.01.00.01.11.00.00,0x00000045,16,unknown_string_2,NONE,4e4f4e45000000000000000000000000,image observation; physical contents and semantic meaning unverified
+01.01.00.01.11.00.00,0x00000055,32,date_and_calibration_like_metadata,"28/03/2013,10:08:08,0,23",32382f30332f323031332c31303a30383a30382c302c32330000000000000000,image observation; physical contents and semantic meaning unverified
+01.01.00.01.11.00.00,0x00000075,10,calibration_marker,DMCAL,444d43414c0000000000,image observation; physical contents and semantic meaning unverified
+01.01.00.01.11.00.00,0x0000007f,10,vendor_marker,RIGOL,5249474f4c0000000000,image observation; physical contents and semantic meaning unverified
+01.01.00.01.11.00.00,0x00000089,16,unknown_binary_metadata,,0001de030405000000000000000000ff,image observation; physical contents and semantic meaning unverified
+01.01.00.01.11.00.00,0x00000099,32,vendor_name_candidate,Rigol Technologies,5269676f6c20546563686e6f6c6f676965730000000000000000000000000000,image observation; physical contents and semantic meaning unverified
+01.01.00.04.24.29.00,0x00000000,16,model_or_raw_id,DM3068,444d3330363800000000000000000000,image observation; physical contents and semantic meaning unverified
+01.01.00.04.24.29.00,0x00000010,16,serial_like_template,[serial-like text omitted],,image observation; physical contents and semantic meaning unverified
+01.01.00.04.24.29.00,0x00000020,21,firmware_version,01.01.00.04.24.29.00,30312e30312e30302e30342e32342e32392e303000,image observation; physical contents and semantic meaning unverified
+01.01.00.04.24.29.00,0x00000035,16,unknown_string_1,NONE,4e4f4e45000000000000000000000000,image observation; physical contents and semantic meaning unverified
+01.01.00.04.24.29.00,0x00000045,16,unknown_string_2,NONE,4e4f4e45000000000000000000000000,image observation; physical contents and semantic meaning unverified
+01.01.00.04.24.29.00,0x00000055,32,date_and_calibration_like_metadata,"28/03/2013,10:08:08,0,23",32382f30332f323031332c31303a30383a30382c302c32330000000000000000,image observation; physical contents and semantic meaning unverified
+01.01.00.04.24.29.00,0x00000075,10,calibration_marker,DMCAL,444d43414c0000000000,image observation; physical contents and semantic meaning unverified
+01.01.00.04.24.29.00,0x0000007f,10,vendor_marker,RIGOL,5249474f4c0000000000,image observation; physical contents and semantic meaning unverified
+01.01.00.04.24.29.00,0x00000089,16,unknown_binary_metadata,,00019a030405000000000000000000ff,image observation; physical contents and semantic meaning unverified
+01.01.00.04.24.29.00,0x00000099,32,vendor_name_candidate,Rigol Technologies,5269676f6c20546563686e6f6c6f676965730000000000000000000000000000,image observation; physical contents and semantic meaning unverified
+01.01.00.02.03.01.00,0x00000000,16,model_or_raw_id,,7c7e7c877b7d7b7a7b7f7b8200000000,image observation; physical contents and semantic meaning unverified
+01.01.00.02.03.01.00,0x00000010,16,serial_like_template,[serial-like text omitted],,image observation; physical contents and semantic meaning unverified
+01.01.00.02.03.01.00,0x00000020,21,firmware_version,01.01.00.02.03.01.00,30312e30312e30302e30322e30332e30312e303000,image observation; physical contents and semantic meaning unverified
+01.01.00.02.03.01.00,0x00000035,16,unknown_string_1,NONE,4e4f4e45000000000000000000000000,image observation; physical contents and semantic meaning unverified
+01.01.00.02.03.01.00,0x00000045,16,unknown_string_2,NONE,4e4f4e45000000000000000000000000,image observation; physical contents and semantic meaning unverified
+01.01.00.02.03.01.00,0x00000055,32,date_and_calibration_like_metadata,2008-08-08 10:08:08 0 23,323030382d30382d30382031303a30383a303820302032330000000000000000,image observation; physical contents and semantic meaning unverified
+01.01.00.02.03.01.00,0x00000075,10,calibration_marker,DMCAL,444d43414c0000000000,image observation; physical contents and semantic meaning unverified
+01.01.00.02.03.01.00,0x0000007f,10,vendor_marker,RIGOL,5249474f4c0000000000,image observation; physical contents and semantic meaning unverified
+01.01.00.02.03.01.00,0x00000089,16,unknown_binary_metadata,,a42244969019000000000000000000ff,image observation; physical contents and semantic meaning unverified
+01.01.00.02.03.01.00,0x00000099,32,vendor_name_candidate,,ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff,image observation; physical contents and semantic meaning unverified

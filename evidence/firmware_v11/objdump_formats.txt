@@ -1,0 +1,39 @@
+BFD header file version (GNU Binutils) 2.44
+elf32-bfin
+ (header little endian, data little endian)
+  bfin
+elf32-bfinfdpic
+ (header little endian, data little endian)
+  bfin
+elf32-little
+ (header little endian, data little endian)
+  bfin
+elf32-big
+ (header big endian, data big endian)
+  bfin
+srec
+ (header endianness unknown, data endianness unknown)
+  bfin
+symbolsrec
+ (header endianness unknown, data endianness unknown)
+  bfin
+verilog
+ (header endianness unknown, data endianness unknown)
+  bfin
+tekhex
+ (header endianness unknown, data endianness unknown)
+  bfin
+binary
+ (header endianness unknown, data endianness unknown)
+  bfin
+ihex
+ (header endianness unknown, data endianness unknown)
+  bfin
+plugin
+ (header little endian, data little endian)
+
+         elf32-bfin elf32-bfinfdpic elf32-little elf32-big srec symbolsrec 
+    bfin elf32-bfin elf32-bfinfdpic elf32-little elf32-big srec symbolsrec
+
+         verilog tekhex binary ihex plugin 
+    bfin verilog tekhex binary ihex ------

@@ -1,0 +1,8 @@
+name,address,raw,value
+best_error_initial,0x187d54,0000000000000040,2.0
+above_error_initial,0x187d60,0000000000000040,2.0
+zero,0x2e87f8,0000000000000000,0.0
+average_divisor,0x2e8830,0000000000409f40,2000.0
+comparison_target,0x2e8840,39d6c56d34000040,2.0001
+best_index_initial,0x187d5c,ff,255
+above_index_initial,0x187d68,ff,255

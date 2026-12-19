@@ -1,0 +1,36 @@
+[
+  {
+    "version": "01.01.00.01.10.00.00",
+    "sha256": "c4e553511d4b687b3b738c0459ddf8f050d4a9a6f13bb97713331d83fba27d2c",
+    "step940": "0x9e78a",
+    "branch_bytes": 424,
+    "conversion_helper": "0x9ae34",
+    "conversion_callee": "0xf2378",
+    "address_stack_offset": -48,
+    "selector_stack_offset": -16,
+    "address_error_branch": "0x9e922",
+    "local_trace_rows": 155,
+    "unclassified_trace_rows": 18,
+    "adjacent_candidate_accesses": 421,
+    "candidate_read_bytes": 1020,
+    "candidate_write_bytes": 16,
+    "candidate_union_bytes": 1020
+  },
+  {
+    "version": "01.01.00.01.11.00.00",
+    "sha256": "5df8209689e27181ff256dc4ffcfab31596c3ebd8539925df610d1526893476a",
+    "step940": "0x9fe12",
+    "branch_bytes": 430,
+    "conversion_helper": "0x9c450",
+    "conversion_callee": "0xf3fe0",
+    "address_stack_offset": -48,
+    "selector_stack_offset": -16,
+    "address_error_branch": "0x9ffb0",
+    "local_trace_rows": 156,
+    "unclassified_trace_rows": 19,
+    "adjacent_candidate_accesses": 421,
+    "candidate_read_bytes": 1020,
+    "candidate_write_bytes": 16,
+    "candidate_union_bytes": 1020
+  }
+]

@@ -1,10 +1,8 @@
-local_archive/
-decoded/
-*.cas
-*.vpf
-*.ldr
-*.xls
-*.exe
-*.dll
-*.pdb
 __pycache__/
+*.pyc
+*.ldr
+*.elf
+*.bin
+application_disassembly.txt
+boot_disassembly.txt
+private_inputs/

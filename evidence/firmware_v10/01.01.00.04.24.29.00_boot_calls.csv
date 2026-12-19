@@ -1,0 +1,2 @@
+version,stage,site,target,mapped_target,link_target,preceding_link_candidate
+01.01.00.04.24.29.00,boot,0xffa0825e,0xffa08278,True,False,0xffa08164

@@ -1,40 +1,17 @@
-# Rigol DMM calibration research — revision 8
+# Rigol DM3068 technical reference and firmware research
 
-- [V8 diagnostics, memory read candidate and hardware](docs/diagnostics_memory_and_hardware.md) — STEP 940 typed address/value formats, diagnostic inventory, 128 bytes of initializer writes, 28 self-test codes, Spartan-3E XC3S100E identification and FDRI comparison.
-- `tools/analyze_diagnostics_v8.py` reproduces evidence for the two ordinary DM3068 builds and FPGA/resource comparison for the U variant. `tools/assemble_u8_readback.py` is offline only; five synthetic tests pass.
-- **No verified memory read command syntax, binary backup or restore exists.** Do not probe undocumented steps or cross-flash firmware.
+Revision 17 — 2026-12-19. Consolidated technical documentation, offline analysis tools, generated evidence and previous research reports. Main target: DM3068. Related variants: DM3068U, DM3058 and DM858 family.
 
-## Revision 7
+## Technical reference
 
-- [V7 output, defaults and SCPI inventory](docs/output_defaults_and_scpi_inventory.md): normalized output helper comparison, local initialization writes to five DCV linearity offsets, erased final 64 KiB in update images, deduplicated SCPI paths and version comparison.
-- `tools/analyze_output_and_defaults.py` and `tools/classify_scpi.py` reproduce the new evidence in `evidence/calibration_v7/`.
-- **STEP 1001 is not a validated factory restore.** No verified full backup or physical test exists. Do not send undocumented commands or erase/program flash to investigate.
+1. [Architecture, firmware and boot](docs/01_architecture_and_firmware.md)
+2. [Measurement control, FPGA link, DMA and autozero](docs/02_measurement_control_and_fpga.md)
+3. [Measurement algorithms, AC equalizer and RMS](docs/03_measurement_algorithms.md)
+4. [Calibration, coefficients and storage](docs/04_calibration_and_storage.md)
+5. [Math, user functions and diagnostics](docs/05_user_functions_and_diagnostics.md)
+6. [Communications and SCPI](docs/06_communications_and_scpi.md)
+7. [Reproduction, evidence and open questions](docs/07_reproduction_and_status.md)
 
-## Revision 6
+V17 establishes a DMA4 command transmit path separate from DMA3 receive, identifies SPORT1 initialization, control-word constructors and mode/range-dependent autozero tables. The exact ADC type, physical sample clock and most command-field semantics remain unresolved. Earlier V16 observations on tagged data and NPLC are integrated in chapter 02.
 
-- [V6 calibration storage and diagnostic readback](docs/calibration_storage_and_readback.md) — explicit 2112-byte flash-to-RAM copy and eight coefficient-reporting candidates (steps 950–957).
-- `tools/map_calibration_readback.py` reproduces 201 output fields per build from actual instruction sequences; `tools/inspect_calibration_dump.py` is a provisional offline viewer of independently obtained data.
-- `evidence/calibration_v6/` contains derived field locations, copy evidence, branch summaries, candidate references, hashes and coverage statistics.
-- **No verified instrument backup exists.** Reported text covers only 974 bytes; aliases and limited print precision preclude lossless restoration. No physical instrument has been tested. Do not send undocumented calibration or memory-test commands without verifying the whole path.
-
-## Revision 5 and earlier
-
-- [V5 calibration dispatcher and candidate NOR storage](docs/calibration_dispatch_and_storage.md) — 224 mapped IDs per ordinary firmware build, correction to STEP 1002, and storage call candidates.
-- `tools/map_calibration_dispatch.py` and `tools/inspect_storage_candidates.py` reproduce the new offline analysis.
-- `evidence/calibration_v5/` contains the new CSVs and SHA-256 manifest.
-
-V5 is partial instruction-level analysis, not a full Blackfin disassembly. Do not assume verified backup or restore.
-
-## Revision 4 and prior research
-
-- [DM3068 technical reference (host protocol, corrected SWALLOW mapping)](docs/DM3068_technical_reference.md)
-- [SCPI dictionary and dispatch analysis (new V4)](docs/scpi_dispatch.md)
-- `tools/extract_scpi_tree.py` and `tools/trace_calibration_calls.py`: offline dictionary, memory reconstruction and candidate call extraction.
-- `evidence/dispatch_v4/`: version-specific command trees, maps, vector associations and candidate direct calls.
-- [Firmware analysis (new Blackfin/LZMA and ARM/Android findings)](docs/firmware_analysis.md)
-- `evidence/firmware_v3/`: hashes, block maps, token locations, pointer candidates, DM800 tar/APK inventory and calibration symbols.
-- `tools/inspect_firmware.py`: reproducible offline analysis with standard-library Python.
-
-Revision 2 evidence and tools are preserved. The input firmware binaries and decoded manufacturer workbooks are not redistributed in this package. Keep the original archives privately. No physical instrument has been tested or adjusted, and no firmware has been executed. No verified coefficient backup or restore procedure exists yet.
-
-Revision 4 resolves the ordinary DM3068 SCPI hierarchy and candidate function pointers. `DATA?` belongs to DISPLAY, not calibration. The DM3068U tree is rejected by the strict traversal. No full firmware disassembly or coefficient readback has been completed.
+`old/revision_reports/` preserves previous reports, including superseded assumptions. `tools/` and `tests/` remain in their usual locations. `evidence/` contains machine-readable outputs and packed large files; use `tools/unpack_evidence.py` as needed. Original vendor firmware, vendor calibration workbooks and full manufacturer-derived listings are not newly published. Historical public files may remain in Git history. No physical instrument, calibration, firmware modification or restore has been validated.

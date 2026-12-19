@@ -1,0 +1,23 @@
+{
+  "base": "0x2fd61c",
+  "vector": "0x2ff92c",
+  "nodes": 561,
+  "terminal_records": 423,
+  "casefolded_unique_paths": 423,
+  "all_nodes_reached": true,
+  "invalid_edges": [
+    {
+      "source": 560,
+      "edge": "next",
+      "target": 561,
+      "parent": ":ANYSensor"
+    },
+    {
+      "source": 548,
+      "edge": "next",
+      "target": 562,
+      "parent": ""
+    }
+  ],
+  "qualification": "Partial tolerant traversal; original invalid links preserved; runtime parser termination not established."
+}
