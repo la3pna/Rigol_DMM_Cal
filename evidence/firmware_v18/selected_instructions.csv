@@ -1,0 +1,369 @@
+subject,address,instruction,bytes
+configuration_worker,0x1026a,CALL 0x0xf6ce;,ffe332fa
+configuration_worker,0x10280,CALL 0x0xf1aa;,ffe395f7
+configuration_worker,0x10286,P1.L = 0xbf94;,09e194bf
+configuration_worker,0x10290,P2.L = 0xbeb8;,0ae1b8be
+configuration_worker,0x102a2,P5.L = 0x7d52;,0de1527d
+configuration_worker,0x102bc,P5.L = 0x7d54;,0de1547d
+configuration_worker,0x102d4,P5.L = 0x7d52;,0de1527d
+configuration_worker,0x102e6,P0.L = 0x76e8;,08e1e876
+configuration_worker,0x102f8,P4.L = 0xc114;,0ce114c1
+configuration_worker,0x10308,P1.L = 0xfe48;,09e148fe
+configuration_worker,0x10310,CALL (P1);,6100
+configuration_worker,0x10316,P1.L = 0x7f30;,09e1307f
+configuration_worker,0x10324,P2.L = 0xbe58;,0ae158be
+configuration_worker,0x10338,P0.L = 0xbee4;,08e1e4be
+configuration_worker,0x1034e,CALL 0x0x7e8ce;,03e3c072
+configuration_worker,0x10356,CALL 0x0x7e8ce;,03e3bc72
+configuration_worker,0x1035c,P1.L = 0xc040;,09e140c0
+configuration_worker,0x10366,P2.L = 0xbeb8;,0ae1b8be
+configuration_worker,0x10378,P5.L = 0x7d52;,0de1527d
+configuration_worker,0x10390,P1.L = 0x7d54;,09e1547d
+configuration_worker,0x103aa,P5.L = 0x7d52;,0de1527d
+configuration_worker,0x103bc,P1.L = 0x76f0;,09e1f076
+configuration_worker,0x103ce,P0.L = 0xc114;,08e114c1
+configuration_worker,0x103de,P1.L = 0xfe48;,09e148fe
+configuration_worker,0x103e6,CALL (P1);,6100
+configuration_worker,0x103ec,P1.L = 0x7f30;,09e1307f
+configuration_worker,0x103fa,P2.L = 0xbe58;,0ae158be
+configuration_worker,0x10408,P0.L = 0x7fd4;,08e1d47f
+configuration_worker,0x10416,P4.L = 0xbeb8;,0ce1b8be
+configuration_worker,0x10420,P3.L = 0xc183;,0be183c1
+configuration_worker,0x10432,P3.L = 0xc040;,0be140c0
+configuration_worker,0x10440,P1.L = 0xc040;,09e140c0
+configuration_worker,0x1044a,P2.L = 0x7f30;,0ae1307f
+configuration_worker,0x10454,P1.L = 0xfeac;,09e1acfe
+configuration_worker,0x1045c,CALL (P1);,6100
+configuration_worker,0x10464,P1.L = 0x76f8;,09e1f876
+configuration_worker,0x10470,CALL 0x0xf5008;,07e3cc25
+configuration_worker,0x1047a,CALL 0x0x7e8ce;,03e32a72
+configuration_worker,0x10480,P1.L = 0x4cbe;,09e1be4c
+configuration_worker,0x10490,CALL 0x0x7e8ce;,03e31f72
+configuration_worker,0x104a2,P0.L = 0xbeb8;,08e1b8be
+configuration_worker,0x104c6,P4.L = 0xab48;,0ce148ab
+configuration_worker,0x104d8,CALL 0x0xf25c;,ffe3c2f6
+configuration_worker,0x104e2,CALL 0x0x8335e;,03e33e97
+configuration_worker,0x104e8,CALL 0x0x101ae;,ffe363fe
+configuration_worker,0x104ec,R0.L = 0xffff;,00e1ffff
+configuration_worker,0x104f4,CALL 0x0xf2d2;,ffe3eff6
+configuration_worker,0x104f8,R0.L = 0xffff;,00e1ffff
+configuration_worker,0x10500,CALL 0x0xf38e;,ffe347f7
+configuration_worker,0x10512,P0.L = 0xc040;,08e140c0
+configuration_worker,0x1051e,CALL 0x0xf25c;,ffe39ff6
+configuration_worker,0x10524,CALL 0x0x101ae;,ffe345fe
+configuration_worker,0x1052a,CALL 0x0xf2d2;,ffe3d4f6
+configuration_worker,0x10530,CALL 0x0xf38e;,ffe32ff7
+configuration_worker,0x10534,P1.L = 0xbe58;,09e158be
+configuration_worker,0x10542,P2.L = 0xbee4;,0ae1e4be
+configuration_worker,0x10554,P0.L = 0x7f30;,08e1307f
+configuration_worker,0x10568,P5.L = 0x7700;,0de10077
+configuration_worker,0x10592,P1.L = 0xc004;,09e104c0
+configuration_worker,0x1059e,CALL 0x0x82c9e;,03e38093
+configuration_worker,0x105aa,CALL 0x0xf318;,ffe3b7f6
+configuration_worker,0x105b6,CALL 0x0xf0cc;,ffe38bf5
+configuration_worker,0x105ba,CALL 0x0xf7a4;,ffe3f5f8
+configuration_worker,0x105ca,CALL 0x0xf6ce;,ffe382f8
+configuration_worker,0x105ce,CALL 0x0xf7a4;,ffe3ebf8
+configuration_worker,0x105d6,CALL 0x0xf7a4;,ffe3e7f8
+configuration_worker,0x105e0,CALL 0x0xf6ce;,ffe377f8
+configuration_worker,0x105e6,CALL 0x0xfbc8;,ffe3f1fa
+configuration_worker,0x105ea,P1.L = 0xbeb8;,09e1b8be
+configuration_worker,0x105fe,P2.L = 0xbf94;,0ae194bf
+configuration_worker,0x1060e,P0.L = 0x1210;,08e11012
+configuration_worker,0x1061a,P5.L = 0xc09c;,0de19cc0
+configuration_worker,0x1063a,P3.L = 0x770c;,0be10c77
+configuration_worker,0x1064c,CALL 0x0xf04a;,ffe3fff4
+configuration_worker,0x10650,P1.L = 0xc02a;,09e12ac0
+configuration_worker,0x1065e,R0.L = 0x4110;,00e11041
+configuration_worker,0x10666,P1.L = 0xe4dc;,09e1dce4
+configuration_worker,0x1066e,CALL (P1);,6100
+configuration_worker,0x10670,P1.L = 0x38;,09e13800
+configuration_worker,0x1067c,P2.L = 0x4ca4;,0ae1a44c
+configuration_worker,0x1068a,P0.L = 0x4ca8;,08e1a84c
+configuration_worker,0x10696,P5.L = 0xbfaa;,0de1aabf
+configuration_worker,0x106ac,CALL 0x0xf14c;,ffe350f5
+configuration_worker,0x106b0,P1.L = 0xbeb8;,09e1b8be
+configuration_worker,0x106c2,P0.L = 0x7d51;,08e1517d
+configuration_worker,0x106d2,P3.L = 0x7b3c;,0be13c7b
+configuration_worker,0x106ee,CALL 0x0xf04a;,ffe3aef4
+configuration_worker,0x106f4,R0.L = 0x4110;,00e11041
+configuration_worker,0x106fc,P1.L = 0xe4dc;,09e1dce4
+configuration_worker,0x10704,CALL (P1);,6100
+configuration_worker,0x10706,P1.L = 0x38;,09e13800
+configuration_worker,0x10712,P2.L = 0x4ca4;,0ae1a44c
+configuration_worker,0x10720,P0.L = 0x4ca8;,08e1a84c
+configuration_worker,0x10734,CALL 0x0xf14c;,ffe30cf5
+configuration_worker,0x1074a,CALL 0x0xf04a;,ffe380f4
+configuration_worker,0x10750,R0.L = 0x4110;,00e11041
+configuration_worker,0x10758,P1.L = 0xe4dc;,09e1dce4
+configuration_worker,0x10760,CALL (P1);,6100
+configuration_worker,0x10762,P1.L = 0x38;,09e13800
+configuration_worker,0x1076e,P2.L = 0x4ca4;,0ae1a44c
+configuration_worker,0x1077c,P0.L = 0x4ca8;,08e1a84c
+configuration_worker,0x1078c,CALL 0x0xf04a;,ffe35ff4
+configuration_worker,0x10796,CALL 0x0xef78;,ffe3f1f3
+configuration_worker,0x107a0,CALL 0x0xefbe;,ffe30ff4
+configuration_worker,0x107aa,CALL 0x0xf004;,ffe32df4
+configuration_worker,0x107b0,R0.L = 0x4110;,00e11041
+configuration_worker,0x107b8,P1.L = 0xe4dc;,09e1dce4
+configuration_worker,0x107c0,CALL (P1);,6100
+configuration_worker,0x107c2,P1.L = 0x38;,09e13800
+configuration_worker,0x107ce,P2.L = 0x4ca4;,0ae1a44c
+configuration_worker,0x107dc,P0.L = 0x4ca8;,08e1a84c
+configuration_worker,0x107ec,CALL 0x0xf04a;,ffe32ff4
+configuration_worker,0x107f0,P1.L = 0xbf94;,09e194bf
+configuration_worker,0x107fe,P2.L = 0x38;,0ae13800
+configuration_worker,0x10808,P1.L = 0xe63a;,09e13ae6
+configuration_worker,0x10810,CALL (P1);,6100
+configuration_worker,0x10814,P1.L = 0xbfaa;,09e1aabf
+configuration_worker,0x1082a,CALL 0x0xf14c;,ffe391f4
+configuration_worker,0x10838,CALL 0x0xf14c;,ffe38af4
+configuration_worker,0x10840,CALL 0x0xf04a;,ffe305f4
+configuration_worker,0x10846,R0.L = 0x4110;,00e11041
+configuration_worker,0x1084e,P1.L = 0xe4dc;,09e1dce4
+configuration_worker,0x10856,CALL (P1);,6100
+configuration_worker,0x10858,P1.L = 0x38;,09e13800
+configuration_worker,0x10864,P2.L = 0x4ca4;,0ae1a44c
+configuration_worker,0x10872,P0.L = 0x4ca8;,08e1a84c
+configuration_worker,0x108b4,CALL 0x0xf1aa;,ffe37bf4
+configuration_worker,0x108ba,CALL 0x0xf970;,ffe35bf8
+configuration_worker,0x108be,P1.L = 0xbe58;,09e158be
+configuration_worker,0x108cc,P2.L = 0xbee4;,0ae1e4be
+configuration_worker,0x108e0,CALL 0x0xf9b6;,ffe36bf8
+aperture_nplc,0x7eaf4,P1.L = 0x7d40;,09e1407d
+aperture_nplc,0x7eafe,P1.L = 0xfeac;,09e1acfe
+aperture_nplc,0x7eb06,CALL (P1);,6100
+aperture_nplc,0x7eb08,P0.L = 0xefa0;,08e1a0ef
+aperture_nplc,0x7eb28,CALL 0x0xf5008;,03e370b2
+aperture_nplc,0x7eb2e,P0.L = 0xefa0;,08e1a0ef
+aperture_nplc,0x7eb42,CALL 0x0xf5008;,03e363b2
+aperture_nplc,0x7eb48,P0.L = 0xefa0;,08e1a0ef
+aperture_nplc,0x7eb5c,CALL 0x0xf5008;,03e356b2
+aperture_nplc,0x7eb62,R0.L = 0x6000;,00e10060
+aperture_nplc,0x7eb6c,P1.L = 0xfef0;,09e1f0fe
+aperture_nplc,0x7eb74,CALL (P1);,6100
+aperture_nplc,0x7eb76,CALL 0x0xf5594;,03e30fb5
+aperture_nplc,0x7eb84,P0.L = 0x4f34;,08e1344f
+aperture_nplc,0x7eb90,P0.L = 0xefa0;,08e1a0ef
+aperture_nplc,0x7ebaa,P1.L = 0xfe48;,09e148fe
+aperture_nplc,0x7ebb2,CALL (P1);,6100
+aperture_nplc,0x7ebb6,P0.L = 0xf700;,08e100f7
+aperture_nplc,0x7ebce,P0.L = 0xefa0;,08e1a0ef
+aperture_nplc,0x7ebe8,P1.L = 0xfe48;,09e148fe
+aperture_nplc,0x7ebf0,CALL (P1);,6100
+aperture_nplc,0x7ebf4,P0.L = 0xf700;,08e100f7
+aperture_nplc,0x7ec0c,P0.L = 0xf700;,08e100f7
+aperture_nplc,0x7ec34,P1.L = 0x7d40;,09e1407d
+aperture_nplc,0x7ec70,P0.L = 0xbeb8;,08e1b8be
+aperture_nplc,0x7ec86,P0.L = 0x4f34;,08e1344f
+aperture_nplc,0x7ecb8,P0.L = 0x4f34;,08e1344f
+aperture_nplc,0x7ecc2,P0.L = 0xc023;,08e123c0
+aperture_nplc,0x7ecf0,P0.L = 0xbfa8;,08e1a8bf
+aperture_nplc,0x7ed00,CALL 0x0xf6e70;,03e3b8c0
+aperture_nplc,0x7ed0e,P0.L = 0x4f34;,08e1344f
+aperture_nplc,0x7ed90,P0.L = 0xbeb8;,08e1b8be
+aperture_nplc,0x7edaa,P4.L = 0x7d40;,0ce1407d
+aperture_nplc,0x7edba,P0.L = 0x4f3e;,08e13e4f
+aperture_nplc,0x7edfe,P0.L = 0xbeb8;,08e1b8be
+aperture_nplc,0x7ee08,P4.L = 0xc0d4;,0ce1d4c0
+send_constructors,0xf054,P1.L = 0xbeb8;,09e1b8be
+send_constructors,0xf068,P2.L = 0xc047;,0ae147c0
+send_constructors,0xf076,P0.L = 0x4f34;,08e1344f
+send_constructors,0xf090,R1.L = 0x0;,01e10000
+send_constructors,0xf0ac,P1.L = 0xe1b2;,09e1b2e1
+send_constructors,0xf0b4,CALL (P1);,6100
+send_constructors,0xf0b6,P1.L = 0xdf3a;,09e13adf
+send_constructors,0xf0be,CALL (P1);,6100
+send_constructors,0xf0d8,R3.L = 0x0;,03e10000
+send_constructors,0xf0e2,R2.L = 0xffff;,02e1ffff
+send_constructors,0xf0f6,P1.L = 0xe1b2;,09e1b2e1
+send_constructors,0xf0fe,CALL (P1);,6100
+send_constructors,0xf100,P1.L = 0xdf3a;,09e13adf
+send_constructors,0xf108,CALL (P1);,6100
+send_constructors,0xf10a,R3.L = 0x0;,03e10000
+send_constructors,0xf116,R1.L = 0xffff;,01e1ffff
+send_constructors,0xf12a,P1.L = 0xe1b2;,09e1b2e1
+send_constructors,0xf132,CALL (P1);,6100
+send_constructors,0xf134,P1.L = 0xdf3a;,09e13adf
+send_constructors,0xf13c,CALL (P1);,6100
+send_constructors,0xf15c,R2.L = 0x0;,02e10000
+send_constructors,0xf188,P1.L = 0xe1b2;,09e1b2e1
+send_constructors,0xf190,CALL (P1);,6100
+send_constructors,0xf192,P1.L = 0xdf3a;,09e13adf
+send_constructors,0xf19a,CALL (P1);,6100
+send_constructors,0xf1bc,R7.L = 0x0;,07e10000
+send_constructors,0xf23a,P1.L = 0xe1b2;,09e1b2e1
+send_constructors,0xf242,CALL (P1);,6100
+send_constructors,0xf244,P1.L = 0xdf3a;,09e13adf
+send_constructors,0xf24c,CALL (P1);,6100
+send_constructors,0xf264,R3.L = 0x0;,03e10000
+send_constructors,0xf26e,R2.L = 0xffff;,02e1ffff
+send_constructors,0xf282,P1.L = 0xe1b2;,09e1b2e1
+send_constructors,0xf28a,CALL (P1);,6100
+send_constructors,0xf28c,P1.L = 0xdf3a;,09e13adf
+send_constructors,0xf294,CALL (P1);,6100
+send_constructors,0xf296,R3.L = 0x0;,03e10000
+send_constructors,0xf2b2,P1.L = 0xe1b2;,09e1b2e1
+send_constructors,0xf2ba,CALL (P1);,6100
+send_constructors,0xf2bc,P1.L = 0xdf3a;,09e13adf
+send_constructors,0xf2c4,CALL (P1);,6100
+send_constructors,0xf2da,R3.L = 0x0;,03e10000
+send_constructors,0xf2e4,R2.L = 0xffff;,02e1ffff
+send_constructors,0xf2f8,P1.L = 0xe1b2;,09e1b2e1
+send_constructors,0xf300,CALL (P1);,6100
+send_constructors,0xf302,P1.L = 0xdf3a;,09e13adf
+send_constructors,0xf30a,CALL (P1);,6100
+send_constructors,0xf320,R3.L = 0x0;,03e10000
+send_constructors,0xf32a,R2.L = 0xffff;,02e1ffff
+send_constructors,0xf33e,P1.L = 0xe1b2;,09e1b2e1
+send_constructors,0xf346,CALL (P1);,6100
+send_constructors,0xf348,P1.L = 0xdf3a;,09e13adf
+send_constructors,0xf350,CALL (P1);,6100
+send_constructors,0xf352,R3.L = 0x0;,03e10000
+send_constructors,0xf36e,P1.L = 0xe1b2;,09e1b2e1
+send_constructors,0xf376,CALL (P1);,6100
+send_constructors,0xf378,P1.L = 0xdf3a;,09e13adf
+send_constructors,0xf380,CALL (P1);,6100
+send_constructors,0xf396,R3.L = 0x0;,03e10000
+send_constructors,0xf3a0,R2.L = 0xffff;,02e1ffff
+send_constructors,0xf3b4,P1.L = 0xe1b2;,09e1b2e1
+send_constructors,0xf3bc,CALL (P1);,6100
+send_constructors,0xf3be,P1.L = 0xdf3a;,09e13adf
+send_constructors,0xf3c6,CALL (P1);,6100
+send_constructors,0xf3e0,R2.L = 0x0;,02e10000
+send_constructors,0xf3f0,P1.L = 0xe1b2;,09e1b2e1
+send_constructors,0xf3f8,CALL (P1);,6100
+send_constructors,0xf3fa,P1.L = 0xdf3a;,09e13adf
+send_constructors,0xf402,CALL (P1);,6100
+send_constructors,0xf418,P1.L = 0xe1b2;,09e1b2e1
+send_constructors,0xf420,CALL (P1);,6100
+send_constructors,0xf422,P1.L = 0xdf3a;,09e13adf
+send_constructors,0xf42a,CALL (P1);,6100
+send_constructors,0xf432,P1.L = 0xbeb8;,09e1b8be
+send_constructors,0xf456,P0.L = 0xab48;,08e148ab
+send_constructors,0xf466,P1.L = 0x48f4;,09e1f448
+send_constructors,0xf470,P2.L = 0xbeb8;,0ae1b8be
+send_constructors,0xf47e,CALL 0x0x7e89e;,03e3107a
+query_helpers,0xf718,R3.L = 0x0;,03e10000
+query_helpers,0xf734,P1.L = 0xe2e8;,09e1e8e2
+query_helpers,0xf73c,CALL (P1);,6100
+query_helpers,0xf73e,P1.L = 0xdea0;,09e1a0de
+query_helpers,0xf746,CALL (P1);,6100
+query_helpers,0xf74a,CC = R3 == 0x0;,030c
+query_helpers,0xf75a,P1.L = 0xe2e8;,09e1e8e2
+query_helpers,0xf762,CALL (P1);,6100
+query_helpers,0xf764,P1.L = 0xdea0;,09e1a0de
+query_helpers,0xf76c,CALL (P1);,6100
+query_helpers,0xf772,R2.L = 0x0;,02e10000
+query_helpers,0xf780,"BITSET (R0, 0x19);",c84a
+query_helpers,0xf782,CC = R0 == R1;,0808
+query_helpers,0xf786,R7.L = 0xffff;,07e1ffff
+query_helpers,0xf7ac,R3.L = 0x0;,03e10000
+query_helpers,0xf7ca,P1.L = 0xe2e8;,09e1e8e2
+query_helpers,0xf7d2,CALL (P1);,6100
+query_helpers,0xf7d4,P1.L = 0xdea0;,09e1a0de
+query_helpers,0xf7dc,CALL (P1);,6100
+query_helpers,0xf7e0,CC = R3 == 0x0;,030c
+query_helpers,0xf7f0,P1.L = 0xe2e8;,09e1e8e2
+query_helpers,0xf7f8,CALL (P1);,6100
+query_helpers,0xf7fa,P1.L = 0xdea0;,09e1a0de
+query_helpers,0xf802,CALL (P1);,6100
+query_helpers,0xf808,R2.L = 0x0;,02e10000
+query_helpers,0xf814,R0.L = 0x0;,00e10000
+query_helpers,0xf81c,CC = R0 == R1;,0808
+query_helpers,0xf846,R3.L = 0x0;,03e10000
+query_helpers,0xf864,P1.L = 0xe2e8;,09e1e8e2
+query_helpers,0xf86c,CALL (P1);,6100
+query_helpers,0xf86e,P1.L = 0xdea0;,09e1a0de
+query_helpers,0xf876,CALL (P1);,6100
+query_helpers,0xf87a,CC = R3 == 0x0;,030c
+query_helpers,0xf88a,P1.L = 0xe2e8;,09e1e8e2
+query_helpers,0xf892,CALL (P1);,6100
+query_helpers,0xf894,P1.L = 0xdea0;,09e1a0de
+query_helpers,0xf89c,CALL (P1);,6100
+query_helpers,0xf8a2,R2.L = 0x0;,02e10000
+query_helpers,0xf8ae,R0.L = 0x0;,00e10000
+query_helpers,0xf8b6,CC = R0 == R1;,0808
+query_helpers,0xf8e0,R3.L = 0x0;,03e10000
+query_helpers,0xf8fc,P1.L = 0xe2e8;,09e1e8e2
+query_helpers,0xf904,CALL (P1);,6100
+query_helpers,0xf906,P1.L = 0xdea0;,09e1a0de
+query_helpers,0xf90e,CALL (P1);,6100
+query_helpers,0xf912,CC = R3 == 0x0;,030c
+query_helpers,0xf922,P1.L = 0xe2e8;,09e1e8e2
+query_helpers,0xf92a,CALL (P1);,6100
+query_helpers,0xf92c,P1.L = 0xdea0;,09e1a0de
+query_helpers,0xf934,CALL (P1);,6100
+query_helpers,0xf93a,R2.L = 0x0;,02e10000
+query_helpers,0xf946,R0.L = 0x0;,00e10000
+query_helpers,0xf94e,CC = R0 == R1;,0808
+query_helpers,0xf952,R7.L = 0xffff;,07e1ffff
+query_dma,0xffa0e2fa,P1.L = 0xce8;,09e1e80c
+query_dma,0xffa0e31e,P2.L = 0xce8;,0ae1e80c
+query_dma,0xffa0e328,P0.L = 0xd28;,08e1280d
+query_dma,0xffa0e338,P1.L = 0xa1c;,09e11c0a
+query_dma,0xffa0e340,CALL (P1);,6100
+query_dma,0xffa0e342,P1.L = 0xd08;,09e1080d
+query_dma,0xffa0e34e,P2.L = 0xd08;,0ae1080d
+query_dma,0xffa0e358,P0.L = 0xd28;,08e1280d
+query_dma,0xffa0e366,P1.L = 0x9ea;,09e1ea09
+query_dma,0xffa0e36e,CALL (P1);,6100
+query_dma,0xffa0e370,P1.L = 0xcc8;,09e1c80c
+query_dma,0xffa0e37c,P2.L = 0xcc8;,0ae1c80c
+query_dma,0xffa0e386,P0.L = 0xce8;,08e1e80c
+query_dma,0xffa0e392,P5.L = 0xcc8;,0de1c80c
+query_dma,0xffa0e3a2,CALL 0x0xffa0e196;,ffe3fafe
+query_dma,0xffa0e3a8,CALL 0x0xffa0e176;,ffe3e7fe
+query_dma,0xffa0e3ae,CALL 0x0xffa0e15a;,ffe3d6fe
+query_dma,0xffa0e3b4,CALL 0x0xffa0e13a;,ffe3c3fe
+query_dma,0xffa0e3b8,P1.L = 0xcc8;,09e1c80c
+query_dma,0xffa0e3c4,P2.L = 0xcc8;,0ae1c80c
+query_dma,0xffa0e3d2,P1.L = 0x9ea;,09e1ea09
+query_dma,0xffa0e3da,CALL (P1);,6100
+query_dma,0xffa0e3e0,P1.L = 0xa1c;,09e11c0a
+query_dma,0xffa0e3e8,CALL (P1);,6100
+query_dma,0xffa0e3ea,P1.L = 0xd08;,09e1080d
+query_dma,0xffa0e3f6,P2.L = 0xd08;,0ae1080d
+query_dma,0xffa0e402,P1.L = 0x172a;,09e12a17
+query_dma,0xffa0e40a,CALL (P1);,6100
+query_completion,0xffa0deaa,P1.L = 0xce8;,09e1e80c
+query_completion,0xffa0defc,P2.L = 0xce8;,0ae1e80c
+query_completion,0xffa0df08,P0.L = 0xd28;,08e1280d
+query_completion,0xffa0df14,P1.L = 0xcc8;,09e1c80c
+query_completion,0xffa0df20,P5.L = 0xcc8;,0de1c80c
+rx_descriptor_restore,0xffa0e4ee,CALL 0x0xffa0dff0;,ffe381fd
+rx_descriptor_restore,0xffa0e4f4,P1.L = 0xce8;,09e1e80c
+rx_descriptor_restore,0xffa0e50a,P2.L = 0x7b4c;,0ae14c7b
+rx_descriptor_restore,0xffa0e526,P0.L = 0xce8;,08e1e80c
+rx_descriptor_restore,0xffa0e530,P2.L = 0xd28;,0ae1280d
+rx_descriptor_restore,0xffa0e53e,P5.L = 0xcc8;,0de1c80c
+rx_descriptor_restore,0xffa0e54a,P4.L = 0xcc8;,0ce1c80c
+rx_descriptor_restore,0xffa0e556,P1.L = 0x9ea;,09e1ea09
+rx_descriptor_restore,0xffa0e55e,CALL (P1);,6100
+rx_descriptor_restore,0xffa0e560,P1.L = 0xce8;,09e1e80c
+rx_descriptor_restore,0xffa0e570,P0.L = 0xcc0;,08e1c00c
+rx_descriptor_restore,0xffa0e578,P2.L = 0x5504;,0ae10455
+rx_descriptor_restore,0xffa0e588,P3.L = 0xcc4;,0be1c40c
+rx_descriptor_restore,0xffa0e590,P2.L = 0x5504;,0ae10455
+rx_descriptor_restore,0xffa0e5a0,P2.L = 0x5504;,0ae10455
+rx_descriptor_restore,0xffa0e5b0,P1.L = 0xcc8;,09e1c80c
+rx_descriptor_restore,0xffa0e5bc,P2.L = 0x5504;,0ae10455
+rx_descriptor_restore,0xffa0e5c6,P0.L = 0xcd0;,08e1d00c
+rx_descriptor_restore,0xffa0e5d2,P2.L = 0x5504;,0ae10455
+rx_descriptor_restore,0xffa0e5dc,P5.L = 0xcd4;,0de1d40c
+rx_descriptor_restore,0xffa0e5e8,P2.L = 0xce0;,0ae1e00c
+rx_descriptor_restore,0xffa0e5f0,R7.L = 0x5504;,07e10455
+rx_descriptor_restore,0xffa0e5fa,P1.L = 0x8f4;,09e1f408
+rx_descriptor_restore,0xffa0e602,CALL (P1);,6100
+rx_descriptor_restore,0xffa0e604,P1.L = 0xcc8;,09e1c80c
+rx_descriptor_restore,0xffa0e610,P2.L = 0xcc8;,0ae1c80c
+rx_descriptor_restore,0xffa0e620,P1.L = 0x9ea;,09e1ea09
+rx_descriptor_restore,0xffa0e628,CALL (P1);,6100
+ac_count_normalization,0x80596,P1.L = 0xfc40;,09e140fc
+ac_count_normalization,0x8059e,CALL (P1);,6100
+ac_count_normalization,0x805a2,P0.L = 0x4f34;,08e1344f
+ac_count_normalization,0x805ae,CALL 0x0xf5078;,03e365a5
+ac_count_normalization,0x805be,P1.L = 0xf838;,09e138f8
+ac_count_normalization,0x805c6,CALL (P1);,6100
+ac_count_normalization,0x805c8,P0.L = 0x7fc0;,08e1c07f
+ac_count_normalization,0x805d4,CALL 0x0x12856;,fce34191

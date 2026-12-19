@@ -1,5 +1,5 @@
 {
-  "revision": 17,
+  "revision": 18,
   "scope": "All current generated documentation, tools, tests and evidence; excludes vendor source inputs and full IL/disassembly. Remote historical files may additionally remain archived. Packed evidence is lossless; unpack_evidence.py restores original paths.",
   "files": [
     {
@@ -10,9 +10,9 @@
     },
     {
       "path": "README.md",
-      "bytes": 1726,
-      "sha256": "38f656d11986a20397a63bca6f51e5afae6b9b09d141b0ebed0c92d277f6961f",
-      "git_blob": "6e76a2d6e3c5297c0d8a72f61b938b306045fae3"
+      "bytes": 1909,
+      "sha256": "ca51ed3d5a55584059402fc48da32f62ff2a555881fe2ad7895c62397339abd5",
+      "git_blob": "8dc8aef6b82354815112286a69fac346ec05c9ea"
     },
     {
       "path": "docs/01_architecture_and_firmware.md",
@@ -22,15 +22,15 @@
     },
     {
       "path": "docs/02_measurement_control_and_fpga.md",
-      "bytes": 9927,
-      "sha256": "b77a5ae032186f67ef8ebf20347febfc1ce46450077d5c289a034b8efaf0e7be",
-      "git_blob": "93900f4f57db8b9871bf63c1112d19dcbf81ffc2"
+      "bytes": 18499,
+      "sha256": "e02ecd3b3773a75522238a14476c7c73467f1c3a1e467a3737e0e873a847963e",
+      "git_blob": "7a5b5bd7d2a4fd343900b6f7d0acae309f3df2c9"
     },
     {
       "path": "docs/03_measurement_algorithms.md",
-      "bytes": 3563,
-      "sha256": "50adb3a61f37f700994039702b9dda89c2abab42575e851062967baceaaaef16",
-      "git_blob": "eafb546b99303ad5fddbca160b30e80b636fd553"
+      "bytes": 4289,
+      "sha256": "cf2bb0b903b86fb5a09324887abb3932d94802a769e592204ad60924d6670a50",
+      "git_blob": "5a893a7dc9c365cf09ca5d63648f63ee27114321"
     },
     {
       "path": "docs/04_calibration_and_storage.md",
@@ -52,9 +52,9 @@
     },
     {
       "path": "docs/07_reproduction_and_status.md",
-      "bytes": 2852,
-      "sha256": "5c7f25511c6dcf00c960945c82c0a4b2bd9de33eea1968235971a9d2e1386244",
-      "git_blob": "abc8deb7101ab3b08e040b65600142da01019b4d"
+      "bytes": 3592,
+      "sha256": "7f36e57def0303a67bec40549016f1fb097a107187863ffe1a3674ef289e58d9",
+      "git_blob": "f9b0b59425274a722aa0e5c0e4794996a5a47961"
     },
     {
       "path": "evidence/calibration_v5/cross_version.csv",
@@ -565,6 +565,54 @@
       "bytes": 523,
       "sha256": "f6da66397e90291e97638a3526837589fb8ac658a5adffcfc9559327f7bff163",
       "git_blob": "225e55875db6bea0c284d3fa12f595e5d04e5e53"
+    },
+    {
+      "path": "evidence/firmware_v18/call_contexts.csv",
+      "bytes": 23215,
+      "sha256": "51f80193b63fe35445aa0dfdcc540fbc35ac3c779d52e20112f91d56ff46fb1d",
+      "git_blob": "9b0a94d2483c900cc7b937ff5754abfa86774b5e"
+    },
+    {
+      "path": "evidence/firmware_v18/configuration_dispatch.csv",
+      "bytes": 430,
+      "sha256": "c0327664cec44529d68e1bcb18072e8563090d42a77a39736c63241c9f59200d",
+      "git_blob": "e780ae0960883d2269fffac1e4e0e61f2463a558"
+    },
+    {
+      "path": "evidence/firmware_v18/configuration_fields.csv",
+      "bytes": 1392,
+      "sha256": "5f26851e00e8a4a2639c6465df3f4617b9080bef99ebe810e063e23dfb051c3b",
+      "git_blob": "3f4787b7fe0acc4a50f0ae1dd2652dd83e67a582"
+    },
+    {
+      "path": "evidence/firmware_v18/query_signatures.csv",
+      "bytes": 2068,
+      "sha256": "38b9e1e81cbbac5047ee59be4f58db44e11d5f8aee79309c3cf4228e4033be83",
+      "git_blob": "860cfd775801dba13754fc51ecdb25d6bee3ee7c"
+    },
+    {
+      "path": "evidence/firmware_v18/selected_instructions.csv",
+      "bytes": 18180,
+      "sha256": "b98943f5a04a6908c611f04c92e46fc2e8f6fb338e15d82c90625882c9b2ea21",
+      "git_blob": "073f883b2e7dab6498c082cc76ef617c27928643"
+    },
+    {
+      "path": "evidence/firmware_v18/summary.json",
+      "bytes": 1229,
+      "sha256": "751337cbd4f8265529fae523f6304434140cdb222dd4acb9b598132e9b704acc",
+      "git_blob": "29fc68d7d03a2e0535ee7dfa03267635c74626eb"
+    },
+    {
+      "path": "evidence/firmware_v18/timing_constants.csv",
+      "bytes": 271,
+      "sha256": "5fe9a177d9396f2b84c361a7cef712ec660a935f8b9a0b71bb9952b7acb203d8",
+      "git_blob": "34136c9a158161fadbd69511f60c4ae01149bd7c"
+    },
+    {
+      "path": "evidence/firmware_v18/timing_counts.csv",
+      "bytes": 702,
+      "sha256": "03e65bc5deaa68d2ada22a8311898656dd13c378c9a8a317ebebcb6cea788827",
+      "git_blob": "f535b3c9371df78afe259cac7cecffc922efd2ab"
     },
     {
       "path": "evidence/firmware_v3/DM3058_System_01.01.00.02.03.01.00_boot_blocks.csv",
@@ -1089,10 +1137,22 @@
       "git_blob": "79ae6bd2af94488d1aa5a1999c98fee9384ccaef"
     },
     {
+      "path": "tests/test_control_protocol_v18.py",
+      "bytes": 1017,
+      "sha256": "2ef8c9a8523cccc28ba7c4992afa43e4296db4b37effbcaff9f71e8dd0aab567",
+      "git_blob": "62f6c1c68cb51b825bc44a53df7808dbd1102c41"
+    },
+    {
       "path": "tools/analyze_acquisition_v14.py",
       "bytes": 4968,
       "sha256": "5526fe28577377e9f292f3998f5edbfd864c17eee91dd414202738e51fea4cbe",
       "git_blob": "fa7cbc0ef1349f3f9fb760d318cb2b64c49e525f"
+    },
+    {
+      "path": "tools/analyze_control_protocol_v18.py",
+      "bytes": 7757,
+      "sha256": "5b00126d8d700c482264c9ce212c432ba5c8cfba15991e592ac7aac73c5b962e",
+      "git_blob": "c05f28631ae3eb8f78acab0908f3f46dc4a1c6d2"
     },
     {
       "path": "tools/analyze_diagnostics_v8.py",

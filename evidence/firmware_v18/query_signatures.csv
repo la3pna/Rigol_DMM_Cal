@@ -1,0 +1,13 @@
+version,request,request_literal,response_tag,payload_bits,transfer_helper,completion_helper,first_call,retry_call,basis
+01.01.00.01.10.00.00,0x42000000,0xf1b0,0x2,24,0xffa0e150,0xffa0dd08,0xf1d4,0xf1fa,local pattern; retry condition and return semantics manually checked for 01.11
+01.01.00.01.10.00.00,0x5E000000,0xf244,0x1e,8,0xffa0e150,0xffa0dd08,0xf26a,0xf290,local pattern; retry condition and return semantics manually checked for 01.11
+01.01.00.01.10.00.00,0x5F000000,0xf2de,0x1f,8,0xffa0e150,0xffa0dd08,0xf304,0xf32a,local pattern; retry condition and return semantics manually checked for 01.11
+01.01.00.01.10.00.00,0x62000000,0xf378,0x22,24,0xffa0e150,0xffa0dd08,0xf39c,0xf3c2,local pattern; retry condition and return semantics manually checked for 01.11
+01.01.00.01.11.00.00,0x42000000,0xf718,0x2,24,0xffa0e2e8,0xffa0dea0,0xf73c,0xf762,local pattern; retry condition and return semantics manually checked for 01.11
+01.01.00.01.11.00.00,0x5E000000,0xf7ac,0x1e,8,0xffa0e2e8,0xffa0dea0,0xf7d2,0xf7f8,local pattern; retry condition and return semantics manually checked for 01.11
+01.01.00.01.11.00.00,0x5F000000,0xf846,0x1f,8,0xffa0e2e8,0xffa0dea0,0xf86c,0xf892,local pattern; retry condition and return semantics manually checked for 01.11
+01.01.00.01.11.00.00,0x62000000,0xf8e0,0x22,24,0xffa0e2e8,0xffa0dea0,0xf904,0xf92a,local pattern; retry condition and return semantics manually checked for 01.11
+01.01.00.04.24.29.00,0x42000000,0xe8f2,0x2,24,0xffa100b8,0xffa0fc70,0xe916,0xe93c,local pattern; retry condition and return semantics manually checked for 01.11
+01.01.00.04.24.29.00,0x5E000000,0xe98c,0x1e,8,0xffa100b8,0xffa0fc70,0xe9b2,0xe9d8,local pattern; retry condition and return semantics manually checked for 01.11
+01.01.00.04.24.29.00,0x5F000000,0xea24,0x1f,8,0xffa100b8,0xffa0fc70,0xea4a,0xea70,local pattern; retry condition and return semantics manually checked for 01.11
+01.01.00.04.24.29.00,0x62000000,0xeabe,0x22,24,0xffa100b8,0xffa0fc70,0xeae2,0xeb08,local pattern; retry condition and return semantics manually checked for 01.11

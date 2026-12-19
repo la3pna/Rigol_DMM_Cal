@@ -1,0 +1,32 @@
+{
+  "inputs": [
+    {
+      "version": "01.01.00.01.10.00.00",
+      "firmware_sha256": "c4e553511d4b687b3b738c0459ddf8f050d4a9a6f13bb97713331d83fba27d2c",
+      "listing_sha256": "3b7030a1d586e97c2d06d7e2a50a6bf6b3a0bfa6c696789296dde845578348b6",
+      "verified_records": 430217,
+      "verified_bytes": 1142264
+    },
+    {
+      "version": "01.01.00.01.11.00.00",
+      "firmware_sha256": "5df8209689e27181ff256dc4ffcfab31596c3ebd8539925df610d1526893476a",
+      "listing_sha256": "f849b6caf5b70188fed76ae6f2dfbb60249a395e44d8b00867d9eac041b0ac21",
+      "verified_records": 433559,
+      "verified_bytes": 1151288
+    },
+    {
+      "version": "01.01.00.04.24.29.00",
+      "firmware_sha256": "be3322fdad9355a992d9242772df5b928c8f3468a98938739303eddb18b3d06d",
+      "listing_sha256": "d77e714f4287fa38bec8a8975c0195a238ff718abe9732e7a50a9a03672a5bca",
+      "verified_records": 405756,
+      "verified_bytes": 1080898
+    }
+  ],
+  "query_patterns": 12,
+  "configuration_fields": 15,
+  "dispatch_slots": 7,
+  "timing_rows": 16,
+  "call_contexts": 96,
+  "selected_instruction_records": 368,
+  "limitations": "Static local analysis; no physical sample rate, full wire framing, exact ADC identity, or hardware verification."
+}

@@ -38,3 +38,7 @@ STEP 530 captures 10,000 values (reference 2 V / 10 Hz in host procedure), repla
 NPLC representation is integer thousandths. Nominal integration times derive from NPLC / line frequency; the 30 kHz candidate timing base is not a verified sample rate. The [control chapter](02_measurement_control_and_fpga.md) contains detailed register and message evidence.
 
 Evidence: `evidence/firmware_v12`, `firmware_v13`, `firmware_v14`, `firmware_v15`, `firmware_v17`.
+
+## V18 timing and normalization
+
+The ordinary NPLC count and separate aperture-derived count now have a traced destination: 0xAD4F34, offset 0x18 of the configuration object, sent through control family 89. The aperture path multiplies by 30000.0; the same field is read as a divisor in the AC processing path (0x805A2–0x805C6). Mode-specific count overrides and a resistance-mode clamp are documented in [chapter 02](02_measurement_control_and_fpga.md#28-v18--integration-count-reaches-the-serial-control-word). These findings support a nominal 30 kHz timing-unit rate but do not prove the sample frequency used by the AC filters. Normalized filter-response plots must not be relabelled in Hz without additional evidence.

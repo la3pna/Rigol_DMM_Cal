@@ -113,3 +113,78 @@ python tools/analyze_measurement_control_v17.py --firmware <01.11 LDR> --listing
 ```
 
 Read [V15 DMA and timing](../old/revision_reports/DM3068_timing_protocol_v15.md), [V14 AC acquisition](../old/revision_reports/DM3068_acquisition_filters_v14.md), and [V12 subsystem analysis](../old/revision_reports/DM3068_firmware_subsystems_v12.md). Independent validation should use non-invasive observation (logic analyzer on identified serial lines, meter schematic/board inspection, captured receive words under known input). Do not transmit undocumented internal words or use them as service commands. A confirmed clock, ADC model, complete message grammar, analog switch mapping and scheduler are still outstanding.
+
+## 2.6 V18 — Separate request/reply transactions
+
+The streaming receiver is not the only receive path. Four local helpers construct a 32-bit request on the stack, initialize a reply to zero, pass pointers to request and reply and a transfer count of 1 to 0xFFA0E2E8, then call 0xFFA0DEA0. If the returned word is zero, they retry once. They mask the returned word with `0x3F000000` and compare against the expected tag. A nonmatching tag returns zero, making zero an ambiguous result (valid zero payload or failed tag check). The exact 01.11 local sequence was inspected; the same request literal, response tag mask and repeated pair of calls occur uniquely for each of the four requests in all three examined DM3068 versions.
+
+| 01.11 helper | Request word in RAM | Expected RX tag | Returned payload | Observed caller context |
+|---|---|---|---|---|
+| 0xF710 | 0x42000000 | 0x02 | low 24 bits | seven direct callers, one truncates result to a byte (0x10E0) |
+| 0xF7A4 | 0x5E000000 | 0x1E | low 8 bits | configuration worker, tests return == 1 at 0x105C4 |
+| 0xF83E | 0x5F000000 | 0x1F | low 8 bits | two UI-related calls; 0xE394E formats result as `%2d` with leading zero substitution |
+| 0xF8D8 | 0x62000000 | 0x22 | low 24 bits | startup path at 0x11260; stores result at 0x187B58 and sets status +1 or −1 |
+
+The low-six-bit relationship `reply_tag = request_high_byte & 0x3F` holds for these four requests. It does not establish a universal grammar. None of these are SCPI commands. Physical identities of the queried values are not established; in particular, the two-digit display value is not proven to be an FPGA revision. Do not use a zero reply as proof of successful communication.
+
+Cross-version literal locations (not necessarily function entries):
+
+| Request | 01.10 | 01.11 | DM3068U |
+|---|---|---|---|
+| 42 | 0xF1B0 | 0xF718 | 0xE8F2 |
+| 5E | 0xF244 | 0xF7AC | 0xE98C |
+| 5F | 0xF2DE | 0xF846 | 0xEA24 |
+| 62 | 0xF378 | 0xF8E0 | 0xEABE |
+| Transaction helper | 0xFFA0E150 | 0xFFA0E2E8 | 0xFFA100B8 |
+| Completion helper | 0xFFA0DD08 | 0xFFA0DEA0 | 0xFFA0FC70 |
+
+The 01.11 transaction helper disables DMA3 and DMA4, sets DMA3 CONFIG to 0x100A, assigns the RX/TX pointers and counts, reenables both channels and calls a further helper (0x1172A). Its completion routine polls DMA3 status bit 0; an 8000-iteration threshold and a subsequent 500-iteration SSYNC loop are present. These counts are **not** elapsed-time values. At 0xFFA0E4DC a separate RX setup path reads and restores the normal DMA descriptor fields from 0xFF905504 (next descriptor, start address, configuration, X count and modify), enables DMA3 and restores peripheral handling. This explains how short command/reply transactions coexist with the normal streaming receive configuration. The precise ordering at runtime and all interrupt interactions still need validation.
+
+## 2.7 V18 — Measurement configuration object
+
+The central worker at 0x1024C accepts a pointer in R0; e.g. caller 0x7FA9C explicitly constructs 0xAD4F1C, and 0x88088 passes that same address after writing fields. The loader initializes this RAM area to zero. The worker directly reads the fields below, so the offsets are more secure than guesses based on isolated control-word constants. Other fields may exist; the complete structure size is unknown.
+
+| Offset | Width | Destination / encoding |
+|---|---:|---|
+| 0x08 | 4 | 92/93: low 24 bits then upper 3 bits |
+| 0x10 / 0x14 | 4 each | 8A / AA: low 24 bits each |
+| 0x18 (absolute 0xAD4F34) | 2 | 89: timing count, low 16 bits |
+| 0x1A | 1 | 8E bits 0–2 |
+| 0x1B / 0x1C / 0x1D | 1 each | 8E bits 3,4,5 set only if corresponding byte equals 1 |
+| 0x1E | 1 | 8E bits 6–8, also selects RX configuration path |
+| 0x1F / 0x20 | 1 each | 8E bits 11/12 set only for byte == 1 |
+| 0x22 | 1 | 8B bits 0–1; bit 2 derives from separate argument |
+| 0x23 / 0x24 / 0x25 | 1 each | 83 / B8 / B7, only selector 4 branch observed |
+
+The normal-mode branch at 0x1050E additionally sends 8F/90 using the 32-bit field at offset zero plus the RAM value at 0x19C040. 8F and 92 carry bits 0–23; 90 and 93 carry bits 24–26. 91 and 94 each mask to 20 bits. The special branch for modes 1, 3, 9, 10 (and sensor mode 12 with underlying mode 9) instead supplies 0 to 8F/90, 0xFFFFF to 91 and 94 and invokes B4. The ordinary branch also calls B4 with a different argument. The source of the 91/94 ordinary arguments is not fully traced. These associations identify protocol arithmetic, not the physical meaning of each field.
+
+After sending 92/93 and 8A/AA, the worker reads status using 5E. If the returned byte is not 1, it sends A0 with bit 0 set, reads 5E twice, then clears the bit. It proceeds with autozero setup (0x105E6) irrespective of the last reply value in this local path. This is evidence of a configuration handshake/recovery sequence, not a proven reset command.
+
+The selector byte at offset 0x1E is checked for 1–6, then dispatched through the table at 0x2E770C. Index zero exists in the table but is outside the bounds check. Selector 1 uses a count from 0x19C02A and advances RX pointers by 16 bytes; selector 2 reconfigures 8B/89, updates the selector to 6 and advances the pointers by 20 bytes; selector 3 reaches the common tail; selector 4 sends 89/83/B8/B7 and advances 20 bytes; selector 5 invokes an alternate RX helper; selector 6 sends 8B/89 and advances 20 bytes. The common tail sends the packed 8E word followed by A3 with argument 1, and conditionally A4. No selector has yet been conclusively mapped to a physical ADC conversion type.
+
+## 2.8 V18 — Integration count reaches the serial control word
+
+This closes an important gap in V15–V17. The normal NPLC calculation at 0x7ECF0 loads the 16-bit period count from 0x19BFA8 (600 at 50 Hz or 500 at 60 Hz), multiplies by the milli-NPLC setting and calls unsigned integer division (0xF6E70, divisor 1000). The resulting count is stored as a 16-bit value at 0xAD4F34. This is precisely the offset 0x18 of the configuration object described above. The worker loads that field and passes it to the 89 constructor at 0xF04A. In resistance modes 4/5 with a separate flag at 0x19C047 clear, that constructor also clamps the count to 30 if it exceeds 30. Therefore the normal calculation is **not** the transmitted count for every configuration.
+
+An independent aperture path at 0x7EAE0 takes a binary32 argument in R1, multiplies it by the exact binary32 constant 30000.0 (0x46EA6000 at 0x7EB62–0x7EB66) using the floating multiply helper 0xFFA0FEF0, then converts to unsigned integer at 0xF5594 and stores the low 16 bits at the same 0xAD4F34. This is stronger evidence for 30,000 count units per second than the previous period arithmetic alone. It is not a confirmed ADC sampling rate, SPORT clock or output reading rate.
+
+In one special configuration branch (selector 2, flag at 0x19BFAA set), a mode-indexed byte at 0xA97D51 selects a u32 value from 0x187B3C; the first three loader values are 30000, 3000 and 30. That value is written to the same timing field, followed by selector 6 and 89 transmission. The alternative branch uses count 30. Do not generalize the table to undocumented indices. At 0x805A2–0x805C6 the AC processing path reads the same unsigned timing field, converts it to binary64 and uses it as a divisor before calling the digital filter at 0x12856. This connects a timing configuration quantity to numerical normalization; the exact physical relation to each sample remains unresolved.
+
+Nominal ordinary model: `count = floor((30000 / line_frequency) * NPLC)`. The supported milli-NPLC values yield the following examples (before overrides):
+
+| NPLC | 50 Hz count | 60 Hz count |
+|---:|---:|---:|
+| 0.006 | 3 | 3 |
+| 0.02 | 12 | 10 |
+| 0.06 | 36 | 30 |
+| 0.2 | 120 | 100 |
+| 1 | 600 | 500 |
+| 2 | 1200 | 1000 |
+| 10 | 6000 | 5000 |
+| 100 | 60000 | 50000 |
+
+For the ordinary 50 Hz, 1 NPLC case, the corresponding constructed RAM word is 0x89000258. At 60 Hz it is 0x890001F4. These are offline reconstructions, not instructions to send to an instrument. Rounding, special modes, clamping and the actual physical timing require hardware capture.
+
+## 2.9 V18 evidence
+
+`evidence/firmware_v18/` includes all 12 cross-version query matches, 15 field entries, 7 dispatch slots, 16 timing-model rows, 96 call contexts, 368 selected instruction records and SHA-256 identities. All listing bytes were verified against the three reconstructed LDRs (1,269,532 listing records). See chapter 07 for the reproducible invocation. No instrument commands have been executed.

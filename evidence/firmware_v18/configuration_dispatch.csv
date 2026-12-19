@@ -1,0 +1,8 @@
+selector,table_entry,target,notes
+0,0x2e770c,0x1058a,not accepted by bounds check
+1,0x2e7710,0x10648,89; count from 0x19C02A; 16-byte pointer advance
+2,0x2e7714,0x10696,8B and 89; forces selector 6; 20-byte pointer advance
+3,0x2e7718,0x1087e,not identified separately; default/tail
+4,0x2e771c,0x10788,89/83/B8/B7; 20-byte advance
+5,0x2e7720,0x107e8,89; alternate RX setup
+6,0x2e7724,0x10814,8B/89; 20-byte pointer advance

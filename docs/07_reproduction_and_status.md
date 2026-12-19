@@ -29,3 +29,11 @@ Verified 01.11 input SHA-256: `5df8209689e27181ff256dc4ffcfab31596c3ebd8539925df
 | Firmware update | Checksum/signature validation and safe recovery |
 
 Current results are not a guarantee of correctness, nor a service procedure. Do not use unverified service commands to adjust a functioning meter.
+
+## Reproduce V18
+
+```bash
+python tools/analyze_control_protocol_v18.py --firmware <01.10 LDR> <01.11 LDR> <DM3068U LDR> --listings <V11 listing directory> --output evidence/firmware_v18
+```
+
+The listing directory contains one version-named subdirectory per firmware, each with `application_disassembly.txt`. The script checks every listed byte against the decoded firmware, extracts request/reply signatures across the three builds, and outputs selected local instructions, configuration-field call sites and the nominal count model. Tests cover the offline count and split-field arithmetic, not device communication. The physical interpretation of the command fields, ADC model, measured sample rate and full wire framing are still open.

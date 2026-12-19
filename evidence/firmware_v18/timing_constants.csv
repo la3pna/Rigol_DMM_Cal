@@ -1,0 +1,5 @@
+address,type,value,source
+0x187b3c,u32,30000,AC branch lookup used at 0x106D2–0x106E0
+0x187b40,u32,3000,AC branch lookup used at 0x106D2–0x106E0
+0x187b44,u32,30,AC branch lookup used at 0x106D2–0x106E0
+0x7EB62/66,binary32 immediate,30000.0,aperture multiplier
